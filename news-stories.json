@@ -4,6 +4,121 @@
  "stories": [
   {
    "tab": "america",
+   "date": "2026-11-29",
+   "category": "Sports",
+   "source": "Negro Digest",
+   "headline": "Southern Edges Grambling 31-29 in Bayou Classic; Alabama State Rolls",
+   "url": "https://www.negrodigest.com/post/southern-edges-grambling-31-29-bayou-classic-alabama-state-rolls",
+   "summary": "Southern held off Grambling State 31-29 in the 53rd Bayou Classic at the Caesars Superdome in New Orleans, winning its fifth straight in the rivalry and capping head coach Marshall Faulk's first season at 7-5, Negro Digest reports. Quarterback Christian Johnson, the game's MVP, threw for two touchdowns and ran for another, passing for 239 yards and rushing for 110 including a 64-yard score, as Grambling's late tying conversion failed; in the Turkey Day Classic, Alabama State shut out Tuskegee 45-0."
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-29",
+   "category": "Education",
+   "source": "The Social Register",
+   "headline": "Shaw University Seeks $5 Million by December 31 in $750 Challenge",
+   "url": "https://socialregistermag.com/shaw-university-asks-supporters-to-raise-5-million-by-december-31/",
+   "summary": "Shaw University in Raleigh, North Carolina, is asking alumni, businesses and community partners to raise $5 million by December 31, 2026, through its $750 Challenge, part of the HBCU Triumph Campaign, The Social Register reports. The 77-day drive, which began October 16, will expand scholarships, support enrollment and address aging facilities at Shaw, founded in 1865 as North Carolina's first HBCU, after rising costs and a February fire reduced student housing to two residence halls."
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-29",
+   "category": "Sports",
+   "source": "Reuters",
+   "headline": "Texas lands commitment from No. 1 prospect Beckham Black",
+   "url": "https://www.reuters.com/sports/texas-lands-commitment-no-1-prospect-beckham-black--flm-2026-11-29/",
+   "summary": "Five-star point guard Beckham Black, the No. 1 recruit in the Class of 2027 in the 247Sports Composite rankings, committed to Texas on Saturday, Reuters reports via Field Level Media. Black, a 6-foot-3 senior at Southeastern Prep Academy in Orlando and the younger brother of Orlando Magic guard Anthony Black, chose the Longhorns over Duke, North Carolina, Arkansas, Florida, Georgetown and USC, saying Texas, his home state, had recruited him the longest."
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-29",
+   "category": "Entertainment",
+   "source": "Pop Culture Pit",
+   "headline": "Vanessa Williams on Losing the Miss America Crown",
+   "url": "https://popculturepit.com/vanessa-williams-miss-america-bbc-womans-hour/",
+   "summary": "Vanessa Williams, the first Black woman crowned Miss America in 1983, looked back on BBC Radio 4's Woman's Hour at being forced to resign in 1984 after Penthouse published nude photographs of her without her consent, calling it, in the programme's quoting of her, 'completely shocking, a complete betrayal,' Pop Culture Pit reports. Williams, who received an on-stage apology from the pageant in 2015, spoke ahead of her first full UK concert tour, running February 18 to 28, 2027, from Glasgow to London."
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-29",
+   "category": "Sports",
+   "source": "NigFooty",
+   "headline": "Ghana's Black Queens fight back to beat Ecuador in Women's World Cup play-off opener",
+   "url": "https://www.nigfooty.com/2026/11/ghanas-black-queens-fight-back-to-beat.html",
+   "summary": "Ghana's Black Queens opened their 2027 Women's World Cup intercontinental play-off campaign with a 2-1 comeback win over Ecuador in Rabat, Morocco, on Saturday, November 28, NigFooty reports. Ecuador scored inside the first minute through Maylin Arreaga, Benedicte Simon equalised in the 12th minute, and Josephine Bonsu converted a 90th-minute penalty after a VAR review to win it; Ghana next face Uzbekistan on December 1 and Papua New Guinea on December 5, seeking a first World Cup appearance since 2007.",
+   "country": "Ghana"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-29",
+   "category": "History and Heritage",
+   "source": "Oye News",
+   "headline": "Rihanna hugs Mahama in Barbados as memorial to 570 enslaved Africans opens at Newton",
+   "url": "https://www.oyenewsgh.com/2026/11/29/rihanna-hugs-mahama-in-barbados-as-memorial-to-570-enslaved-africans-opens-at-newton/",
+   "summary": "Barbadian National Hero Rihanna greeted Ghana's President John Dramani Mahama with a hug at the official opening on Saturday, November 28, of the Ancestral Memorial to the Enslaved at Newton Burial Ground in Christ Church, Barbados, Oye News reports, citing GhanaWeb and CBC Barbados. The memorial, designed by Adjaye Associates in the Barbados Heritage District, marks the largest and earliest known plantation burial ground for enslaved Africans in Barbados, used from the 1630s to 1838 with about 570 burials identified, each honoured by a Ghanaian timber post topped with a brass cap.",
+   "country": "Barbados"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-29",
+   "category": "Technology",
+   "source": "GhanaSummary",
+   "headline": "Bank of Ghana says ongoing disruption in payment services due to cyber attacks; cuts daily limits",
+   "url": "https://ghanasummary.com/news/bank-of-ghana-says-ongoing-disruption-in-payment-services-due-to-cyber-attacks-cuts-daily-limits",
+   "summary": "The Bank of Ghana has temporarily reduced daily transaction limits on mobile money wallets and bank accounts and imposed daily and monthly limits on mobile money agents after cyber attacks targeted parts of the financial system and disrupted banking apps and digital payments, GhanaSummary reports from the central bank's November 29 press release. The bank extended banking hours for customers needing larger assisted transactions, said there was no indication customer deposits had been compromised, and urged the public not to share PINs, passwords or one-time codes.",
+   "country": "Ghana"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-29",
+   "category": "Technology",
+   "source": "SAnews",
+   "headline": "SARS backs government drive to deploy AI for improved public services",
+   "url": "https://www.sanews.gov.za/south-africa/sars-backs-government-drive-deploy-ai-improved-public-services",
+   "summary": "South African Revenue Service Commissioner Dr Johnstone Makhubu has backed President Cyril Ramaphosa's call to move from exploring artificial intelligence to deploying it for economic growth and better public services, SAnews reports. SARS says its AI assistant Ask Lwazi now handles more than 3 million taxpayer interactions a year, more than six million taxpayers were auto-assessed with nearly 98 percent accepting, and its customs systems process more than 23 million declarations a year; Ramaphosa has given government 90 days to produce a concrete national AI action plan.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-29",
+   "category": "Money",
+   "source": "SAnews",
+   "headline": "S&P upgrades South Africa, moving country closer to investment grade",
+   "url": "https://www.sanews.gov.za/south-africa/sp-upgrades-south-africa-moving-country-closer-investment-grade",
+   "summary": "S&P Global Ratings has upgraded South Africa's long-term foreign currency sovereign rating to BB+ from BB and its local currency rating to BBB- from BB+, with a stable outlook, SAnews reports, citing National Treasury. Treasury Director-General Dr Duncan Pieterse said the second S&P upgrade in just over a year restores the local-currency rating to investment grade and lifts the foreign rating to its highest since 2017, one notch below investment grade, which should lower borrowing costs for government, business and households.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-28",
+   "category": "Business",
+   "source": "Black Enterprise",
+   "headline": "Retired Black Athletes Turn Playing Careers Into Boardroom Empires",
+   "url": "https://www.blackenterprise.com/retired-black-athletes-business-empires/",
+   "summary": "A cohort of retired Black athletes has turned playing salaries into corporate equity, venture funds and franchise portfolios, Black Enterprise reports. Shaquille O'Neal said annuities he funded from endorsement income are projected to pay him about $1 million a month from age 55, alongside his Big Chicken chain, about 150 car washes and early investments in Google and Ring; the report also traces Junior Bridgeman's franchise empire and Serena Williams's Serena Ventures, which backs diverse founders."
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-28",
+   "category": "Technology",
+   "source": "First Daily",
+   "headline": "Diri Hails Ijaw-Born Garry Over UK Mobile Network Launch",
+   "url": "https://firstdaily.ng/diri-hails-ijaw-born-garry-over-uk-mobile-network-launch/",
+   "summary": "Bayelsa State Governor Douye Diri has hailed Nigerian entrepreneur Sylvester Oweibode Garry at the London launch of HIS Mobile, operated by Hyper Infinity Systems, describing him as the first Black man to own and operate an active Mobile Virtual Network Operator licence in the UK, First Daily reports. Garry, from Delta State's Bomadi area, said HIS Mobile's physical SIM and eSIM services reach more than 140 countries; NDDC and Lambeth leaders at the launch called the venture a barrier-breaking example for Black entrepreneurs.",
+   "country": "Nigeria"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-28",
+   "category": "Politics and Policy",
+   "source": "QNC News",
+   "headline": "Kiir Lifts State of Emergency in Four States as South Sudan Heads Toward First Elections",
+   "url": "https://qncnews.com/2026/11/28/kiir-lifts-state-of-emergency-in-four-states-as-south-sudan-heads-toward-first-elections/",
+   "summary": "President Salva Kiir has lifted the state of emergency in South Sudan's Lakes, Warrap, Western Bahr el Ghazal and Unity states, in a decree read on state television on Thursday, QNC News reports. The move removes restrictions on movement and public gatherings after political parties closed an inter-party dialogue in Juba endorsing an election roadmap; campaigning runs December 27 to February 9, with polling on February 11, 2027, in the country's first general elections since independence in 2011.",
+   "country": "South Sudan"
+  },
+  {
+   "tab": "america",
    "date": "2026-11-28",
    "category": "Education",
    "source": "Carson Compass",
@@ -86,6 +201,15 @@
    "url": "https://www.sanews.gov.za/south-africa/she-was-jewel-mlambo-and-ngcuka-families-pay-tribute-late-former-deputy-president",
    "summary": "The families of former South African Deputy President Dr Phumzile Mlambo-Ngcuka paid tribute to her at her state funeral in eXesi Village in the Eastern Cape on Saturday, November 28, describing her as a jewel who mentored the young people around her, SAnews reports. Mlambo-Ngcuka, who died on November 20 at 71, was South Africa's first female deputy president, serving from 2005 to 2008, and later served as a UN Under-Secretary-General and Executive Director of UN Women.",
    "country": "South Africa"
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-27",
+   "category": "Education",
+   "source": "Louisiana First News",
+   "headline": "Cedric Richmond to lead Southern University System as interim president",
+   "url": "https://www.louisianafirstnews.com/news/local-news/cedric-richmond-southern-university-interim/",
+   "summary": "Former Louisiana congressman Cedric Richmond has been selected as the next interim president of the Southern University System, Louisiana First News reports. Richmond, a former senior adviser in the Biden administration, will replace Orlando McMeans in January for about six months and said he does not intend to seek the post permanently; board chairman Tony Clayton cited Richmond's congressional experience and relationships, while the search committee's three permanent finalists remain under consideration."
   },
   {
    "tab": "america",
@@ -4212,84 +4336,9 @@
    "summary": "Rep. Jim Clyburn campaigned in Jackson, Mississippi on October 29 for Senate candidate Scott Colom, arguing the race matters for voting rights after the Supreme Court decision in Louisiana v. Callais. Mississippi's three new majority-Black House districts are expected to face legal challenges, and Clyburn urged Black voters to turn out.",
    "tab": "america",
    "url": "https://www.clarionledger.com/story/news/politics/2026/10/31/why-us-rep-jim-clyburn-of-south-carolina-said-scott-colom-election-is-key-for-voting-rights/92499318007/"
-  },
-  {
-   "tab": "america",
-   "category": "Culture and Arts",
-   "date": "2026-10-30",
-   "headline": "'Sinners' Inspires Exhibit at California African American Museum",
-   "source": "Urban Hollywood 411",
-   "url": "https://urbanhollywood411.com/sinners-inspires-exhibit-california-african-american-museum/",
-   "summary": "The California African American Museum in Los Angeles has opened Sinners: Sounds That Summon, an exhibition running through March 14, 2027 that explores the power of Black music in American history through Ryan Coogler's film. Centered on the guitar played by Miles Caton's character Sammie Moore, the show includes costumes, props and archival material co-organized with Warner Bros. Archives."
-  },
-  {
-   "category": "History and Heritage",
-   "date": "2026-10-30",
-   "headline": "National Park Service Awards $21.8 Million to Preserve African American Civil Rights Sites",
-   "source": "Social Register Magazine",
-   "summary": "The National Park Service awarded $21.8 million in African American Civil Rights grants to 54 preservation projects. Jackson State University received two grants of $750,000 each, for the Alexander Residence Hall and the Stringer Grand Lodge, with Wiley University and Washington College also among the funded sites.",
-   "tab": "america",
-   "url": "https://socialregistermag.com/national-park-service-awards-21-8-million-to-preserve-african-american-civil-rights-sites/"
-  },
-  {
-   "category": "Politics and Policy",
-   "date": "2026-10-30",
-   "headline": "Redistricting Fights Fuel Turnout Among Young Black Voters Across the South",
-   "source": "WCBW (NPR / Gulf States Newsroom)",
-   "summary": "Redistricting efforts ahead of the midterms are coinciding with higher early-vote turnout among young Black voters in Southern states. In Georgia, Black early voting turnout ran about 6 percent higher than at the same point in 2024, even as new maps make some districts less competitive.",
-   "tab": "america",
-   "url": "https://www.wcbe.org/2026-10-30/republicans-redistricting-efforts-fuel-turnout-among-young-black-voters"
-  },
-  {
-   "category": "Education",
-   "date": "2026-10-30",
-   "headline": "Four African Americans Appointed to Administrative Roles at Universities",
-   "source": "The Journal of Blacks in Higher Education",
-   "summary": "JBHE's latest appointments roundup names Adriel Hilton as senior advisor to the chancellor at Indiana University Northwest, Jasmine Gurley as senior director of public relations at Howard University, Lauren D. Myers as chief human resources officer at Cheyney University of Pennsylvania, and Damon L. Williams Jr. as vice president of university relations and chief of staff at Adler University.",
-   "tab": "america",
-   "url": "https://jbhe.com/appointments/?filter_by=popular"
-  },
-  {
-   "category": "Culture and Arts",
-   "date": "2026-10-30",
-   "headline": "Choreographer Cynthia Oliver Honored for a Career Exploring Blackness and Afro-Caribbean Culture",
-   "source": "The Journal of Blacks in Higher Education",
-   "summary": "Cynthia Oliver, a professor of dance at the University of Illinois Urbana-Champaign for more than 25 years, has been awarded for her career in choreography. Her experimental dance-theater works explore Blackness, feminism, Black masculinity, and Afro-Caribbean cultures.",
-   "tab": "america",
-   "url": "https://jbhe.com/appointments/?filter_by=popular"
-  },
-  {
-   "category": "Community",
-   "country": "Ghana",
-   "date": "2026-10-30",
-   "headline": "Ghana Urged to Build a One-Stop Platform for Diaspora Families Moving Home",
-   "source": "Ghana News Express",
-   "summary": "Speakers at the inaugural Open D.O.O.R. Dialogues at the University of Ghana called for a single platform covering citizenship, residency, land, housing, and business information for diaspora returnees. The October 30 gathering ran under the theme Come Home. Stay Home. Build Home.",
-   "tab": "international",
-   "url": "https://ghnewsexpress.com/ghana-urged-to-establish-one-stop-diaspora-settlement-platform/"
-  },
-  {
-   "category": "Business",
-   "country": "United Kingdom",
-   "date": "2026-10-30",
-   "headline": "Wray Forward Names 25 Black Entrepreneurs in Its 2026 Powerbook",
-   "source": "Distilled Post",
-   "summary": "The UK accelerator Wray Forward named 25 Black entrepreneurs in its 2026 Powerbook for Black History Month and held its first conference in London on October 30. Its new survey found 51 percent of Black founders see access to finance as the main driver of growth, and 55 percent report late payments from customers.",
-   "tab": "international",
-   "url": "https://www.distilledpost.com/post/wray-forward-names-25-black-entrepreneurs-in-2026-powerbook-as-accelerator-marks-fifth-year"
-  },
-  {
-   "tab": "international",
-   "category": "Sports",
-   "date": "2026-10-30",
-   "country": "Africa",
-   "headline": "Africa Cup of Nations Returns to a Two-Year Cycle After CAF Reverses Four-Year Plan",
-   "source": "The Telegraph Nigeria",
-   "url": "https://telegraph.ng/news/2026/10/30/caf-reverses-four-year-afcon-plan-restores-biennial-tournament/",
-   "summary": "The Confederation of African Football voted unanimously to keep the Africa Cup of Nations on its traditional two-year cycle, reversing a plan to move the tournament to every four years. The next edition is set for 2027 in Kenya, Tanzania, and Uganda, with further editions in 2028, 2031, and 2033."
   }
  ],
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "window_days": 30,
  "categories": [
   "Politics and Policy",
