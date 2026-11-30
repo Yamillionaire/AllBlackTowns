@@ -4,6 +4,101 @@
  "stories": [
   {
    "tab": "america",
+   "date": "2026-11-30",
+   "category": "Health",
+   "source": "HBCU News",
+   "headline": "Savannah James’ Reframe Returns to Howard’s Dermatology Lab for a New Study Across Every Skin Type",
+   "url": "https://hbcunews.com/2026/11/30/savannah-james-reframe-returns-to-howards-dermatology-lab-for-a-new-study-across-every-skin-type/",
+   "summary": "Savannah James's Reframe Beauty has announced a new clinical research study with Howard University's Department of Dermatology, in the university's College of Medicine, testing Reframe products across all six Fitzpatrick skin types, HBCU News reports. The study builds on a first year-long, double-blind, placebo-controlled Howard trial with 45 participants aged 26 to 63, in which 80 percent saw better hydration and 70 percent fewer wrinkles after eight weeks on Circadian Cream; no timeline for the new study's results has been shared."
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-30",
+   "category": "Education",
+   "source": "HBCU News",
+   "headline": "“I’ve been giving $1 million a year away” – Charles Barkley on his secret donations to Black colleges",
+   "url": "https://hbcunews.com/2026/11/30/ive-been-giving-1-million-a-year-away-charles-barkley-on-his-secret-donations-to-black-colleges/",
+   "summary": "Charles Barkley has told Shannon Sharpe on Club Shay Shay that he has quietly given $1 million a year to charity for the past 15 years, with HBCUs a major focus for the last eight, HBCU News reports. Barkley has pledged $1 million each to eight HBCUs since 2016, Alabama A&M and Clark Atlanta first, then Morehouse, Miles, Tuskegee, Spelman, Bethune-Cookman and Jackson State, at least $8 million in all, and said watching HBCU products such as Sharpe and Stephen A. Smith champion their schools makes writing the checks especially meaningful."
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-30",
+   "category": "Sports",
+   "source": "Reuters",
+   "headline": "NBA roundup: Warriors rally, edge Clippers at buzzer",
+   "url": "https://www.reuters.com/sports/nba-roundup-warriors-rally-edge-clippers-buzzer--flm-2026-11-30/",
+   "summary": "Gui Santos beat the buzzer with a layup off a Yaxel Lendeborg assist as Golden State rallied from 16 down to beat the Los Angeles Clippers 105-103 on Sunday night, Reuters reports via Field Level Media. Elsewhere, Giannis Antetokounmpo scored 36 off the bench as Miami beat Cleveland 124-119, Ja Morant returned with 24 points and 10 assists in Portland's 112-109 win over New Orleans, Jalen Johnson had 26 points and 12 rebounds in Atlanta's 132-108 win at New York, and Scottie Barnes tied his career high with 41 points as Toronto beat Denver 118-105."
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-30",
+   "category": "Environment",
+   "source": "SAnews",
+   "headline": "Eskom surpasses 560 days without load shedding",
+   "url": "https://www.sanews.gov.za/south-africa/eskom-surpasses-560-days-without-load-shedding",
+   "summary": "South Africa's power utility Eskom has passed 560 days without load shedding, with a financial year-to-date Energy Availability Factor of 68.04 percent, its highest in six years, SAnews reports. Average unplanned outages have fallen by 7,048MW, leaving about 6,624MW of surplus capacity, diesel spending is down 78 percent on a year ago at R1.33 billion, and load reduction now affects about 102,551 customers, down 94 percent, with seven of nine provinces free of the measure.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-30",
+   "category": "Justice",
+   "source": "SAnews",
+   "headline": "Unmasking a killer: How EC detective solved a femicide cover-up",
+   "url": "https://www.sanews.gov.za/south-africa/unmasking-killer-how-ec-detective-solved-femicide-cover",
+   "summary": "The South African Police Service has recognised Eastern Cape detective Sergeant Nomakholwa Gilisile-Mtshotshisa, whose investigation turned a missing-person case into a murder conviction, SAnews reports. The victim's partner had kept her social media and phone active to fake her survival; Gilisile-Mtshotshisa's persistent work led to arrests, a confession and the discovery of a shallow grave, and Buhle Zenzile was sentenced in April to 30 years for murder and defeating the ends of justice, earning her a Detective of the Year award at the Buffalo City District Excellence Awards.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-30",
+   "category": "Money",
+   "source": "Home and Away Media",
+   "headline": "Naira Strengthens to N1,376/$ as Black Market Dollar Hits N1,460",
+   "url": "https://homeandawaymedia.com/2026/11/30/naira-gains-n21-at-official-market-but-dollar-climbs-to-n1460-on-black-market/",
+   "summary": "Nigeria's naira gained N21 at the official Nigerian Foreign Exchange Market over two sessions, strengthening from N1,397 per dollar on Wednesday to N1,376 on Friday, November 27, Home and Away Media reports. The parallel market did not follow, with dealers selling dollars at about N1,460 over the weekend, an N84 premium of roughly 6 percent; Central Bank Governor Olayemi Cardoso has backed a market-driven rate and predicted exchange-rate volatility could moderate in 2027.",
+   "country": "Nigeria"
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-29",
+   "category": "Sports",
+   "source": "Mississippi Valley State University Athletics",
+   "headline": "Stevens Named Finalist for 2026 HBCU National Player of the Year Award",
+   "url": "https://mvsusports.com/news/2026/11/30/football-stevens-named-finalist-for-2026-hbcu-national-player-of-the-year-award.aspx",
+   "summary": "Mississippi Valley State defensive standout Javieane Stevens has been named one of 10 finalists for the 2026 Stats Perform HBCU National Player of the Year Award, the university announced. The junior set a school single-season record with 11.5 sacks, the highest total among the finalists, alongside 61 tackles, 16.5 tackles for loss and two forced fumbles in 12 games; the winner, chosen by an eight-member media and analyst panel, will be announced on December 17."
+  },
+  {
+   "tab": "america",
+   "date": "2026-11-29",
+   "category": "Sports",
+   "source": "Reuters",
+   "headline": "NFL roundup: Giants get big punt return TD, stave off Colts",
+   "url": "https://www.reuters.com/sports/nfl-roundup-giants-get-big-punt-return-td-stave-off-colts--flm-2026-11-29/",
+   "summary": "Xavier Gipson's 67-yard punt return touchdown with 6:48 left lifted the visiting New York Giants from a 10-point fourth-quarter deficit to a 34-30 win over Indianapolis on Sunday, Reuters reports via Field Level Media. In other games, C.J. Stroud threw for 346 yards and two touchdowns as Houston beat Baltimore 26-23 in overtime on Ka'imi Fairbairn's 57-yard field goal, Geno Smith threw for 243 yards and a touchdown as the Jets won at Miami for the first time in 12 years, 23-12, and Chris Rodriguez Jr. ran for three touchdowns in Jacksonville's 37-20 win over Tennessee."
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-29",
+   "category": "History and Heritage",
+   "source": "Radio Gold",
+   "headline": "Mottley Announces Africa-Caribbean Reparations Dialogue With Mahama, says Justice Must Deliver Meaningful Change",
+   "url": "https://radiogoldlive.com/mottley-announces-africa-caribbean-reparations-dialogue-with-mahama-says-justice-must-deliver-meaningful-change/",
+   "summary": "Barbados Prime Minister Mia Amor Mottley has announced a structured Africa-Caribbean dialogue on reparatory justice, to start next year with Ghana's President John Dramani Mahama in a leading role, bringing African and Caribbean countries together to engage the United Kingdom over slavery and the transatlantic slave trade, Radio Gold reports. Speaking at the opening of the Ancestral Memorial to the Enslaved at Newton, Mottley said reparations must deliver meaningful change in people's lives, and announced a genealogical research centre and museum at the site, drawing on Barbados's slave records, described as the second largest in the English-speaking world.",
+   "country": "Barbados"
+  },
+  {
+   "tab": "international",
+   "date": "2026-11-29",
+   "category": "Politics and Policy",
+   "source": "DailyFoxNews",
+   "headline": "Andy Burnham backs Black English option on census",
+   "url": "https://dailyfoxnews.com/news/71213/andy-burnham-backs-black-english-option-on-census",
+   "summary": "Prime Minister Andy Burnham has signalled support for Liberal Democrat MP Josh Babarinde's English ethnic identity (census particulars) Bill, which would add options such as Black English and Asian English to the census ethnicity question, DailyFoxNews reports, sourcing the Daily Express. Babarinde, who is of Nigerian heritage and was born in England, told MPs the only 'English' box currently sits under the white category while Black respondents are offered Black British, and the ten-minute rule bill, co-sponsored by former deputy prime minister David Lammy, returns to the Commons on April 23, 2027.",
+   "country": "United Kingdom"
+  },
+  {
+   "tab": "america",
    "date": "2026-11-29",
    "category": "Sports",
    "source": "Negro Digest",
@@ -4281,64 +4376,9 @@
    "source": "Sports Insight",
    "url": "https://sports-insight.co.uk/news/fatma-samoura-dakar-2026-olympic-flame-relay/",
    "summary": "Former FIFA Secretary General Fatma Samoura, the first woman and first African to hold that role, joined the final escort of the Dakar 2026 Olympic Flame ahead of the Youth Olympic Games opening on October 31. The 47-day relay covered more than 3,650 kilometres across all 14 regions of Senegal, as the country prepared to host the first Olympic event staged on African soil."
-  },
-  {
-   "tab": "america",
-   "category": "Community",
-   "date": "2026-10-31",
-   "headline": "One Dead, Several Wounded in Shooting After Magic City Classic in Birmingham",
-   "source": "HBCU Sports",
-   "url": "https://hbcusports.com/2026/10/31/1-dead-several-wounded-in-shooting-at-magic-city-classic-site/",
-   "summary": "A shooting near Legion Field at about 7:50 p.m. on October 31, after Alabama A&M beat Alabama State 31-28 in the 85th Magic City Classic, left at least one person dead and several others wounded. Birmingham police suspended all tailgating, ordered people to leave the stadium property, and asked the public to share video footage from the incident."
-  },
-  {
-   "tab": "america",
-   "category": "Sports",
-   "date": "2026-10-31",
-   "headline": "Delaware State Rallies From 17 Down to Stun Norfolk State 36-33 at the Linc",
-   "source": "Delaware Online",
-   "url": "https://www.delawareonline.com/story/sports/college/2026/10/31/see-how-delaware-state-got-stunning-comeback-football-win-at-the-linc/92414975007/",
-   "summary": "Delaware State came back from 17 points down late in the third quarter to beat Norfolk State 36-33 at Lincoln Financial Field on October 31, in a matchup of HBCU teams coached by former Eagles DeSean Jackson and Michael Vick. Quarterback Marqui Adams threw four touchdown passes and a walk-off 35-yard field goal sealed the Hornets' win before a paid crowd of 32,567."
-  },
-  {
-   "tab": "america",
-   "category": "Environment",
-   "date": "2026-10-31",
-   "headline": "Judge Rejects SpaceX Bid to Dismiss NAACP Lawsuit Over Memphis-Area Data Center Pollution",
-   "source": "Binance News (reporting CNBC)",
-   "url": "https://www.binance.com/en/square/post/10-31-2026-spacex-loses-bid-to-toss-naacp-lawsuit-over-memphis-data-center-air-pollution-383311788185601",
-   "summary": "A federal judge in Mississippi rejected SpaceXAI's bid to dismiss an NAACP lawsuit alleging Clean Air Act violations at its Greater Memphis data centers, so the case will proceed. The suit alleges xAI and its subsidiary MZX Tech installed and operated 27 gas turbines in Southaven, Mississippi without an air permit between August and December 2025."
-  },
-  {
-   "tab": "america",
-   "category": "Entertainment",
-   "date": "2026-10-31",
-   "headline": "Tracee Ellis Ross, Keke Palmer and Tamara Tunie Win Big at Daytime Emmy Awards",
-   "source": "MyMajicDC (Bossip)",
-   "url": "https://mymajicdc.com/5818471/daytime-emmy-awards-2026-tracee-ellis-ross-keke-palmer-jennifer-hudson-sheryl-lee-ralph/",
-   "summary": "At the 53rd Daytime Emmy Awards in Los Angeles on October 30, Keke Palmer won for Glam Through The Ages, Tracee Ellis Ross won Outstanding Travel and Adventure Program for Solo Traveling with Tracee Ellis Ross, and Tamara Tunie won her first Emmy for Beyond The Gates nearly 40 years after her daytime debut. Tunie's co-star Ambyr Michelle also won an Emerging Talent award."
-  },
-  {
-   "tab": "international",
-   "category": "Technology",
-   "country": "United Kingdom",
-   "date": "2026-10-31",
-   "headline": "Black Tech Fest Draws 4,000 People in London as AI Minister Outlines UK Plans",
-   "source": "The Ouut",
-   "url": "https://theouut.com/black-tech-fest-draws-4-000-as-ai-minister-outlines-uk-plans/",
-   "summary": "The seventh Black Tech Fest at Tobacco Dock in London drew more than 4,000 people from 30 countries and over 130 speakers from firms including Microsoft, Google DeepMind, OpenAI and Nvidia. Britain's AI minister Kanishka Narayan set out government plans on AI adoption and jobs, including 10,000 digital and technology work placements for young people."
-  },
-  {
-   "category": "Politics and Policy",
-   "date": "2026-10-31",
-   "headline": "Rep. Jim Clyburn Campaigns in Jackson for Scott Colom, Calling the Senate Race Key for Voting Rights",
-   "source": "Clarion Ledger",
-   "summary": "Rep. Jim Clyburn campaigned in Jackson, Mississippi on October 29 for Senate candidate Scott Colom, arguing the race matters for voting rights after the Supreme Court decision in Louisiana v. Callais. Mississippi's three new majority-Black House districts are expected to face legal challenges, and Clyburn urged Black voters to turn out.",
-   "tab": "america",
-   "url": "https://www.clarionledger.com/story/news/politics/2026/10/31/why-us-rep-jim-clyburn-of-south-carolina-said-scott-colom-election-is-key-for-voting-rights/92499318007/"
   }
  ],
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "window_days": 30,
  "categories": [
   "Politics and Policy",
