@@ -4,6 +4,101 @@
  "stories": [
   {
    "tab": "america",
+   "date": "2026-12-01",
+   "category": "Sports",
+   "source": "Reuters",
+   "headline": "NBA roundup: Shai Gilgeous-Alexander, Thunder rally from 20 down vs. Nets",
+   "url": "https://www.reuters.com/sports/nba-roundup-shai-gilgeous-alexander-thunder-rally-20-down-vs-nets--flm-2026-12-01/",
+   "summary": "Shai Gilgeous-Alexander scored 23 of his 31 points in the second half as Oklahoma City stormed back from 20 down to beat Brooklyn 109-101 on Monday night, ending a four-game skid, Reuters reports via Field Level Media. Elsewhere, Zion Williamson scored a season-best 34 as New Orleans beat Sacramento 113-105, Houston beat the Lakers 110-105 behind Alperen Sengun's 27 points, Jayson Tatum had 22 points, seven rebounds and 10 assists in Boston's 125-101 win at Dallas, and Milwaukee beat San Antonio 132-125 with the Spurs missing Victor Wembanyama."
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-01",
+   "category": "Education",
+   "source": "HBCU News",
+   "headline": "Prairie View A&M $2.9 Million Grant Targets Rural Texas",
+   "url": "https://hbcunews.com/2026/12/01/prairie-view-am-2-9-million-grant-targets-rural-texas/",
+   "summary": "Prairie View A&M University's College of Business has won a $2.9 million federal grant from the Minority Business Development Agency, its largest ever, to launch the Rural Business Growth and Innovation Center, HBCU News reports. With university and partner contributions the investment reaches about $3.5 million over three years; the centre will offer free coaching, capital-readiness help and AI and technology assessments, aiming to serve more than 2,000 rural Texas businesses, support 300 new or expanded firms and help create 1,500 jobs, starting in Waller, Grimes and Washington counties."
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-01",
+   "category": "Education",
+   "source": "HBCU News",
+   "headline": "Delaware State University moves all classes online after Thanksgiving storm damaged dorm",
+   "url": "https://hbcunews.com/2026/12/01/delaware-state-university-moves-all-classes-online-after-thanksgiving-storm-damaged-dorm/",
+   "summary": "Delaware State University is moving all classes online for the remainder of the semester after its Meta V. Jenkins Hall residence hall was damaged in the Thanksgiving Day storm, HBCU News reports. The co-ed freshman dorm, home to about 244 students, is closed until further notice; other students may return to campus, the university remains open and scheduled events will go ahead, but instruction will be asynchronous and strictly online, in a change announced on Sunday as students returned from the holiday break."
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-01",
+   "category": "Education",
+   "source": "HBCU News",
+   "headline": "Fort Valley State $5.8 Million Gift Names a College",
+   "url": "https://hbcunews.com/2026/12/01/fort-valley-state-5-8-million-gift-names-a-college/",
+   "summary": "Fort Valley State University has named its College of Education and Professional Studies for Eddie D. and Martha K. Smith, whose $5.8 million estate gift, announced in October, is the largest philanthropic gift in the Georgia HBCU's history, HBCU News reports. President Paul A. Jones announced the naming on November 19, the first time in the university's 131 years that an academic college has been named for a benefactor; the gift also creates the Eddie D. and Martha K. Smith Endowed Chair of Literacy, focused on rural and underserved communities."
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-01",
+   "category": "Entertainment",
+   "source": "EURweb",
+   "headline": "Roy Wood Jr. Returns to His HBCU Roots as Host of HBCU Honors",
+   "url": "https://eurweb.com/roy-wood-jr-returns-to-his-hbcu-roots-as-host-of-hbcu-honors/",
+   "summary": "Emmy-nominated comedian Roy Wood Jr., a Florida A&M journalism graduate, will host the fourth annual HBCU Honors, the BET-presented celebration of historically Black colleges and universities, EURweb reports. Honorees include costume designer Ruth E. Carter, who receives the Cultural Impact Award, UNCF president Michael L. Lomax, who receives the Lifetime of Achievement Award, and The Breakfast Club, recognised for global media influence; the 90-minute special tapes on December 9 at MGM National Harbor and premieres December 20 on BET and BET Her."
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-01",
+   "category": "Business",
+   "source": "SAnews",
+   "headline": "Economy grows by 0.4% in third quarter",
+   "url": "https://www.sanews.gov.za/south-africa/economy-grows-04-third-quarter",
+   "summary": "South Africa's gross domestic product grew by 0.4 percent in the third quarter of 2026, following a 0.1 percent decrease in the second quarter, Statistics South Africa figures released on Tuesday show, SAnews reports. Finance, real estate and business services rose 1.1 percent, trade, catering and accommodation rose 2.0 percent and agriculture rose 2.9 percent, while mining and quarrying fell 5.9 percent, led by platinum group metals, iron ore and coal; household consumption expenditure rose 0.8 percent.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-01",
+   "category": "Health",
+   "source": "SAnews",
+   "headline": "SA targets self-funded HIV and TB response by 2030",
+   "url": "https://www.sanews.gov.za/south-africa/sa-targets-self-funded-hiv-and-tb-response-2030",
+   "summary": "South Africa is charting a path to a fully self-funded HIV and tuberculosis response by 2030, Deputy President Paul Mashatile said in a virtual World AIDS Day address in Upington, SAnews reports. The National Sustainability and Transition Plan, led by the South African National AIDS Council, aims for a domestically financed response protecting the world's largest public antiretroviral programme and the estimated 7.86 million South Africans living with HIV, alongside rollout of the breakthrough prevention medicine lenacapavir and free youth-designed condoms.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-01",
+   "category": "Money",
+   "source": "Naira Energies",
+   "headline": "Ghana cuts its petrol and cooking gas price floors for early December, but raises the floor for diesel",
+   "url": "https://nairaenergies.com/news/ghana-npa-december-1-15-petrol-lpg-floors-fall-diesel-rises/",
+   "summary": "Ghana's National Petroleum Authority has cut its price floors for petrol and cooking gas for December 1 to 15 while raising the diesel floor, Naira Energies reports, citing Citi Newsroom and 3News. The petrol floor falls about 10 percent to GH¢12.36 a litre from GH¢13.69, the LPG floor falls to GH¢12.89 a kilo from GH¢15.93, and the diesel floor rises 39 pesewas to GH¢17.12 a litre; the floors are minimums, with each company setting its own pump price above them.",
+   "country": "Ghana"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-01",
+   "category": "Health",
+   "source": "The Profiler",
+   "headline": "Ebola deaths pass 6,000 in DR Congo as attacks on responders hamper the fight against Bundibugyo virus",
+   "url": "https://theprofiler.co.za/the-brief-01-december-2026-1200-sast",
+   "summary": "Deaths in the Democratic Republic of Congo's Ebola outbreak have passed 6,000, with at least 6,025 deaths and 12,254 confirmed cases since the outbreak was declared in mid-May, The Profiler's December 1 brief reports, citing the Congolese Health Ministry via Al Jazeera and the Associated Press and a World Health Organization confirmation on Monday. The outbreak, driven by the Bundibugyo strain, which has no approved vaccine or specific treatment, is the country's deadliest on record; it has spread across eight provinces, most deaths occur outside treatment centres, and health workers face attacks and misinformation.",
+   "country": "DR Congo"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-01",
+   "category": "Money",
+   "source": "The Profiler",
+   "headline": "S&P restores investment-grade status to South Africa's rand debt",
+   "url": "https://theprofiler.co.za/the-brief-01-december-2026-1200-sast",
+   "summary": "S&P Global Ratings has raised South Africa's local-currency rating to BBB-, returning rand-denominated debt to investment-grade territory with a stable outlook, and lifted its foreign-currency rating to BB+ from BB, The Profiler's December 1 brief reports, citing BusinessTech. The rand traded near R17.31 to the dollar on Tuesday; month-end data were mixed, with private-sector credit growth slowing to 5.58 percent, an October budget deficit of R49.99 billion and a trade surplus of R11.62 billion.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "america",
    "date": "2026-11-30",
    "category": "Health",
    "source": "HBCU News",
@@ -4270,115 +4365,9 @@
    "url": "https://thesun.ng/african-leaders-adopt-19-point-accra-declaration-on-reparations-economic-integration/",
    "summary": "African leaders, former presidents and traditional rulers at the third Elevate Africa Convening in Accra adopted a 19-point declaration calling for reparatory justice, return of cultural property, deeper economic integration and easier movement across African borders. Signatories including former Nigerian President Goodluck Jonathan and Sierra Leonean President Julius Maada Bio also urged faster AfCFTA implementation and stronger diaspora return pathways.",
    "country": "Ghana"
-  },
-  {
-   "tab": "america",
-   "category": "Politics and Policy",
-   "date": "2026-11-01",
-   "headline": "Black Census Finds Just 3 Percent Trust Federal Government Ahead of Midterms",
-   "source": "EURweb",
-   "url": "https://eurweb.com/2026-black-census/",
-   "summary": "Early findings from Black Futures Lab's 2026 Black Census, based on 6,287 responses from all 50 states, found only 3 percent of respondents trust the federal government and 3 percent trust elected officials overall, while trust in Black elected officials stood at 23 percent. Respondents still planned to vote in the midterms and backed policies including affordable college at 90 percent and reparations at 84 percent."
-  },
-  {
-   "tab": "america",
-   "category": "Obituaries",
-   "date": "2026-11-01",
-   "headline": "Marcia Ann Gillespie, Pioneering Editor of ESSENCE and Ms., Dies at 82",
-   "source": "Blex Media",
-   "url": "https://blexmedia.com/marcia-ann-gillespie-pioneering-journalist-and-former-editor-n-cheif-of-essence-magazine-and-ms-magazine-dies-at-82/",
-   "summary": "Marcia Ann Gillespie, who joined the new ESSENCE magazine in 1970 and became its editor-in-chief at 26, has died at 82, with her death announced on October 31. She later led Ms. magazine as the first Black woman to serve as editor-in-chief of a mainstream American magazine, and she co-authored the authorized biography Maya Angelou: A Glorious Celebration."
-  },
-  {
-   "tab": "international",
-   "category": "Sports",
-   "date": "2026-11-01",
-   "headline": "Dakar 2026 Youth Olympic Games Open in Senegal, a First Olympic Event on African Soil",
-   "source": "Bantu Gazette",
-   "url": "https://bantugazette.com/dakar-2026-opens-in-senegal-bringing-olympic-competition-to-africa-for-first-time/",
-   "summary": "The Dakar 2026 Youth Olympic Games opened on Saturday at Abdoulaye Wade Stadium in Diamniadio, declared open by President Bassirou Diomaye Faye as the first Olympic event ever staged in Africa. Some 2,655 athletes aged 14 to 17 from 204 delegations will compete in 153 medal events across 25 sports in Dakar, Diamniadio and Saly through November 13.",
-   "country": "Senegal"
-  },
-  {
-   "tab": "america",
-   "category": "Politics and Policy",
-   "date": "2026-11-01",
-   "headline": "El-Sayed and Rogers Court Black and Jewish Voters in Tight Michigan Senate Race",
-   "source": "USA TODAY",
-   "url": "https://www.usatoday.com/story/news/politics/elections/2026/11/01/michigan-senate-el-sayed-rogers-jewish-black-vote/92399756007/",
-   "summary": "Republican Mike Rogers and Democrat Abdul El-Sayed are both courting Black voters in metro Detroit in the closing days of Michigan's Senate race to succeed Gary Peters. Pollsters say El-Sayed needs very high Black turnout and support in Detroit, Wayne and Oakland counties to win statewide, while Rogers has opened a Detroit office, visited Black churches and launched a Democrats for Rogers coalition."
-  },
-  {
-   "tab": "america",
-   "category": "Sports",
-   "date": "2026-11-01",
-   "headline": "Angel Reese Makes WNBA Finals Debut With Atlanta Dream, Starring on Court and in Tunnel Looks",
-   "source": "USA TODAY",
-   "url": "https://www.usatoday.com/story/sports/wnba/2026/11/01/angel-reese-brought-her-a-game-in-fashion-for-wnba-finals-debut/92546386007/",
-   "summary": "In her first season with the Atlanta Dream, Angel Reese won Defensive Player of the Year and recorded three straight double-doubles in her first WNBA Finals, though the Dream lost in seven games to the Golden State Valkyries. USA TODAY also tracked her seven Finals tunnel looks, including a Game 5 all-black outfit centered on a Protect Black Women T-shirt."
-  },
-  {
-   "tab": "international",
-   "category": "Justice",
-   "country": "Ghana",
-   "date": "2026-11-01",
-   "headline": "Ghana's President Mahama Welcomes UK Shift Toward Reparatory Justice Dialogue",
-   "source": "NewsCenta",
-   "url": "https://newscenta.com/mahama-backs-uk-apology-for-slave-trade/",
-   "summary": "President John Dramani Mahama welcomed the United Kingdom's openness to a formal apology and structured dialogue over its role in the transatlantic slave trade, calling it a significant step toward reparatory justice. As African Union Champion on Reparations, he set out five priorities including a formal apology, action on systemic racism, investment, restitution of stolen cultural heritage, and development partnerships."
-  },
-  {
-   "tab": "international",
-   "category": "Community",
-   "country": "United Kingdom",
-   "date": "2026-11-01",
-   "headline": "Nigerian Diaspora Social Workers Warn UK Child Protection Rules Are Splitting Families",
-   "source": "Matrix News",
-   "url": "https://matrixngr.com/2026/11/01/cultural-clash-uk-child-protection-net-closes-on-nigerian-diaspora-families/",
-   "summary": "The Association of Nigerian Social Workers in the UK warned that clashes between customary Nigerian parenting practices, including corporal punishment, and British child protection law are leading more Nigerian immigrant families to lose custody of their children. The group petitioned the Nigeria High Commission in London to set up early-intervention desks, legal navigation help and community safeguarding clinics with certified diaspora social workers."
-  },
-  {
-   "tab": "international",
-   "category": "Politics and Policy",
-   "country": "Africa",
-   "date": "2026-11-01",
-   "headline": "Governance Fell in 23 African Countries Over Past Decade, Mo Ibrahim Index Finds",
-   "source": "Billionaires.Africa",
-   "url": "https://www.billionaires.africa/2026/11/01/sudanese-billionaire-mo-ibrahim-says-governance-fell-in-23-african-countries/",
-   "summary": "The 2026 Ibrahim Index of African Governance, released October 31 in Cairo, found overall governance was worse in 23 African countries in 2025 than in 2016, with security, rights and political participation sliding even as infrastructure and economic opportunity improved. Seychelles ranked first, while Burkina Faso and Nigeria recorded the steepest falls."
-  },
-  {
-   "tab": "international",
-   "category": "Health",
-   "country": "Nigeria",
-   "date": "2026-11-01",
-   "headline": "Two Suspected Ebola Cases in Nigeria Test Negative, Health Authorities Say",
-   "source": "Reuters via KTWB",
-   "url": "https://ktwb.com/2026/11/01/samples-for-two-suspected-ebola-cases-in-nigeria-turn-out-negative/",
-   "summary": "Nigeria's disease control centre said samples from two suspected Ebola cases in the country's northeast tested negative after two rounds of testing, and the patients had been isolated while contacts were traced. Nigeria's only confirmed case remains a Swiss woman who travelled via Uganda to Abuja last week and was evacuated to Switzerland with her husband."
-  },
-  {
-   "tab": "international",
-   "category": "Entertainment",
-   "country": "South Africa",
-   "date": "2026-11-01",
-   "headline": "FAME Week Africa Puts African Storytelling, AI and the Business of Entertainment in Focus",
-   "source": "The National (South Africa)",
-   "url": "https://thenational.co.za/culture/2026-11-01-fame-week-africa-2026-african-storytelling-ai-and-the-business-of-entertainment/",
-   "summary": "FAME Week Africa 2026 in Cape Town, held October 28 to November 1 under the theme The Year of the Creator, focused on investment, distribution and who benefits as African film and television reach global audiences. Panels examined how AI is changing production and ownership, while KwaZulu-Natal showcased its locations and filmmakers to international partners."
-  },
-  {
-   "tab": "international",
-   "category": "Sports",
-   "country": "Senegal",
-   "date": "2026-11-01",
-   "headline": "Fatma Samoura Joins Final Dakar 2026 Olympic Flame Relay in Senegal",
-   "source": "Sports Insight",
-   "url": "https://sports-insight.co.uk/news/fatma-samoura-dakar-2026-olympic-flame-relay/",
-   "summary": "Former FIFA Secretary General Fatma Samoura, the first woman and first African to hold that role, joined the final escort of the Dakar 2026 Olympic Flame ahead of the Youth Olympic Games opening on October 31. The 47-day relay covered more than 3,650 kilometres across all 14 regions of Senegal, as the country prepared to host the first Olympic event staged on African soil."
   }
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "window_days": 30,
  "categories": [
   "Politics and Policy",
