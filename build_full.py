@@ -152,7 +152,16 @@ for slug, fname, place in TOWNS:
              'the five pilot dossiers published free during the curriculum beta. '
              'Read the others on the <a href="../education.html">Education page</a>.</p></div>')
     d_title = name + " - Town Dossier"
-    d_desc = "The complete %s town dossier: %s." % (name, place)
+    _hdr = re.sub(r"\s+", " ", re.sub(r"[#>*_`\[\]()]", "", sec["Header"])).strip()
+    if len(_hdr) <= 160:
+        d_desc = _hdr
+    else:
+        _sents = list(re.finditer(r"[.!?] ", _hdr[:160]))
+        if _sents and _sents[-1].start() >= 100:
+            d_desc = _hdr[:_sents[-1].start() + 1]
+        else:
+            _cut = _hdr[:160]
+            d_desc = _cut[:_cut.rfind(" ")].rstrip(",;:")
     out = assemble_page(d_title, d_desc,
                         banner, orient, None, facts_html, chapters, extra, "abt-v2-%s-full" % slug,
                         cfu=CFU_DATA.get(slug), ld=article_ld(d_title, d_desc, slug))

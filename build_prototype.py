@@ -546,8 +546,24 @@ def assemble_page(title, desc, banner, orient, teacher, facts_html, chapters, ex
                    '<div id="chapter-sheet">%s</div>') % (chapters[0][1], sheet_items)
 
     out = (chrome_top or CHROME_TOP).format(title=title, desc=desc, css=V2_CSS, ld=ld)
+    _urlm = re.search(r'"url": "(https://www\.allblacktowns\.com/dossiers/[^"]+)"', ld or "")
+    if _urlm:
+        _u = _urlm.group(1)
+        _meta = ('<link rel="canonical" href="%s">\n'
+                 '<meta property="og:type" content="article">\n'
+                 '<meta property="og:site_name" content="All Black Towns">\n'
+                 '<meta property="og:title" content="%s - All Black Towns">\n'
+                 '<meta property="og:description" content="%s">\n'
+                 '<meta property="og:url" content="%s">\n'
+                 '<meta property="og:image" content="https://www.allblacktowns.com/logo-nav.jpg">\n'
+                 '<meta name="twitter:card" content="summary_large_image">\n'
+                 '<meta name="twitter:title" content="%s - All Black Towns">\n'
+                 '<meta name="twitter:description" content="%s">\n'
+                 '<meta name="twitter:image" content="https://www.allblacktowns.com/logo-nav.jpg">\n'
+                 ) % (_u, title, desc, _u, title, desc)
+        out = out.replace("</head>", _meta + "</head>", 1)
     out += '<div id="progress-bar"></div>\n'
-    out += '<h2 class="section-title">%s</h2>\n' % title
+    out += '<h1 class="section-title">%s</h1>\n' % title
     out += '<div class="beta-banner">%s</div>\n' % banner
     out += orient + "\n"
     if teacher:

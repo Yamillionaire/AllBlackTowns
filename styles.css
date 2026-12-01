@@ -64,7 +64,7 @@ nav {
 /* Sections */
 section.block { padding: 84px 0; }
 section.block.alt { background: var(--ink-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-h2.section-title { font-size: clamp(1.8rem, 3.5vw, 2.6rem); margin-bottom: 14px; }
+h1.section-title, h2.section-title { font-size: clamp(1.8rem, 3.5vw, 2.6rem); margin-bottom: 14px; }
 .section-sub { color: var(--cream-dim); max-width: 640px; margin-bottom: 44px; font-size: 1.05rem; }
 .rule { width: 64px; height: 3px; background: var(--gold); margin-bottom: 26px; }
 

@@ -23,6 +23,17 @@ HEAD = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title} - All Black Towns</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="All Black Towns">
+<meta property="og:title" content="{title} - All Black Towns">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="https://www.allblacktowns.com/logo-nav.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title} - All Black Towns">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="https://www.allblacktowns.com/logo-nav.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -106,8 +117,8 @@ FOOT = """
 </body></html>
 """
 
-def page(active, title, desc, body, ld=""):
-    h = HEAD.format(title=title, desc=desc, ld=ld,
+def page(active, title, desc, body, ld="", url=""):
+    h = HEAD.format(title=title, desc=desc, ld=ld, url=url,
                     h="active" if active == "h" else "",
                     t="active" if active == "t" else "",
                     mp="active" if active == "mp" else "",
@@ -116,6 +127,9 @@ def page(active, title, desc, body, ld=""):
                     ed="active" if active == "ed" else "",
                     a="active" if active == "a" else "",
                     sh="active" if active == "sh" else "")
+    if active != "h":
+        body = re.sub(r'<h2 class="section-title">(.*?)</h2>',
+                      r'<h1 class="section-title">\1</h1>', body, count=1, flags=re.S)
     body = (body.replace('<h2 class="section-title">', '<h2 class="section-title" data-rv>')
                 .replace('<p class="section-sub">', '<p class="section-sub" data-rv>')
                 .replace('<div class="quote">', '<div class="quote" data-rv>')
@@ -553,22 +567,22 @@ map_ld = ld_script({
 })
 
 pages = {
-    "index.html": page("h", "Home",
-        "All Black Towns - a creative universe built on the true history of America's Black towns, told first in song.", index_body, ld=index_ld),
-    "towns.html": page("t", "Towns",
-        "Explore the historic Black towns honored by the All Black Towns music project.", towns_body, ld=towns_ld),
-    "music.html": page("m", "Music",
-        "The All Black Towns song catalog - original songs honoring historic Black towns.", music_body),
-    "about.html": page("a", "About",
-        "About All Black Towns - a creative universe built on the true history of America's Black towns.", about_body),
-    "education.html": page("ed", "Education",
-        "The All Black Towns curriculum - Town Dossiers and lesson plans built on the true history of America's Black towns.", education_body),
-    "share.html": page("sh", "Share a Town",
-        "Know a Black town that is not on this site? Send in what you know. Every submission is researched, and family tellings count.", share_body),
+    "index.html": page("h", "120 Historic Black Towns and Their Songs",
+        "All Black Towns documents 120 historic Black towns in the United States: how each was founded, what happened to it, and the original song written for it.", index_body, ld=index_ld, url=SITE_URL + "/"),
+    "towns.html": page("t", "120 Historic Black Towns, A to Z",
+        "Browse all 120 historic Black towns honored by All Black Towns, each with its story, its place on the map, and the original song written for it.", towns_body, ld=towns_ld, url=SITE_URL + "/towns.html"),
+    "music.html": page("m", "Original Songs for 120 Black Towns",
+        "Hear the All Black Towns catalog: 120 original songs, one written for every town, each carrying that town's true history in its lyrics.", music_body, url=SITE_URL + "/music.html"),
+    "about.html": page("a", "About: Preserving Black Town History",
+        "All Black Towns is an education and preservation project by The Elements of Hip Hop, documenting 120 historic Black towns and the songs written for them.", about_body, url=SITE_URL + "/about.html"),
+    "education.html": page("ed", "Curriculum: Dossiers and Lessons",
+        "The All Black Towns curriculum: town dossiers, chapter films, and lesson plans built on the true history of America's Black towns, free for classrooms.", education_body, url=SITE_URL + "/education.html"),
+    "share.html": page("sh", "Share a Town: Add to the Record",
+        "Know a Black town that is not on this site? Send in what you know. Every submission is researched and checked, and family tellings count.", share_body, url=SITE_URL + "/share.html"),
 }
 if map_body:
-    pages["map.html"] = page("mp", "Map",
-        "An interactive map of the historic Black towns honored by All Black Towns.", map_body, ld=map_ld)
+    pages["map.html"] = page("mp", "Interactive Map of Historic Black Towns",
+        "Explore an interactive map of 120 historic Black towns across the United States, each pin carrying the town's story and the song written for it.", map_body, ld=map_ld, url=SITE_URL + "/map.html")
 for name, content in pages.items():
     open(f"{SITE}/{name}", "w").write(content)
     print(f"Wrote {name} ({len(content)//1024} KB)")
