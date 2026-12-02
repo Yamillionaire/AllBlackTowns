@@ -4,6 +4,101 @@
  "stories": [
   {
    "tab": "america",
+   "date": "2026-12-02",
+   "category": "Sports",
+   "source": "Reuters",
+   "headline": "NBA roundup: Clippers take down Suns to end 7-game skid",
+   "url": "https://www.reuters.com/sports/nba-roundup-clippers-take-down-suns-end-7-game-skid--flm-2026-12-02/",
+   "summary": "Darius Garland scored 28 points with five 3-pointers and Brandon Ingram tied a season high with 18 as the Los Angeles Clippers ended a seven-game losing streak with a 104-94 win at Phoenix on Tuesday, Reuters reports via Field Level Media. Elsewhere, Giannis Antetokounmpo's 27 points and go-ahead layup lifted Miami past Atlanta 105-100, Utah rallied from 21 down to stun Golden State 114-110 behind Ace Bailey's season-best 26, Tyrese Maxey scored 29 as Philadelphia beat Memphis 103-97, and Kevin Durant had 23 points and nine assists in Houston's fifth straight win, 119-114 over Toronto."
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-02",
+   "category": "Education",
+   "source": "HBCU News",
+   "headline": "10-year-old granted pre-admission to Morgan State University, becomes school's youngest donor",
+   "url": "https://hbcunews.com/2026/12/02/10-year-old-granted-pre-admission-to-morgan-state-university-becomes-schools-youngest-donor/",
+   "summary": "Morgan State University has recognised 10-year-old Xavier Leonard as its youngest donor and surprised him at home with a letter of pre-admission, HBCU News reports. Xavier began giving about 20 percent of his allowance to the university at age 8 after attending its STEM-focused summer camp, and presented a $100 check from his savings during a visit to President David K. Wilson's office; Wilson and enrollment vice president Kara Turner delivered the pre-admission letter in person, and Xavier, who reads since age three and hopes to become an astronaut, said he gives because he cares about the school and its community."
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-02",
+   "category": "Education",
+   "source": "HBCU News",
+   "headline": "Jackson State University inaugurates first female alumna president Dr. Denise Jones Gregory",
+   "url": "https://hbcunews.com/2026/12/02/jackson-state-university-inaugurates-first-female-alumna-president-dr-denise-jones-gregory/",
+   "summary": "Jackson State University has inaugurated Dr. Denise Jones Gregory, its first female alumna president, at a ceremony Tuesday that packed the Lee E. Williams Athletics and Assembly Center, HBCU News reports. Gregory, the university's 14th president, had served as interim president since May 2025 after working as provost and vice president for academic affairs, and was selected by the Mississippi Institutions of Higher Learning board in April; she said returning home to lead her alma mater was the harvest of seeds her parents sowed, tended by the village of Jackson State."
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-02",
+   "category": "History and Heritage",
+   "source": "HBCU News",
+   "headline": "Shaw University: “Mother Shaw” celebrates birthday",
+   "url": "https://hbcunews.com/2026/12/02/shaw-university-mother-shaw-celebrates-birthday/",
+   "summary": "Shaw University in Raleigh, North Carolina, is marking 161 years since its founding on December 1, 1865, when it began as theological instruction for formerly enslaved African Americans and became the first historically Black institution of higher education in the South, HBCU News reports. Known as “Mother Shaw” because its graduates and annexes helped seed North Carolina A&T, North Carolina Central, Elizabeth City State and Fayetteville State, the university educated more than 400 Black physicians through its Leonard Medical School and hosted the April 1960 meeting, organised by alumna Ella Baker, that founded the Student Nonviolent Coordinating Committee."
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-02",
+   "category": "Technology",
+   "source": "Legalbrief",
+   "headline": "Nigeria in digital co-operation with African countries",
+   "url": "https://www.legalbrief.co.za/diary/legalbrief-africa-new/story/nigeria-to-sign-digital-services-agreement-with-five-african-countries/print/",
+   "summary": "Nigeria expects to sign an agreement with Ghana, Rwanda, Kenya, South Africa and Egypt this month to make it easier for digital-service companies to expand across their markets, Legalbrief reports, citing Trade and Investment Minister Jumoke Oduwole via Polity and Reuters. The deal, due at an African Continental Free Trade Area Council of Ministers meeting in Zimbabwe, follows a regulatory roundtable with the six countries' central banks and trade ministries, and is aimed at helping Nigerian technology and fintech companies scale into the markets their businesses most wanted to enter.",
+   "country": "Nigeria"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-02",
+   "category": "Politics and Policy",
+   "source": "Metro TV Online",
+   "headline": "Ghana to host former African leaders for high-level dialogue on changing global order",
+   "url": "https://metrotvonline.com/ghana-to-host-former-african-leaders-for-high-level-dialogue-on-changing-global-order/",
+   "summary": "Ghana will host former African presidents, prime ministers and other continental figures in Accra on Thursday, December 3, for a high-level dialogue on Africa's position in a changing global order, Metro TV Online reports. The meeting, convened under President John Dramani Mahama ahead of his assumption of African Union leadership in 2027, is expected to draw Olusegun Obasanjo, Goodluck Jonathan, Uhuru Kenyatta, Thabo Mbeki and Ellen Johnson Sirleaf, among others, and may evolve into a standing Pan-African Council for International Relations advising the AU.",
+   "country": "Ghana"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-02",
+   "category": "Environment",
+   "source": "SAnews",
+   "headline": "SAWS releases seasonal outlook for summer, early autumn",
+   "url": "https://www.sanews.gov.za/south-africa/saws-releases-seasonal-outlook-summer-early-autumn",
+   "summary": "The South African Weather Service has forecast a greater likelihood of above-normal temperatures and below-normal rainfall across much of South Africa during summer and early autumn, SAnews reports. The seasonal outlook, covering December 2026 to April 2027 and reflecting a very strong El Niño, shows the driest signal most pronounced in the west, with a lower likelihood of below-normal rainfall in the east and north-east; the service stressed the outlook is probability-based guidance, not a prediction for any single day or district.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-02",
+   "category": "Science",
+   "source": "SAnews",
+   "headline": "SA expands footprint in science development",
+   "url": "https://www.sanews.gov.za/south-africa/sa-expands-footprint-science-development",
+   "summary": "South Africa will host the Africa Science Diplomacy Conference every two years as part of efforts to strengthen Africa's influence in global science diplomacy and advance the African Union's Science, Technology and Innovation Strategy for Africa, SAnews reports. Announced at the inaugural conference's closing in Tshwane, the outcomes include the Tshwane Call to Action, the charter of a new African Research and Technology Organisations Alliance, and a research initiative on Africa's human genetic diversity, with the next conference expected in 2028.",
+   "country": "South Africa"
+  },
+  {
+   "tab": "international",
+   "date": "2026-12-02",
+   "category": "Sports",
+   "source": "Sport News Africa",
+   "headline": "Women's World Cup 2027: Ghana and South Africa make it two wins from two in play-offs",
+   "url": "https://sportnewsafrica.com/en/news/womens-world-cup-2027-ghana-and-south-africa-make-it-two-wins-from-two-in-play/",
+   "summary": "Ghana and South Africa each claimed a second straight win in the 2027 Women's World Cup play-off tournament in Rabat on Tuesday, Sport News Africa reports. Ghana beat Uzbekistan 3-0 with goals from Bénédicte Simon, Chantelle Boye-Hlorkah and Abi Kim, while Thembi Kgatlana's 47th-minute goal gave South Africa a 1-0 win over Ecuador; both sides top their groups on six points, and South Africa need only a draw against Uzbekistan on December 5 to stay in the competition for places at the World Cup in Brazil.",
+   "country": "Ghana"
+  },
+  {
+   "tab": "america",
+   "date": "2026-12-01",
+   "category": "Education",
+   "source": "Black Enterprise",
+   "headline": "Maryland HBCU Demands $6B For Alleged Discriminatory Underfunding",
+   "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/amp/",
+   "summary": "A coalition called ForUMES has filed a federal lawsuit seeking $6 billion in damages, alleging Maryland systematically shortchanged the University of Maryland Eastern Shore, the state's only historically Black land-grant university, compared with the University of Maryland, College Park, since 1890, Black Enterprise reports. The suit, filed October 26 against Governor Wes Moore and state higher-education officials, alleges UMES received about 7 percent of Maryland's land-grant funding while Black residents averaged 21 percent of the state's population, and cites a 2023 federal review that found about $321 million in disparities between 1987 and 2020; Maryland settled a separate HBCU funding case for $577 million in 2021."
+  },
+  {
+   "tab": "america",
    "date": "2026-12-01",
    "category": "Sports",
    "source": "Reuters",
@@ -4233,141 +4328,9 @@
    "headline": "Edinburgh Heat-Protection Tech Firm Draconite Wins £25,000 at KPMG's Black Entrepreneurs' Awards",
    "url": "https://scottishbusinessnews.net/scottish-heat-protection-technology-business-wins-25000-at-kpmgs-black-entrepreneurs-awards/",
    "summary": "Edinburgh-based Draconite, founded by inventor Dr Alisha Fuller-Armah, was named Most Promising Small Business at KPMG UK’s Black Entrepreneurs’ Awards, winning £25,000 for its heat-protection material with applications in aerospace, defence, electric vehicles and construction. Four winners were chosen from 12 finalists and more than 140 entrants, including Creative Nature, BEAME and the Black British Initiative, and all finalists join a 12-month acceleration programme."
-  },
-  {
-   "tab": "america",
-   "date": "2026-11-02",
-   "category": "Education",
-   "source": "HBCU News",
-   "headline": "Morgan State Breaks Enrollment Record at 12,119 Students While Pursuing a Historic Public HBCU Medical School",
-   "url": "https://hbcunews.com/2026/11/02/morgan-state-university-breaks-enrollment-record-pursues-historic-hbcu-medical-school/",
-   "summary": "Morgan State University has passed 12,000 students for the first time, reporting 12,119 students for fall 2026, up 5 percent in its sixth straight enrollment record and making it the nation’s third-largest HBCU, with Black male enrollment up 10.3 percent to 3,613. The Baltimore university is also developing its own nonprofit M.D. program, backed by a $1.75 million Robert Wood Johnson Foundation grant, which would be the first medical school operated by a public HBCU."
-  },
-  {
-   "tab": "america",
-   "date": "2026-11-02",
-   "category": "Technology",
-   "source": "AfroTech",
-   "headline": "Alabama A&M Student Wins Grand Prize for Internably, a Networking Platform for Student Interns",
-   "url": "https://afrotech.com/alabama-hbcu-student-awarded-grand-prize-for-networking-platform",
-   "summary": "Bryson Hannah, a 21-year-old Alabama A&M mechanical engineering student, won the grand prize at the 2026 HBCU Business Pitch Competition during Magic City Classic week for Internably, his platform connecting student interns by city, company and university. Hannah received $4,000 plus $1,000 in earlier-round funding to develop the app ahead of a November iOS launch, in a competition that drew 51 teams from ten Alabama HBCUs pitching for a share of $20,000."
-  },
-  {
-   "tab": "america",
-   "date": "2026-11-02",
-   "category": "Education",
-   "source": "EIN Presswire",
-   "headline": "UMES Opens Applications for First Doctor of Veterinary Medicine Program at a Public HBCU",
-   "url": "https://foodsafety.einnews.com/pr_news/953957050/umes-opens-applications-for-first-doctor-of-veterinary-medicine-program-at-a-public-hbcu",
-   "summary": "The University of Maryland Eastern Shore has opened applications for the inaugural class of its Doctor of Veterinary Medicine program, Maryland’s first in-state veterinary school and the first at a public HBCU, with the three-year program set to begin in summer 2027. The school notes that just 1.6 percent of U.S. veterinarians were Black in 2025, and applications are due January 15, 2027."
-  },
-  {
-   "tab": "international",
-   "date": "2026-11-02",
-   "category": "Sports",
-   "source": "Ghana Sports News",
-   "country": "Ghana",
-   "headline": "Ghana Rugby Eagles Women Arrive in Kenya Ahead of 2026 Africa Women's Sevens",
-   "url": "https://www.ghsportsnews.com/ghana-rugby-eagles-women-arrive-in-kenya-ahead-of-2026-africa-womens-sevens/",
-   "summary": "Ghana’s women’s rugby sevens team, the Rugby Eagles, have arrived in Nairobi for the 2026 Africa Women’s Sevens on November 7-8 at the RFUEA Grounds, where 11 nations will compete for continental honours and a World Rugby SVNS 3 qualification spot. Ghana, ranked seventh in Africa, are drawn in Pool B with hosts Kenya, Tunisia and Egypt."
-  },
-  {
-   "tab": "america",
-   "category": "Politics and Policy",
-   "date": "2026-11-02",
-   "headline": "Black Congressman Shomari Figures Runs Strongly in Gerrymandered Alabama District",
-   "source": "Afro-Conscious Media (Associated Press)",
-   "url": "https://afroconsciousmedia.com/2026/11/02/black-democratic-congressman-running-strongly-in-gerrymandered-alabama-district/",
-   "summary": "Rep. Shomari Figures is mounting a strong re-election fight in Alabama's 2nd Congressional District after the Republican-led legislature redrew it to cut its Black voting-age share from 48 to 40 percent following the Supreme Court's Voting Rights Act decision. Figures has rallied Black voters in Montgomery and Tuskegee while campaigning on food, fuel and fertilizer costs in conservative areas, and ad spending in his race against Rhett Marques has climbed to nearly $10 million."
-  },
-  {
-   "tab": "america",
-   "category": "Politics and Policy",
-   "date": "2026-11-02",
-   "headline": "Hakeem Jeffries Won't Rule Out Impeaching Trump if Democrats Win the House",
-   "source": "NewKerala (IANS, reporting ABC News)",
-   "url": "https://www.newkerala.com/news/a/us-congressman-refuses-rule-out-trump-impeachment-if-365.htm",
-   "summary": "House Minority Leader Hakeem Jeffries told ABC News that Democrats have ruled nothing in and nothing out on impeaching President Donald Trump if they win the House in Tuesday's midterms, while keeping their focus on the cost of living. Democrats need a net gain of three seats for a majority, and a win would put Jeffries in line to become the first Black Speaker in American history."
-  },
-  {
-   "tab": "america",
-   "category": "History and Heritage",
-   "date": "2026-11-02",
-   "headline": "Columbia Weighs Task Force to Protect African American Heritage Trail Properties",
-   "source": "Columbia Daily Tribune",
-   "url": "https://www.columbiatribune.com/story/news/local/2026/11/02/columbia-city-council-could-form-historic-preservation-task-force/92512545007/",
-   "summary": "Columbia's City Council was set to consider creating a Mayor's Task Force for the African American Heritage Trail at its November 2 meeting, to review trail sites and recommend which should receive historic preservation overlay zoning. Only five Columbia properties currently carry that protection, and the council was also to hear an update on the historic McKinney Building and its Jazz Age connections."
-  },
-  {
-   "tab": "america",
-   "category": "Culture and Arts",
-   "date": "2026-11-02",
-   "headline": "Dr. Gail Jhonson Releases New Smooth Jazz Single 'Looking Up'",
-   "source": "All About Jazz",
-   "url": "https://www.allaboutjazz.com/news/looking-up-with-the-1st-lady-of-smooth-jazz/",
-   "summary": "Composer, pianist and educator Dr. Gail Jhonson, founding musical director of Norman Brown's band and co-founder of the all-female ensemble Jazz in Pink, has released a new smooth jazz single called Looking Up. The instrumental pairs her piano with Guy Stevenson's guitar and was produced by Burnie Stevenson, adding to a career of more than 40 years and eight CDs."
-  },
-  {
-   "tab": "america",
-   "category": "Sports",
-   "date": "2026-11-02",
-   "headline": "Johnson Scores Twice but Oakwood Falls 4-2 to Tougaloo in HBCUAC Men's Soccer",
-   "source": "HBCU Fan",
-   "url": "https://hbcufan.com/johnson-ii-scores-two-goals-but-oakwood-falls-to-tougaloo-in-mens-soccer/",
-   "summary": "Roger Johnson II scored both Oakwood goals, including the Ambassadors' first lead of the season, but Tougaloo won the HBCU Athletic Conference men's soccer match 4-2 on Sunday behind a hat trick from Helix Owusu. The loss eliminated Oakwood from tournament contention and closed its season at 0-8 overall."
-  },
-  {
-   "tab": "international",
-   "category": "Technology",
-   "date": "2026-11-02",
-   "headline": "Akuna Group and Google Launch Free $1 Million AI Filmmaking Programme for Creators in Five African Countries",
-   "source": "The Sun Nigeria",
-   "url": "https://thesun.ng/akuna-group-google-launch-free-ai-filmmaking-programme-for-creators-in-5-african-countries/",
-   "summary": "Akuna Learning, the education arm of Idris Elba's Akuna Group, has opened applications for a tuition-free AI filmmaking programme run with Google and backed by $1 million, open to creators in Ghana, Kenya, Nigeria, Sierra Leone and South Africa until November 15. The year-long programme starts with a 12-week online academy in early 2027, and selected teams go on to receive mentoring and production funding while keeping ownership of their films.",
-   "country": "Africa"
-  },
-  {
-   "tab": "international",
-   "category": "Entertainment",
-   "date": "2026-11-02",
-   "headline": "Facebook Partners With Funke Akindele to Celebrate Nigerian Storytelling Through 'The Four' Premieres",
-   "source": "ITEdgeNews",
-   "url": "https://www.itedgenews.africa/facebook-partners-with-funke-akindele-to-celebrate-nigerian-storytelling-through-the-four-premieres/",
-   "summary": "Facebook has partnered with Nollywood filmmaker Funke Akindele to support the London world premiere and Lagos homecoming premiere of her new film The Four. The collaboration will spotlight Nigerian creators at home and in the diaspora and how they use the platform to reach younger audiences and share Nigerian stories worldwide.",
-   "country": "Nigeria"
-  },
-  {
-   "tab": "international",
-   "category": "Justice",
-   "date": "2026-11-02",
-   "headline": "Kenya Brings International Investigators Together to Tackle Digital and Cross-Border Crime",
-   "source": "Capital FM",
-   "url": "https://capitalfm.africa/kenya-brings-international-investigators-together-to-tackle-rising-digital-and-cross-border-crime/",
-   "summary": "Kenya has opened a seven-day International Police Association investigations seminar in Nairobi, bringing together law enforcement, banks and security agencies from countries including Nigeria, Japan, the United States and Sri Lanka. Running November 1 to 7 at the National Criminal Investigations Academy, the programme covers digital fraud, cryptocurrency offences, ransomware, asset tracing and human trafficking.",
-   "country": "Kenya"
-  },
-  {
-   "tab": "international",
-   "category": "Business",
-   "date": "2026-11-02",
-   "headline": "Black Women Invest Brings More Than 20 Investors to Ghana for 2026 Real Estate and Cultural Tour",
-   "source": "Africa Business Insight",
-   "url": "https://africabusinessinsight.com/black-women-invest-brings-20-investors-to-ghana-for-2026-tour/",
-   "summary": "More than 20 participants joined the Black Women Invest and Seso Global real estate and cultural tour in Accra, touring developments, meeting developers and viewing land after a four-part webinar series on buying in Ghana. The tour produced numerous sales, and the next edition is set for July 18 to 25, 2027, including a Cape Coast visit and a citizenship and residency day.",
-   "country": "Ghana"
-  },
-  {
-   "tab": "international",
-   "category": "Politics and Policy",
-   "date": "2026-11-02",
-   "headline": "African Leaders Adopt 19-Point Accra Declaration on Reparations and Economic Integration",
-   "source": "The Sun Nigeria",
-   "url": "https://thesun.ng/african-leaders-adopt-19-point-accra-declaration-on-reparations-economic-integration/",
-   "summary": "African leaders, former presidents and traditional rulers at the third Elevate Africa Convening in Accra adopted a 19-point declaration calling for reparatory justice, return of cultural property, deeper economic integration and easier movement across African borders. Signatories including former Nigerian President Goodluck Jonathan and Sierra Leonean President Julius Maada Bio also urged faster AfCFTA implementation and stronger diaspora return pathways.",
-   "country": "Ghana"
   }
  ],
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "window_days": 30,
  "categories": [
   "Politics and Policy",
