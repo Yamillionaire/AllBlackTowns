@@ -144,7 +144,7 @@ def esc(s):
 # live in the templates now so a rebuild can never wipe them. Formatting is
 # json.dumps(indent=2, ensure_ascii=False) to match the shipped pages exactly.
 SITE_URL = "https://www.allblacktowns.com"
-CANONICAL = ("All Black Towns documents 120 historic Black towns in the United States: "
+CANONICAL = ("All Black Towns documents historic Black towns in the United States: "
              "where each town is, how it was founded, what happened to it, and the original "
              "song written for it. The site carries a page for every town, an interactive map, "
              "in-depth research dossiers with lessons for teachers, and a growing international "
@@ -165,14 +165,12 @@ cards = "\n".join(
 
 index_body = f"""
 <header class="hero"><div class="wrap">
-<div class="kicker">A creative universe built on true history &middot; {len(towns)} towns &middot; {len(towns)} original songs</div>
+<div class="kicker">A creative universe built on true history &middot; One town, one song</div>
 <h1>Every Black town<br>has a <em>song.</em></h1>
 <p class="lede">From Boley to Blackdom, Rosewood to Seneca Village - All Black Towns is a creative universe built on the true history of America's Black towns and neighborhoods. Every town is real, and every story really happened - told first in song, and growing into film, story, and study.</p>
 <a class="btn" href="towns.html">Explore the towns</a>
 <a class="btn ghost" href="music.html">Hear the music</a>
 <div class="stats">
-<div class="stat"><div class="num">{len(towns)}</div><div class="lbl">Towns honored</div></div>
-<div class="stat"><div class="num">{len(towns)}</div><div class="lbl">Original songs</div></div>
 <div class="stat"><div class="num">50</div><div class="lbl">States &amp; territories</div></div>
 </div></div></header>
 
@@ -181,13 +179,13 @@ index_body = f"""
 <h2 class="section-title">Towns they tried to erase.</h2>
 <p class="section-sub">Thriving Black municipalities, districts, and settlements - built from nothing after Emancipation, many destroyed by violence, policy, or "progress." Each one gets its name sung back into history.</p>
 <div class="town-grid">{cards}</div>
-<p style="margin-top:34px"><a class="btn ghost" style="margin-left:0" href="towns.html">See all {len(towns)} towns</a></p>
+<p style="margin-top:34px"><a class="btn ghost" style="margin-left:0" href="towns.html">See all the towns</a></p>
 </div></section>
 
 <section class="block alt"><div class="wrap">
 <div class="rule"></div>
 <h2 class="section-title">The music</h2>
-<p class="section-sub">{len(towns)} original songs and counting - each written for a specific town, carrying its history in the lyrics. Human-written words, composed with AI instruments, sung so the names are never forgotten.</p>
+<p class="section-sub">Original songs and counting - each written for a specific town, carrying its history in the lyrics. Human-written words, composed with AI instruments, sung so the names are never forgotten.</p>
 <a class="btn ghost" style="margin-left:0" href="music.html">Browse the catalog</a>
 </div></section>
 """
@@ -205,7 +203,7 @@ towns_body = f"""
 <section class="block"><div class="wrap">
 <div class="rule"></div>
 <h2 class="section-title">The towns</h2>
-<p class="section-sub">{len(towns)} historic Black towns, districts, and settlements - each with its own song. Search by name or filter by state. Tap any town to open its page.</p>
+<p class="section-sub">Historic Black towns, districts, and settlements - each with its own song. Search by name or filter by state. Tap any town to open its page.</p>
 <div class="tools">
 <input id="q" type="text" placeholder="Search towns…" oninput="filterTowns()">
 <select id="st" onchange="filterTowns()"><option value="">All states</option>{state_opts}</select>
@@ -250,7 +248,7 @@ music_body = f"""
 <section class="block"><div class="wrap">
 <div class="rule"></div>
 <h2 class="section-title">The music</h2>
-<p class="section-sub">{len(towns)} original songs - one for every town. Search the catalog by song, town, or state. Every lyric is human-written from historical research; the music is composed with AI instruments. Streaming and downloads open with the store - join the list below to hear each song first.</p>
+<p class="section-sub">Original songs - one for every town. Search the catalog by song, town, or state. Every lyric is human-written from historical research; the music is composed with AI instruments. Streaming and downloads open with the store - join the list below to hear each song first.</p>
 <div class="tools">
 <input id="mq" type="text" placeholder="Search songs or towns..." oninput="filterMusic()">
 <select id="mst" onchange="filterMusic()"><option value="">All states</option>{music_state_opts}</select>
@@ -398,7 +396,7 @@ try:
 <section class="block"><div class="wrap">
 <div class="rule"></div>
 <h2 class="section-title">The map</h2>
-<p class="section-sub">{len(pins)} of {len(towns)} towns are placed on the map. Each pin marks a town's location; for settlements that no longer exist, the pin marks where the town stood. Tap a pin for the town and its song. Every town, mapped or not, is in the <a href="towns.html">full list</a>.</p>
+<p class="section-sub">Every town in the collection is placed on the map. Each pin marks a town's location; for settlements that no longer exist, the pin marks where the town stood. Tap a pin for the town and its song. Every town, mapped or not, is in the <a href="towns.html">full list</a>.</p>
 <div id="townmap" class="townmap" data-rv></div>
 <p class="map-note">Map data &copy; OpenStreetMap contributors. Locations are town-level approximations for a historical archive, not surveyed boundaries.</p>
 </div></section>
@@ -567,14 +565,14 @@ map_ld = ld_script({
 })
 
 pages = {
-    "index.html": page("h", "120 Historic Black Towns and Their Songs",
-        "All Black Towns documents 120 historic Black towns in the United States: how each was founded, what happened to it, and the original song written for it.", index_body, ld=index_ld, url=SITE_URL + "/"),
-    "towns.html": page("t", "120 Historic Black Towns, A to Z",
-        "Browse all 120 historic Black towns honored by All Black Towns, each with its story, its place on the map, and the original song written for it.", towns_body, ld=towns_ld, url=SITE_URL + "/towns.html"),
-    "music.html": page("m", "Original Songs for 120 Black Towns",
-        "Hear the All Black Towns catalog: 120 original songs, one written for every town, each carrying that town's true history in its lyrics.", music_body, url=SITE_URL + "/music.html"),
+    "index.html": page("h", "Historic Black Towns and Their Songs",
+        "All Black Towns documents historic Black towns in the United States: how each was founded, what happened to it, and the original song written for it.", index_body, ld=index_ld, url=SITE_URL + "/"),
+    "towns.html": page("t", "Historic Black Towns, A to Z",
+        "Browse all the historic Black towns honored by All Black Towns, each with its story, its place on the map, and the original song written for it.", towns_body, ld=towns_ld, url=SITE_URL + "/towns.html"),
+    "music.html": page("m", "Original Songs for Black Towns",
+        "Hear the All Black Towns catalog: original songs, one written for every town, each carrying that town's true history in its lyrics.", music_body, url=SITE_URL + "/music.html"),
     "about.html": page("a", "About: Preserving Black Town History",
-        "All Black Towns is an education and preservation project by The Elements of Hip Hop, documenting 120 historic Black towns and the songs written for them.", about_body, url=SITE_URL + "/about.html"),
+        "All Black Towns is an education and preservation project by The Elements of Hip Hop, documenting historic Black towns and the songs written for them.", about_body, url=SITE_URL + "/about.html"),
     "education.html": page("ed", "Curriculum: Dossiers and Lessons",
         "The All Black Towns curriculum: town dossiers, chapter films, and lesson plans built on the true history of America's Black towns, free for classrooms.", education_body, url=SITE_URL + "/education.html"),
     "share.html": page("sh", "Share a Town: Add to the Record",
@@ -582,7 +580,7 @@ pages = {
 }
 if map_body:
     pages["map.html"] = page("mp", "Interactive Map of Historic Black Towns",
-        "Explore an interactive map of 120 historic Black towns across the United States, each pin carrying the town's story and the song written for it.", map_body, ld=map_ld, url=SITE_URL + "/map.html")
+        "Explore an interactive map of historic Black towns across the United States, each pin carrying the town's story and the song written for it.", map_body, ld=map_ld, url=SITE_URL + "/map.html")
 for name, content in pages.items():
     open(f"{SITE}/{name}", "w").write(content)
     print(f"Wrote {name} ({len(content)//1024} KB)")
