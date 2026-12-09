@@ -4,6 +4,150 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-09",
+      "category": "Sports",
+      "source": "Reuters",
+      "headline": "Spurs ride Victor Wembanyama's hot start to NBA Cup final berth",
+      "url": "https://www.reuters.com/sports/spurs-ride-victor-wembanyamas-hot-start-nba-cup-final-berth--flm-2026-12-09/",
+      "summary": "Victor Wembanyama scored 20 of his game-high 35 points in the first quarter as San Antonio beat Memphis 109-91 on Tuesday to reach the NBA Cup final for a second straight year, Reuters reports via Field Level Media. Stephon Castle added 20 points and De'Aaron Fox had 13 points and seven assists for the Spurs, who led wire to wire and will play Boston for the title on Friday in Indianapolis; Cedric Coward led Memphis with 17 points."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Sports",
+      "source": "Reuters",
+      "headline": "Jayson Tatum, Celtics beat Hawks to advance to NBA Cup Final",
+      "url": "https://www.reuters.com/sports/basketball/jayson-tatum-celtics-beat-hawks-advance-nba-cup-final--flm-2026-12-09/",
+      "summary": "Jayson Tatum led all scorers with 33 points and grabbed 10 rebounds as Boston beat Atlanta 111-97 on Tuesday in the NBA Cup semifinals, Reuters reports via Field Level Media. Tatum hit 7 of 11 three-pointers, Payton Pritchard added 20 points and Derrick White 16 for the Celtics, who outscored the Hawks 22-14 in the fourth quarter; Onyeka Okongwu had 19 points, 14 rebounds and eight assists for Atlanta, and Boston advances to Friday's final in Indianapolis."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Business | Country: South Africa",
+      "source": "Reuters",
+      "headline": "South Africa agrees $1 billion New Development Bank loan for passenger rail upgrades",
+      "url": "https://www.reuters.com/world/africa/south-africa-agrees-1-billion-new-development-bank-loan-passenger-rail-upgrades-2026-12-09/",
+      "summary": "South Africa's government has signed a $1 billion loan agreement with the New Development Bank to support a passenger rail improvement project, the National Treasury said on Wednesday, Reuters reports. The money will modernise signalling and telecommunications across six passenger rail corridors in a project running to 2029 that targets higher train frequency, faster average speeds and growth in annual ridership on high-density urban routes; the 16-year loan carries a three-year grace period."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Business | Country: Nigeria",
+      "source": "Reuters",
+      "headline": "Nigeria's Dangote group plans $68 billion expansion across Africa",
+      "url": "https://www.reuters.com/business/energy/nigerias-dangote-group-plans-68-billion-expansion-across-africa-2026-12-09/",
+      "summary": "Nigeria's Dangote Industries plans to invest at least $68 billion by 2030 to expand oil refining, fertiliser and cement production and develop mining and power projects across Africa, senior executives said on Tuesday, Reuters reports. The plan for Aliko Dangote's conglomerate includes a new 700,000-barrel-a-day refinery in Egypt, doubling the Lagos refinery to 1.4 million barrels a day, a pipeline carrying refined products to West African markets and 10 gigawatts of power capacity; more than two-thirds of the spending is earmarked for refining."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Business | Country: Ethiopia",
+      "source": "Reuters",
+      "headline": "Carrefour becomes first global supermarket chain to have stores in Ethiopia",
+      "url": "https://www.reuters.com/world/africa/carrefour-becomes-first-global-supermarket-chain-have-stores-ethiopia-2026-12-09/",
+      "summary": "Carrefour became the first global supermarket chain to have stores in Ethiopia on Wednesday, a further step in the Horn of Africa country's opening of its economy to overseas investment, Reuters reports. The first three Carrefour-branded stores opened in Addis Ababa under a franchise partnership with MIDROC Investment Group, owned by Ethiopian-born Saudi billionaire Mohammed Hussein Ali Al-Amoudi, and Trade Minister Yasmin Wohabrebbi said there are plans for 30 branded stores over the next 18 months."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Travel | Country: Mozambique",
+      "source": "Reuters",
+      "headline": "Ethiopian Airlines to manage Mozambique's national carrier",
+      "url": "https://www.reuters.com/world/africa/ethiopian-airlines-manage-mozambiques-national-carrier-2026-12-09/",
+      "summary": "Mozambique signed a deal on Tuesday for Ethiopian Airlines, Africa's biggest airline, to manage its state-owned national carrier AirMozambique, Reuters reports. The management contract, signed during Ethiopian Prime Minister Abiy Ahmed's visit, is a step toward modernising and restructuring an airline that has faced financial difficulties for years, President Daniel Chapo said; Ethiopian Airlines CEO Mesfin Tasew said the deal involves no equity stake, only management."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Justice | Country: Nigeria",
+      "source": "Reuters",
+      "headline": "Gunmen kidnap students and kill teacher in Nigeria's Kogi state, lawmaker says",
+      "url": "https://www.reuters.com/world/africa/gunmen-kidnap-students-kill-teacher-nigerias-kogi-state-lawmaker-says-2026-12-09/",
+      "summary": "Gunmen abducted an unspecified number of students and killed a teacher in an attack on Ogga-Ogbom Grammar School in Nigeria's central Kogi state, federal lawmaker Leke Abejide said on Wednesday, Reuters reports. Several other teachers were wounded in Tuesday's raid before the gunmen fled with the students to a nearby forest; Abejide condemned the attack and said rescue efforts were under way, urging federal and state authorities to tighten security around schools and remote communities."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Money | Country: Namibia",
+      "source": "Reuters",
+      "headline": "Namibia holds rates as it allows October hike time to work through economy",
+      "url": "https://www.reuters.com/world/africa/namibia-holds-rates-it-allows-october-hike-time-work-through-economy-2026-12-09/",
+      "summary": "Namibia's central bank left its main interest rate unchanged at 7.00 percent on Wednesday, despite inflation rising to 6.5 percent in November, its highest in more than three years, Reuters reports. Governor Ebson Uanguta said the monetary policy committee wanted more time for October's 25-basis-point hike to transmit through the economy amid subdued domestic activity and resilient foreign reserves; the bank raised its 2026 growth forecast to 2.6 percent but cut 2027 to 2.0 percent, citing foot-and-mouth disease and El Niño-linked weather."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Sports | Country: South Africa",
+      "source": "Reuters",
+      "headline": "South Africa assistant coach Stick gets two-match ban",
+      "url": "https://www.reuters.com/sports/south-africa-assistant-coach-stick-gets-two-match-ban-2026-12-09/",
+      "summary": "South Africa assistant coach Mzwandile Stick has been given a two-match ban for comments about officiating during last month's Nations Championship, the competition organisers announced on Wednesday, Reuters reports. An independent disciplinary committee found Stick's comments, made ahead of the Ireland match in Dublin, attacked the impartiality and integrity of disciplinary committees and the process that cleared Ireland flyhalf Sam Prendergast; the ban covers all match-day activities, including coaching, entering the stadium and media duties."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-08",
+      "category": "Sports",
+      "source": "Black Enterprise",
+      "headline": "Angel Reese Is The Highest-Paid Black Woman In Professional Basketball",
+      "url": "https://www.blackenterprise.com/angel-reese-highest-paid-black-woman-professional-basketball/",
+      "summary": "Atlanta Dream forward Angel Reese is the highest-paid Black woman in professional basketball for a second straight year, earning an estimated $14.4 million in 2026 in Sportico's ranking of the world's highest-paid female athletes, Black Enterprise reports. Reese ranked No. 11 overall and second among WNBA players, and was the only Black WNBA player in the top 20; about $14 million came from endorsements with brands including Reebok, Victoria's Secret, Mattel and Reese's, against $446,000 in basketball compensation."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-08",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Roscoe’s Chicken ’N Waffles Halts Operations After 5 Decades In Business",
+      "url": "https://www.blackenterprise.com/roscoes-chicken-n-waffles-halts-operations-after-5-decades-in-the-business/",
+      "summary": "Roscoe's House of Chicken 'N Waffles has suspended operations at all six of its Southern California restaurants after 51 years in business, Black Enterprise reports. The Black-owned chain, founded in 1975 by Harlem native Herb Hudson, announced the decision on December 5 and closed immediately in Hollywood, South Los Angeles, Long Beach, Inglewood, Anaheim and on La Brea Avenue; court records in its Chapter 7 bankruptcy show a trustee sought closures to sell company properties, and the company said it hopes to reopen but gave no timeline."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-08",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "40 Years Of Excellence: Michael Hyter And The ELC Chart The Future Of Black Leadership",
+      "url": "https://www.blackenterprise.com/40-years-excellence-michael-hyter-elc-chart-the-future-black-leadership/",
+      "summary": "As the Executive Leadership Council marks its 40th anniversary, president and CEO Michael C. Hyter is calling for greater investment in Black executive talent, Black Enterprise reports. Founded in 1986 by 19 Black executives to raise money for Bishop College, the ELC now counts 878 members who collectively hold 777 board seats across 709 publicly traded companies; Hyter aims to expand its global reach, grow scholarship recipients to 500 and extend leadership programmes to 8,000 participants."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-08",
+      "category": "Science",
+      "source": "AfroTech",
+      "headline": "Spelman College Awarded $400K Grant From NASA For Earth Science Education And Research",
+      "url": "https://afrotech.com/spelman-college-awarded-400k-grant-from-nasa",
+      "summary": "Spelman College has received a $400,000 NASA grant to support Earth science education and research and expand STEM career pathways at the Atlanta HBCU, AfroTech reports, citing a UNCF press release. With Stony Brook University and NASA's Marshall Space Flight Center, Spelman will study how ozone exposure relates to plant injury in Atlanta using TEMPO satellite data and observations from its Ozone Garden, and the award will build a STEM graduate-school pipeline with Stony Brook, principal investigator Jessica Terrien said."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-08",
+      "category": "Technology",
+      "source": "AfroTech",
+      "headline": "YouTube Expands Protections For Artists Seeking Control Over Their Voice And Likeness In AI Era",
+      "url": "https://afrotech.com/youtube-expands-protections-for-artists-in-ai-era",
+      "summary": "YouTube is extending its likeness-detection technology to singing voices, so participating artists can find AI-generated content that simulates their voice and choose whether to request its removal, AfroTech reports. Fully AI-generated songs will no longer be eligible for subscription payouts, directing more earnings to human artists, and labels on YouTube and YouTube Music will distinguish songs made primarily with AI from those made by real artists."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-08",
+      "category": "Politics and Policy",
+      "source": "The Baltimore Banner",
+      "headline": "Aisha Braveboy declares end to ‘era of invisibility’ in inaugural address",
+      "url": "https://www.thebanner.com/politics-power/local-government/prince-georges-inaugurations-CJBD2CVMKZGVTBYHWQ4EFHWNHA/",
+      "summary": "Aisha Braveboy was sworn in Monday for her first full term as Prince George's County executive, declaring an end to an 'era of invisibility' for overlooked neighbourhoods, small and minority businesses, seniors and people with disabilities, The Baltimore Banner reports. Braveboy, sworn in alongside all 11 County Council members at National Harbor, announced a new county Office of Agriculture and pledged to prioritise school funding, community engagement and local businesses as the county faces a projected $151 million budget deficit."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-08",
+      "category": "Politics and Policy | Country: Nigeria",
+      "source": "Reuters",
+      "headline": "Nigeria's Tinubu signs state police amendment bill into law",
+      "url": "https://www.reuters.com/world/africa/nigerias-tinubu-signs-state-police-amendment-bill-into-law-2026-12-08/",
+      "summary": "Nigerian President Bola Tinubu signed a constitutional amendment into law on Tuesday creating state police in Africa's most populous country, ending decades of exclusive federal control over policing, Reuters reports. The amendment won approval from 28 of Nigeria's 36 state legislatures, above the 24-state threshold for constitutional change, and will let states establish and oversee their own police services alongside federal structures in one of the biggest overhauls of Nigeria's security architecture in years."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-08",
       "category": "Politics and Policy",
       "source": "All News Black Women",
@@ -4141,153 +4285,9 @@
       "headline": "SPCR Project Shortlisted for Black Research Consortium Award",
       "url": "https://spcr.nihr.ac.uk/news/spcr-project-black-research-consortium-award/",
       "summary": "A project led by the NIHR School for Primary Care Research, with researchers from the Universities of Keele, Nottingham and Manchester, has been shortlisted for the University Initiative Award at the inaugural Black Research Consortium Awards 2026, with the winners to be announced in Liverpool later this month. The Black in Primary Care Research Leadership Project examined how systemic inequalities, racism and inequitable academic practices create barriers to career progression for researchers of Black heritage, and identified practical steps including proactive leadership, tailored career support and greater visibility of Black role models."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Entertainment",
-      "source": "HBCU Gameday",
-      "headline": "HBCU Band Records Music for Muhammad Ali Biopic Trailer",
-      "url": "https://hbcugameday.com/2026/11/08/hbcu-band-muhammad-ali-biopic-trailer/",
-      "summary": "Virginia State University's Trojan Explosion Marching Band recorded the music for the official promotional trailer of The Greatest, Prime Video's eight-part biographical drama about Muhammad Ali, working on campus in Ettrick with trailer composer Mic Ferrante under band director Dr. Taylor Whitehead. The series, executive produced by Michael B. Jordan, Shawn 'Jay-Z' Carter and Ali's widow Lonnie Ali and starring Jaalen Best as the young Ali, is now streaming all eight episodes, giving the HBCU band and VSU's music production students a credit on a major entertainment campaign."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Sports",
-      "source": "HBCU Sports",
-      "headline": "Benedict secures SIAC Championship clash with Kentucky State",
-      "url": "https://hbcusports.com/2026/11/07/benedict-secures-siac-championship-clash-with-kentucky-state/",
-      "summary": "Benedict beat Central State 45-38 to reach the SIAC championship game for the fourth time in five seasons, closing the regular season 9-1 on a six-game winning streak behind quarterback Jett Peddy's 265 passing yards, two touchdowns and 46 rushing yards. The Tigers led 38-14 at half-time, held off a 17-point third-quarter Marauders rally, and sealed the win when an unsportsmanlike penalty on a late punt kept the ball in their hands; they will face Kentucky State, 34-10 winners over Morehouse, in the first SIAC final with no team from Georgia or Alabama."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "JCSU Football Sets Up CIAA Championship Rematch",
-      "url": "https://hbcugameday.com/2026/11/07/jcsu-football-ciaa-championship-rematch/",
-      "summary": "Johnson C. Smith beat Livingstone 27-14 in Saturday's Commemorative Classic to return to the CIAA championship game, setting up a November 14 rematch in Durham with No. 1 seed Virginia Union, the team JCSU beat a year ago to end a 56-year title drought. Fabian Duncan rushed for 148 yards and two touchdowns on 37 carries as the Golden Bulls, the No. 2 seed at 7-1 in conference play, built a 20-0 lead through three quarters against the oldest rivalry in Black college football."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Justice",
-      "source": "Louisiana First News (WGHP)",
-      "headline": "2 dead, 3 hurt, 2 charged in separate shootings in North Carolina, police say",
-      "url": "https://www.louisianafirstnews.com/home/2-dead-3-hurt-2-charged-in-separate-shootings-in-north-carolina-police-say/",
-      "summary": "Winston-Salem police have charged 20-year-old Ziyaire Antonyo Spinks with murder, assault with a deadly weapon with intent to kill inflicting serious injury, and felony possession of a firearm on educational property in the first of two shootings on the Winston-Salem State University campus during homecoming, in which 19-year-old Peyton Izaia Patterson was killed and a 22-year-old woman was wounded and later released from hospital. Spinks, who was given no bond, and 18-year-old Cequan Warren Brower, charged with affray, were neither of them WSSU students, police said the first shooting followed a fight, and no arrests had been made in the second shooting, at Victory Circle and Cromartie Street, which left two more people in hospital."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Community",
-      "source": "HBCU Gameday",
-      "headline": "HBCU on-campus shooting leaves one dead, three shot following homecoming",
-      "url": "https://hbcugameday.com/2026/11/08/hbcu-on-campus-shooting-leaves-one-dead-three-shot-following-homecoming/",
-      "summary": "Two separate shootings on the Winston-Salem State University campus on Saturday night, during the HBCU's homecoming weekend, left one person dead and three others shot, Winston-Salem police said. Police received the first call at about 9:45 p.m. on November 7, Forsyth County EMS took three victims to hospital, and investigators had not released the dead person's identity, said whether any victim was a student, or whether the two incidents were connected."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Politics and Policy",
-      "source": "The Denver Focal (Focal News)",
-      "headline": "Bacon Wins Speaker Bid, Making History as Colorado's First Black Woman to Lead House",
-      "url": "https://focalnews.org/denver-co/politics/bacon-wins-speaker-bid-making-history-as-colorados-first-black-woman-to-lead-house",
-      "summary": "State Rep. Jennifer Bacon of Denver has won her Democratic colleagues' backing to become the next speaker of the Colorado House, making her the first Black woman to lead the chamber. Bacon, the assistant majority leader, defeated Rep. Andrew Boesenecker in the caucus vote and will lead a chamber where Democrats hold 49 of 65 seats after the midterms."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Sports",
-      "source": "USA TODAY",
-      "headline": "Coco Gauff vs Jessica Pegula headlines WTA Finals opening day: Draw, format, everything to know",
-      "url": "https://www.usatoday.com/story/sports/tennis/2026/11/08/wta-finals-indian-wells-format-schedule-prize-money/92628583007/",
-      "summary": "The 2026 WTA Finals open on Sunday, November 8 at Indian Wells with Coco Gauff facing Jessica Pegula in the headline match of day one, the pair tied 5-5 in their head-to-head with Gauff winning both meetings this year, at Wimbledon and in the Cincinnati final. Defending champion and world No. 1 Elena Rybakina has withdrawn for an undisclosed medical reason and is replaced by Marta Kostyuk, and the eight-player round-robin event runs to November 15 with a $10 million prize pool."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-08",
-      "category": "Sports",
-      "source": "HBCU Sports",
-      "headline": "Brawl overshadows Arkansas-Pine Bluff’s 35-32 comeback win over Grambling",
-      "url": "https://hbcusports.com/2026/11/08/brawl-overshadows-uapbs-35-32-comeback-win-at-grambling/",
-      "summary": "Arkansas-Pine Bluff's 35-32 comeback win at Grambling State on Saturday was overshadowed by a postgame brawl between players from both teams that took several minutes to bring under control. Grambling apologised the same night, said those involved would face disciplinary action, and UAPB coach Alonzo Hampton called the incident embarrassing; on the field, the Golden Lions rallied from 25-21 down in the fourth quarter behind Jaylen Jennings' touchdown run and DaeDae Allen's 76-yard punt-return score to stay in the SWAC West race at 6-3."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Business | Country: Ghana",
-      "source": "Accra Street Journal",
-      "headline": "Mahama Unveils $9 Billion New Economy Plan Targeting Jobs And Volta Infrastructure",
-      "url": "https://accrastreetjournal.com/2026/11/08/mahama-unveils-9-billion-new-economy-plan-targeting-jobs-and-volta-infrastructure/",
-      "summary": "President John Dramani Mahama says Ghana will invest more than $9 billion in job-creating sectors between 2027 and 2030 under a New Economy programme targeting textiles, garments, commercial agriculture, hospitality and tourism, with the details to be set out in the 2027 budget that Finance Minister Cassiel Ato Forson presents this week. Announced at the Hogbetsotso Festival, the plan includes a 200-acre light industrial zone at Keta for textile and garment production, commissioned through Ghana Exim Bank and expected to create 3,000 jobs initially and up to 10,000 at full operation, alongside coastal protection funding and progress on the proposed Keta Port."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Politics and Policy | Country: South Africa",
-      "source": "Newsday",
-      "headline": "2026 Election Results Winners and Losers: Catastrophe for the ANC and EFF and good news for the DA, ActionSA, VF Plus, and PA",
-      "url": "https://newsday.co.za/south-africa/36362/2026-election-results-winners-and-losers-catastrophe-for-the-anc-and-eff-and-good-news-for-the-da-actionsa-vf-plus-and-pa/",
-      "summary": "South Africa's ANC has recorded its worst local election result since 1994, falling to 30.76 percent with 99.95 percent of voting districts counted, down 15 points on 2021, a result secretary-general Fikile Mbalula called catastrophic for the movement. The DA took 24.64 percent, Jacob Zuma's MK Party 9.76 percent and the EFF 6.22 percent, while ActionSA was the biggest gainer at 5.67 percent, and with the DA holding an outright majority only in Cape Town, coalition talks will decide most big-city governments."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Sports | Country: Uganda",
-      "source": "Scrummage Africa",
-      "headline": "Uganda Lady Cranes win 2026 Africa Women's 7s to qualify SVNs 3",
-      "url": "https://scrummage.co.ke/2026/11/08/uganda-win-africa-womens-7s/",
-      "summary": "Uganda's Lady Cranes won their first Africa Women's Sevens title with a 33-0 win over Tunisia in the final at Nairobi's RFUEA Grounds, Lydia Namabiro scoring a hat-trick, and qualified for World Rugby's SVNS 3 in Dubai in December. Hosts Kenya took third place with a 27-7 bronze-final win over Zimbabwe after losing their semi-final to Uganda, and Zambia beat South Africa for the second time in the tournament to finish fifth."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Sports | Country: Kenya",
-      "source": "Capital FM",
-      "headline": "Kenya’s Rising Lionesses to receive handsome reward after historic gold at Dakar Olympics",
-      "url": "https://capitalfm.africa/kenyas-rising-lionesses-to-receive-handsome-reward-after-historic-gold-at-dakar-youth-olympics/",
-      "summary": "Kenya's junior women's rugby sevens team, the Rising Lionesses, will each receive Ksh 250,000 in reward for winning gold at the Dakar Youth Olympic Games, Sports Principal Secretary Elijah Mwangi announced at a dinner for the team on Saturday night. The side's 17-12 win over Australia made them Kenya's first team sport to win an Olympic gold medal, and Mwangi urged the Kenya Rugby Union to build the squad toward the World Rugby Series and a World Cup."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Justice | Country: Kenya",
-      "source": "Capital FM",
-      "headline": "Police seize 454kg of suspected methamphetamine worth Sh3.6bn in Kwale",
-      "url": "https://capitalfm.africa/police-seize-454kg-of-suspected-methamphetamine-worth-sh3-6bn-in-kwale/",
-      "summary": "Kenyan police have seized 454 kilogrammes of suspected methamphetamine valued at about Sh3.6 billion in Kwale County and arrested three foreign nationals, two Tanzanians and a Ugandan woman, in a multi-agency operation against a suspected international drug trafficking network. The National Anti-Narcotics Bureau Coast Region led the operation with Tanzanian agencies after Tanzania arrested 45-year-old Saleh Khamis on November 5 and handed him to Kenyan officers at the Lunga Lunga-Horohoro border, and investigations into the drugs' source and destination are continuing."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Business | Country: Kenya",
-      "source": "HapaKenya",
-      "headline": "Kenya's Dr. Jackson Bett sworn in to AfCFTA dispute settlement appellate body",
-      "url": "https://hapakenya.com/2026/11/08/kenyas-dr-jackson-bett-sworn-in-to-afcfta-dispute-settlement-appellate-body/",
-      "summary": "Dr Jackson Bett of Kenya has been sworn in as a member of the Appellate Body of the African Continental Free Trade Area's Dispute Settlement Body, with AfCFTA Secretary-General Wamkele Mene administering the oath at the secretariat in Accra, Ghana. The appointment helps operationalise the legal machinery for resolving cross-border trade disputes across the AfCFTA market of more than 1.3 billion people, as member states move to eliminate tariffs on 90 percent of tariff lines."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Justice | Country: Ghana",
-      "source": "News Theme GH",
-      "headline": "Mahama Allocates GH¢100 Million to Complete Nsawam Prison Remand Block in 2027",
-      "url": "https://newsthemegh.com/mahama-allocates-gh%C2%A2100-million-to-complete-nsawam-prison-remand-block-in-2027/",
-      "summary": "President John Dramani Mahama has announced a GH¢100 million allocation in Ghana's 2027 budget to complete the abandoned remand block at Nsawam Medium Security Prison, so that prisoners awaiting trial are held separately from convicted inmates. Mahama, who disclosed the commitment at an Assemblies of God induction ceremony in Accra on Saturday, said construction began under his previous administration and was abandoned after it left office, and that remand prisoners have not been convicted and should not be treated as though they had been."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-08",
-      "category": "Obituaries | Country: Ghana",
-      "source": "GyeNyame News",
-      "headline": "Kofi Wayo: The Life and Political Journey of Ghana’s Outspoken Politician",
-      "url": "https://gyenyamenews.com/2026/11/08/kofi-wayo-the-life-and-political-journey-of-ghanas-outspoken-politician/",
-      "summary": "Charles Eric Kofi Wayo, the outspoken Ghanaian politician and businessman known as Chuck, has died aged 71 at the Nyaho Medical Centre in Accra after a short illness, his family has confirmed. Wayo rose to prominence contesting the Ayawaso East seat for the NPP in 2000, later founded the United Renaissance Party in 2006 and served on the Energy Commission board before retiring from active politics in 2017 to support rural farmers; funeral arrangements have not yet been announced."
     }
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
