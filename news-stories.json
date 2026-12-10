@@ -4,6 +4,168 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-10",
+      "category": "Politics and Policy",
+      "source": "The Black Observer",
+      "headline": "Black Americans hold 18.5% of federal jobs. The Senate has until Friday midnight to keep their paychecks",
+      "url": "https://theblackobserver.com/black-americans-hold-18-5-of-federal-jobs-the-senate-has-until-friday-midnight-to-keep-their-paychecks/",
+      "summary": "The House voted 344 to 74 on Wednesday to fund the federal government through March, leaving the Senate until midnight Friday to act or trigger a shutdown, The Black Observer reports. Black Americans make up 18.5 percent of the federal civilian workforce against 14.8 percent of the U.S. population, and about a third or more of staff at agencies including Education, Treasury and Housing and Urban Development, so a lapse in funding and delayed pay would fall disproportionately on Black families."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Politics and Policy | Country: Madagascar",
+      "source": "Reuters",
+      "headline": "Madagascar ex-president Rajoelina rejects terrorism financing charges",
+      "url": "https://www.reuters.com/world/africa/madagascar-ex-president-rajoelina-rejects-terrorism-financing-charges-2026-12-10/",
+      "summary": "Former Madagascar President Andry Rajoelina on Thursday rejected government charges that he financed terrorism and bought weapons, which led to an arrest warrant against him, Reuters reports. Madagascar's Anti-Corruption Court issued the warrant last week for Rajoelina and former Prime Minister Christian Ntsay; the charges stem from a July 2025 investigation into accusations they helped Iran acquire five Boeing 767 aircraft despite sanctions, and both men fled the country in October 2025 after youth-led protests and a coup."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Business | Country: Uganda",
+      "source": "Reuters",
+      "headline": "US toolmaker Kennametal to buy tungsten from Uganda",
+      "url": "https://www.reuters.com/world/africa/us-toolmaker-kennametal-buy-tungsten-uganda-2026-12-10/",
+      "summary": "U.S. industrial toolmaker Kennametal will buy tungsten concentrate from Uganda under a long-term agreement with KI3R Minerals, a unit of British miner Kerilee Investments, Reuters reports. KI3R also signed a mineral production sharing agreement with Uganda's government to develop two tungsten mines in the country's southwest and, according to Energy and Mineral Development State Minister Phiona Nyamutoro, to build a tungsten refinery in Uganda within three years, as the U.S. seeks to diversify critical minerals supplies whose processing China dominates."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Money | Country: South Africa",
+      "source": "Reuters",
+      "headline": "South African rand under pressure on Fed rate outlook",
+      "url": "https://www.reuters.com/world/africa/south-african-rand-under-pressure-fed-rate-outlook-2026-12-10/",
+      "summary": "South Africa's rand weakened about 0.2 percent to 17.39 against the dollar in early Thursday trading as markets weighed the U.S. Federal Reserve's rate hike to 4.00-4.25 percent and signals of further tightening in 2027, Reuters reports. Investors awaited U.S. inflation data later Thursday, while South Africa's benchmark 2035 government bond firmed, its yield falling 3.5 basis points to 8.57 percent."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Community | Country: South Sudan",
+      "source": "Reuters",
+      "headline": "Hunger monitor says eight areas in South Sudan face risk of famine in April-July 2027",
+      "url": "https://www.reuters.com/world/africa/hunger-monitor-says-eight-areas-south-sudan-face-risk-famine-april-july-2027-2026-12-10/",
+      "summary": "The UN-backed Integrated Food Security Phase Classification hunger monitor said Thursday that eight areas in South Sudan face a risk of famine between April and July 2027, Reuters reports. The number of people in the highest risk category, catastrophic hunger, is projected to rise by half to 110,000 by April compared with a year earlier."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Justice | Country: South Africa",
+      "source": "Reuters",
+      "headline": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+      "url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
+      "summary": "Nobel Peace Prize laureate Navi Pillay, the former International Criminal Court judge and first non-white woman on South Africa's High Court, received her prize at Oslo City Hall on Thursday and said living through apartheid taught her that fundamental change is possible, Reuters reports. Pillay, 85, who represented Nelson Mandela and other ANC prisoners during apartheid and later served as UN High Commissioner for Human Rights, was honoured for her efforts to promote peace and international law, receiving the diploma, a gold medal and a $1.2 million cheque."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Environment | Country: Tunisia",
+      "source": "Reuters",
+      "headline": "Heat and drought threaten to cut Tunisia's olive oil output by 40%",
+      "url": "https://www.reuters.com/world/africa/heat-drought-threaten-cut-tunisias-olive-oil-output-by-40-2026-12-10/",
+      "summary": "A severe drought and months of exceptional heat are expected to cut Tunisia's olive oil production by 40 percent this season to about 300,000 metric tons, threatening the country's biggest food export, Reuters reports. Summer 2026 was Tunisia's hottest since 1950, farmers' production costs have risen by as much as 40 percent, and the decline follows a record 2025/26 season in which Tunisia became the world's second-largest olive oil producer after Spain."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Technology | Country: Nigeria",
+      "source": "NewsNGR",
+      "headline": "African startups raise $3.28bn in 11 months, Nigeria leads with $877m",
+      "url": "https://www.newsngr.com.ng/2026/12/african-startups-raise-3-28bn-in-11-months-nigeria-leads-with-877m/",
+      "summary": "African startups raised $3.28 billion across 539 deals in the first 11 months of 2026, a 1.2 percent increase on the same period in 2025, according to TechCabal Insights data reported by NewsNGR. Nigeria led all countries with $877 million, ahead of Egypt at $551 million and South Africa at $440 million, while mergers and acquisitions more than doubled to 128 deals; November funding slowed to $255 million, with South African fintech Yoco's $100 million debt raise the month's largest."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-10",
+      "category": "Culture and Arts | Country: Canada",
+      "source": "Filmmaking News",
+      "headline": "Vancouver Black Film Festival: All-Canadian Shorts",
+      "url": "https://filmmaking.news/articles/vancouver-black-film-festival-s-short-program-is-all-canadian-for-the-first-time",
+      "summary": "The Vancouver International Black Film Festival will screen 42 films from December 11 to 15 at the VIFF Centre and online, and for the first time its narrative shorts programme is made up entirely of emerging Black Canadian filmmakers, Filmmaking News reports. The sixth edition, part of the Fabienne Colas Foundation's six-city circuit, also hosts the Western Canadian premiere of South African director Zamo Mkhwanazi's Laundry and Ben Proudfoot's The Eyes of Ghana, about a 93-year-old filmmaker recovering an archive of more than 1,000 films."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Dow CEO Karen S. Carter Named A BLACK ENTERPRISE 2027 Women Of Power Honoree",
+      "url": "https://www.blackenterprise.com/dow-ceo-karen-s-carter-named-black-enterprise-2027-women-of-power-honoree/amp/",
+      "summary": "Karen S. Carter, chief executive of the $40 billion chemical and materials company Dow, has been named a 2027 Black Enterprise Women of Power honoree, the magazine reports. Carter joined Dow as an intern in 1994, took over as CEO in July 2026 after running its $23 billion-plus Packaging and Specialty Plastics division, and sponsors the company's Global African Affinity Network; the honorees will be celebrated at the Women of Power Summit in Las Vegas on March 7-11, 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Culture and Arts",
+      "source": "City of New Orleans",
+      "headline": "New Orleans Mayor Announces Partnership to Launch ONYX Festival Celebrating Black Excellence in 2027",
+      "url": "https://www.neworleans.com/articles/post/new-orleans-mayor-announces-partnership-to-launch-onyx-festival-celebrating-black-excellence-in-2027/",
+      "summary": "New Orleans Mayor Helena Moreno announced on December 9 that the city will partner with Black Promoters Collective, the nation's largest Black-owned live entertainment company, to produce ONYX Festival, a national celebration of Black excellence, music and culture, over the July 4th weekend in 2027. An advisory council co-chaired by National Urban League president Marc Morial and former congressman Cedric Richmond will shape programming, and the festival takes the holiday slot long held by the ESSENCE Festival of Culture."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Entertainment",
+      "source": "Black America Web",
+      "headline": "Tyler Perry Names First Class of Dream Collective Filmmakers",
+      "url": "https://blackamericaweb.com/2026/12/09/shutdown-deadline-pelosis-farewell-aocs-senate-run-and-tyler-perrys-new-filmmakers/",
+      "summary": "Tyler Perry has named the first class of his Dream Collective, a programme backing five emerging filmmakers chosen from about 1,000 applicants worldwide, Black America Web reports. Each filmmaker will receive $30,000 to produce a short film, along with union actors, casting support, equipment and post-production services, an investment aimed at creators of colour who face steep barriers to funding and industry access."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Health",
+      "source": "MDPI Behavioral Sciences",
+      "headline": "Minority Stress and Elevated Depressive and Anxiety Symptoms Among College-Enrolled Black Men",
+      "url": "https://www.mdpi.com/2076-328X/16/12/2366",
+      "summary": "A study of 1,919 college-enrolled Black men in the 2023-2024 Healthy Minds Study, published December 9 in Behavioral Sciences, found racial trauma symptoms and chronic financial stress were associated with higher odds of elevated depressive and anxiety symptoms, while a secure sense of campus belonging was associated with lower odds. The researchers, from the University of Houston and the University of Kentucky, say addressing discrimination-related stress, financial strain and campus belonging is central to supporting Black men's mental health in higher education."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Science",
+      "source": "Black America Web",
+      "headline": "Early-Onset Breast Cancer In Black Women Tied To Immune System",
+      "url": "https://blackamericaweb.com/2026/12/08/early-onset-breast-cancer-in-black-women-tied-to-accelerated-immune-system/",
+      "summary": "Researchers at Dana-Farber Cancer Institute and Mass General Brigham have mapped circulating immune cells across breast cancer stages and found Black women showed heightened chronic inflammation and immune aging pathways, Black America Web reports. The differences appeared as early as the precancerous stage and were most pronounced in invasive disease; lead author Dr. Elizabeth Mittendorf said accelerated immune aging may help explain why Black women develop breast cancer at younger ages, and the team published a public atlas to guide prevention and treatment research."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Environment",
+      "source": "NAACP",
+      "headline": "NAACP Calls for State and Federal Accountability Following Toxic Chemical Spill at Louisiana Plant",
+      "url": "https://naacp.org/articles/naacp-calls-state-and-federal-accountability-following-toxic-chemical-spill-louisiana",
+      "summary": "The NAACP is demanding state and federal accountability after an investigation revealed a Dow Chemical plant outside New Orleans unlawfully released more than 40 tons of toxic chemicals into the air and the Mississippi River in 2024, the largest such discharge reported to the EPA in nearly 30 years, with no action since by the EPA or Louisiana regulators. The association's Center for Environmental and Climate Justice, working with its Louisiana State Conference and the Vessel Project of Louisiana, is calling for transparency and stronger enforcement for the Black and frontline communities affected."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Education",
+      "source": "ESSENCE",
+      "headline": "Will Packer Champions HBCU Ownership With Rattler Freedom Fund",
+      "url": "https://www.essence.com/hbcu/will-packer-rattler-freedom-fund-hbcu-autonomy/",
+      "summary": "Hollywood producer and Florida A&M alumnus Will Packer is a founding board member of the Rattler Freedom Fund, a newly launched independent nonprofit that will fund scholarships and research grants for FAMU students and faculty outside university control, ESSENCE reports. Built on monthly contributions of $18.87, a nod to FAMU's founding year, the fund aims to insulate alumni giving from state political pressure after the contested appointment of president Marva Johnson, with 75 to 80 percent of every dollar going to direct support and annual independent audits."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-09",
+      "category": "Technology",
+      "source": "AfroTech",
+      "headline": "Twitch Streamer Kai Cenat Signs Multi-Year Agreement With Amazon Reportedly Valued At Up To $125M",
+      "url": "https://afrotech.com/kai-cenat-signs-multi-year-agreement-with-amazon",
+      "summary": "Streamer Kai Cenat, who has more than 97 million followers including 22.2 million on Twitch, has signed a multiyear agreement with Amazon spanning Twitch, Wondery, Prime Video and Amazon MGM Studios, AfroTech reports. The deal covers his day-to-day content, original exclusive titles, livestreamed tentpole events and a first-look film and television development deal, and Variety reports it is valued at up to $125 million, a figure Amazon would not confirm."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-09",
+      "category": "Education | Country: Jamaica",
+      "source": "AfroTech",
+      "headline": "Meet Jada Wright, UTech Jamaica's Youngest Computer Science Student And Co-Founder Of A Virtual Homeschooling Academy",
+      "url": "https://afrotech.com/meet-jada-wright-utech-jamaicas-youngest-computer-science-major",
+      "summary": "Seventeen-year-old Jada Wright of St. Elizabeth, Jamaica, made history at 14 as the youngest student ever to start a computer science degree at the University of Technology, Jamaica, after finishing her CSEC exams by 13 with nine Grade 1 passes, AfroTech reports. She co-founded Elevare International School, a fully remote homeschooling academy serving students across nine Caribbean countries, is set to graduate in 2027, and UTech President Dr. Kevin Brown called her an amazing talent who will be among Jamaica's youngest computer science degree holders."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-09",
       "category": "Sports",
       "source": "Reuters",
@@ -4141,153 +4303,9 @@
       "headline": "Kenya ports urged to invest in green fuel infrastructure to tap emerging shipping business",
       "url": "https://capitalfm.africa/kenya-ports-urged-to-invest-in-green-fuel-infrastructure-to-tap-emerging-shipping-business/",
       "summary": "Kenya's ports at Mombasa and Lamu could become regional green bunkering hubs if the country invests in infrastructure for alternative marine fuels, the World Shipping Council has said, as shipping shifts toward cleaner energy. Its environment and climate vice president Simon Bergulf said about 1,300 vessels in the council's liner membership can already run on alternative fuels, and that Kenya could use its renewable energy capacity and agricultural and urban waste feedstocks to produce cleaner fuels, creating work across energy, agriculture and maritime sectors."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Education",
-      "source": "Morgan State University",
-      "headline": "Across the Divide, Morgan Students Will Help Shape the Conversation",
-      "url": "https://www.morgan.edu/news/across-the-divide?utm_source=facebook&utm_medium=social&utm_content=ap_0troltkyev",
-      "summary": "Morgan State University, the only HBCU among the Reconciliation League's 13 founding institutions, has secured six student fellowships in the new international effort to prepare leaders who can bridge society's deepest divides. Four Morgan fellows will attend the League's inaugural session at Lafayette College in Pennsylvania in summer 2027 and two will attend at Wroxton College in Oxfordshire, England, in a philanthropically supported program, conceived by former NYU president John Sexton, that continues virtually through fall 2027 and ends with a summit in January 2028."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Politics and Policy",
-      "source": "CNN",
-      "headline": "‘Where is Cindy Hyde-Smith?’: In a nail-biter Senate race, the incumbent stays out of view in Mississippi",
-      "url": "https://www.cnn.com/2026/11/09/politics/mississippi-senate-hyde-smith-colom-campaign?cid=external-feeds_iluminar_meta",
-      "summary": "Democrat Scott Colom now leads Republican Senator Cindy Hyde-Smith by about 2,500 votes in Mississippi's still-uncalled Senate race, CNN reported, in a contest that could come down to thousands of provisional ballots and would make Colom Mississippi's first Democratic senator in nearly four decades and its first Black senator since Reconstruction if he wins. Colom has held at least eight public events since Election Day, while Hyde-Smith has not been seen publicly since election night, communicating mainly through social media and declining reporters' questions in the Capitol on Monday."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "Black College Football Poll has a new No. 1 team, again",
-      "url": "https://hbcugameday.com/2026/11/09/black-college-football-poll-has-a-new-no-1-team-again/",
-      "summary": "South Carolina State is the new No. 1 in the Week 10 Black College Football Poll for Division I, climbing from No. 2 with 438 points and 21 of 22 first-place votes after its 35-28 win over Howard, while Benedict held the Division II lead by just four points over Virginia Union, 324 to 320. Prairie View A&M made the biggest Division I jump, from No. 6 to No. 3 after beating previously top-ranked Alabama A&M, and championship weekend pits Benedict against Kentucky State for the SIAC title and Virginia Union against Johnson C. Smith for the CIAA title."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Business",
-      "source": "AfroTech",
-      "headline": "General Partners Kobie Fuller And Monique Idlett Share What They Believe Is 'Backable' In Today's Age",
-      "url": "https://afrotech.com/general-partners-kobie-fuller-and-monique-idlett-share-what-they-believe-is-backable-in-todays-age",
-      "summary": "Venture capitalists Kobie Fuller of Upfront Ventures and Monique Idlett of Reign Ventures told the AFROTECH Conference's Product and Innovation Stage that what counts as backable has tightened, with Fuller warning that application-layer products without technical depth are now a tough category for capital. Idlett said her firm has never chased trends and backs category creators, judging pre-seed companies on product-market fit, founder-team fit, a market of at least $1 billion and whether founders are earning their leadership titles every day."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Business",
-      "source": "AfroTech",
-      "headline": "12PM Studios Founder Jeneé Naylor Breaks Down Her Strategy After Making Millions Off Of Sunglasses",
-      "url": "https://afrotech.com/12pm-studios-founder-jenee-naylor-breaks-down-strategy-for-sunglasses-brand",
-      "summary": "Fashion creator Jeneé Naylor told the AFROTECH Conference how she built luxury eyewear brand 12PM Studios, launched in July 2025 with her husband Joshua Prieto as chief financial officer, after finding no legitimate reason for designer sunglasses markups of up to $1,000. She raised $275,000 in investor funding rather than bootstrapping, generated $400,000 in revenue within two weeks of launching, and said the brand was on course for $2 million in its first year, with her focus on raising quality rather than planning an exit."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Politics and Policy",
-      "source": "JBizNews",
-      "headline": "Jeffries Backs Hegseth Impeachment Resolution, Plans Tuesday Democratic Discussion",
-      "url": "https://jbiznews.com/jeffries-backs-hegseth-impeachment-resolution-plans-tuesday-democratic-discussion/",
-      "summary": "House Democratic Leader Hakeem Jeffries said on Sunday he would support a resolution to impeach Defense Secretary Pete Hegseth, telling ABC's This Week he was a hard yes on the measure Republican Rep. Thomas Massie intends to introduce, and expected strong Democratic backing when the party discusses it on Tuesday morning. Jeffries accused Hegseth of abusing his power and undermining national security through the Iran war, allegations the report notes were his charges in the interview, not findings it established."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Politics and Policy",
-      "source": "The Atlanta Focal (Focal News)",
-      "headline": "Fulton County Board to Certify Midterm Results Monday Afternoon",
-      "url": "https://focalnews.org/atlanta-ga/politics/fulton-county-board-to-certify-midterm-results-monday-afternoon",
-      "summary": "The Fulton County Board of Registration and Elections meets at 3 p.m. on Monday to certify the midterm results, the legally required local step that locks in the county tallies before they go to the state, in a county where certification has carried outsized political weight since 2020. The vote follows a statewide Democratic wave in which Governor-elect Keisha Lance Bottoms, a former Atlanta mayor, is set to become the first Black woman governor in American history, and Democrats also secured a Georgia House majority for the first time since 2004."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Culture and Arts",
-      "source": "HBCU News",
-      "headline": "A Different World’s Jasmine Guy named Fall commencement speaker at Grambling State",
-      "url": "https://hbcunews.com/2026/11/09/a-different-worlds-jasmine-guy-named-fall-commencement-speaker-at-grambling-state/",
-      "summary": "Grambling State University has named award-winning actress Jasmine Guy, best known as Whitley Gilbert on A Different World, to deliver the keynote address at its fall commencement on December 4, 2026, at the Fredrick C. Hobdy Assembly Center. Guy, who has reprised the role for the new Netflix A Different World sequel and grew up near Morehouse College in Atlanta, was welcomed by President Martin Lemelle Jr. as an example of excellence whose work has shaped HBCU culture for generations."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-09",
-      "category": "Sports",
-      "source": "theScore",
-      "headline": "Gauff opens WTA Finals with win over Pegula at Indian Wells",
-      "url": "https://www.thescore.com/wta/news/3649661/gauff-opens-wta-finals-with-win-over-pegula-at-indian-wells",
-      "summary": "Coco Gauff beat fellow American Jessica Pegula 6-4, 6-7 (5), 6-2 in her opening match of the 2026 WTA Finals at Indian Wells on Sunday, improving to 6-5 in their head-to-head after two hours and 39 minutes in her first match in over a month. Gauff, the No. 4 seed and 2024 champion, recovered after Pegula rallied from 5-1 down in the second set and saved a match point to force a tiebreak, and she next faces No. 8 seed Linda Noskova, who beat alternate Marta Kostyuk, the late substitute for withdrawn world No. 1 Elena Rybakina."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-09",
-      "category": "Sports | Country: Nigeria",
-      "source": "TheNigerian",
-      "headline": "Nigeria win historic Youth Olympics 100m golds",
-      "url": "https://thenigeriannews.com/2026/11/09/nigeria-win-historic-youth-olympics-100m-golds/",
-      "summary": "Nigeria made history at the Dakar 2026 Youth Olympic Games on Sunday, becoming the first country to win both 100m titles at the same edition, as Gift Bright took the men's final in a personal best of 10.28 seconds ahead of China's Hangyu Zhang and Poland's Szymon Dolega, and Rosemary Chigozie Nwankwo won the women's final in 11.16 seconds ahead of the UAE's Arwa Ali and Qatar's Dana Salem. Bright is the first Nigerian man to win the Youth Olympic 100m title and Nwankwo the third Nigerian woman, after Josephine Omaka in 2010 and Rosemary Chukwuma in 2018, and the two golds opened Nigeria's medal account at the Games, which run to November 13."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-09",
-      "category": "Sports | Country: Nigeria",
-      "source": "TheNigerian",
-      "headline": "Flamingos arrive in Abuja after historic U-17 World Cup triumph",
-      "url": "https://thenigeriannews.com/2026/11/09/flamingos-arrive-in-abuja-after-historic-u-17-world-cup-triumph/",
-      "summary": "Nigeria's Flamingos arrived in Abuja on Monday morning after winning the FIFA U-17 Women's World Cup in Morocco, the team's maiden title and the first by an African side, secured with a 2-1 final win over Japan on Saturday through goals from Awawu Bashiru and Oluebube Umejiaku. President Bola Tinubu congratulated the squad, coach Hakeem Busari, the Nigeria Football Federation and the National Sports Commission, saying the victory would inspire young Nigerian girls, while Busari credited the campaign to development, character and tactical discipline."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-09",
-      "category": "Business | Country: South Africa",
-      "source": "Reuters",
-      "headline": "South African telco MTN's service revenue rises over 17% as Nigeria recovers",
-      "url": "https://www.reuters.com/world/africa/south-african-telco-mtns-service-revenue-rises-over-17-nigeria-recovers-2026-11-09/",
-      "summary": "South Africa's MTN Group, Africa's biggest telecoms operator, said on Monday its service revenue rose more than 17 percent in constant-currency terms in the nine months to September 30, helped by a recovery in Nigeria and continued strong performance in Ghana, with third-quarter service revenue up 16.6 percent and group service revenue of 176.2 billion rand (about $10.68 billion). MTN said it expects full-year fintech revenue growth to stay below its medium-term target range after disruptions to its Airtime Advance business in Nigeria, although it expects that service to recover to pre-suspension levels by the end of the year."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-09",
-      "category": "Politics and Policy | Country: South Africa",
-      "source": "BusinessDay",
-      "headline": "South Africa’s ANC suffers worst local election defeat as coalition talks begin",
-      "url": "https://businessday.ng/africa/article/south-africas-anc-suffers-worst-local-election-defeat-as-coalition-talks-begin/",
-      "summary": "South Africa's ANC faces difficult coalition negotiations after its worst local election result since the end of apartheid, falling to 30.76 percent of the national vote from 45.59 percent in 2021, behind which the DA took 24.64 percent, the MK Party 9.76 percent and the EFF 6.22 percent, leaving the number of municipalities needing coalition agreements more than doubled. Parties have 14 days to form municipal councils, with Johannesburg the biggest test, where the DA won about 35 percent to the ANC's 20 percent and Helen Zille could become mayor if her party secures coalition support, while the DA retained an outright majority only in Cape Town."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-09",
-      "category": "Technology | Country: Kenya",
-      "source": "Capital FM",
-      "headline": "TikTok removes 750,000 videos in Kenya over content violations",
-      "url": "https://capitalfm.africa/tiktok-removes-750000-videos-in-kenya-over-content-violations/",
-      "summary": "TikTok removed 750,185 videos in Kenya for violating its community guidelines in the second quarter of 2026, its Q2 enforcement report said, with 99.8 percent taken down before users reported them and 93.8 percent within 24 hours of posting, alongside 80,640 interrupted LIVE sessions and more than 46,000 removed accounts suspected to belong to children under 13. Nearly 11,000 of the Kenyan removals were under its edited-media and AI-generated content policies, and globally the platform removed about 188.3 million videos in the quarter, 97.4 percent of them through automated systems."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-09",
-      "category": "Politics and Policy | Country: Kenya",
-      "source": "Capital FM",
-      "headline": "Kenya condoles with Poland after Krakow shooting kills six, injures 16",
-      "url": "https://capitalfm.africa/kenya-condoles-with-poland-after-krakow-shooting-kills-six-injures-16/",
-      "summary": "Kenya has conveyed its condolences to Poland after a shooting at Krakow's Main Market Square on Saturday killed six people and injured 16, including two police officers, with Foreign Affairs Principal Secretary Korir Sing'Oei expressing Kenya's solidarity with the Polish people as the country mourns. Polish prosecutors have opened an investigation into the attack as a suspected terrorist offence, police shot the gunman within minutes and he remained in critical condition in hospital, and investigators recovered 11 firearms in searches at the scene and the suspect's home."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-09",
-      "category": "Science | Country: United Kingdom",
-      "source": "NIHR School for Primary Care Research (SPCR)",
-      "headline": "SPCR Project Shortlisted for Black Research Consortium Award",
-      "url": "https://spcr.nihr.ac.uk/news/spcr-project-black-research-consortium-award/",
-      "summary": "A project led by the NIHR School for Primary Care Research, with researchers from the Universities of Keele, Nottingham and Manchester, has been shortlisted for the University Initiative Award at the inaugural Black Research Consortium Awards 2026, with the winners to be announced in Liverpool later this month. The Black in Primary Care Research Leadership Project examined how systemic inequalities, racism and inequitable academic practices create barriers to career progression for researchers of Black heritage, and identified practical steps including proactive leadership, tailored career support and greater visibility of Black role models."
     }
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
