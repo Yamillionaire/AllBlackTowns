@@ -4,6 +4,150 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-13",
+      "category": "Politics and Policy",
+      "source": "HERE Lansing",
+      "headline": "Michigan Advisory Council Releases 2026 Policy Roadmap",
+      "url": "https://www.herelansing.com/2026/12/13/michigan-black-leadership-council-2026-policy-roadmap/",
+      "summary": "Michigan's Black Leadership Advisory Council released its 2026 roadmap with 11 proposals covering health and safety, household finances and jobs, and stronger Black representation in government and civic life; the recommendations are advisory and would need action by lawmakers, agencies, or local partners."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Education",
+      "source": "The Chronicle News",
+      "headline": "From Vision to Impact: Nasaan Jackson's HBCU Initiative Opens Doors for 125 Lansing-Area Students",
+      "url": "https://www.thechroniclenews.com/post/from-vision-to-impact-nasaan-jackson-s-hbcu-initiative-opens-doors-for-125-lansing-area-students",
+      "summary": "Central State senior and Lansing native Nasaan Jackson's second annual HBCU Initiative drew about 125 Lansing-area students, up from about 20 the first year, connecting them with HBCUs, scholarships, and community leaders; a $250 scholarship was awarded during the event at the Gier Community Center."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Sports",
+      "source": "Andscape",
+      "headline": "Tremaine Jackson said Prairie View A&M was 'here to fight.' The Celebration Bowl proved he was right.",
+      "url": "https://andscape.com/features/tremaine-jackson-said-prairie-view-am-was-here-to-fight-the-celebration-bowl-proved-he-was-right/",
+      "summary": "Prairie View A&M beat South Carolina State 51-34 in Atlanta to win its first Black college football national championship since 1964, avenging last year's four-overtime Celebration Bowl loss; quarterback Tevin Carter was offensive MVP with two passing and two rushing touchdowns."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Justice",
+      "source": "Herald Articles",
+      "headline": "Vandalism at North Omaha Church: Pastor Calls Damage Malicious Attack",
+      "url": "https://heraldarticles.com/article/vandalism-at-north-omaha-church-pastor-calls-damage-malicious-attack/",
+      "summary": "Pastor Benjamin Finnell said St. John's AME Church in North Omaha was vandalized, with glass knocked out of the marquee, kitchen side, and windows, causing a few thousand dollars in damage; a police report was filed, nothing was stolen, and services were still planned for Sunday."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Environment",
+      "source": "USA TODAY",
+      "headline": "A city divided over a data center: Would it save or sink St. Louis?",
+      "url": "https://www.usatoday.com/story/money/2026/12/13/st-louis-data-center-debate/92823838007/",
+      "summary": "St. Louis is split over a $3 billion Midtown data center promising $432 million in tax revenue over a decade, nearly half for public schools; opponents cite the city's redlining history and a Washington University report that home energy costs in Black communities are twice the city median."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Politics and Policy | Country: Nigeria",
+      "source": "Reuters",
+      "headline": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says",
+      "url": "https://www.reuters.com/world/africa/armed-men-fired-nigerian-opposition-leader-atikus-convoy-campaign-says-2026-12-13/",
+      "summary": "Atiku Abubakar's campaign says gunmen fired on his convoy in Rivers State en route to a Port Harcourt rally, calling it an assassination attempt; he was unharmed, while Rivers police said they had received no report of an attack."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Justice | Country: United Kingdom",
+      "source": "The Express Gazette",
+      "headline": "UK Police Chief Faces Ouster Over Refusal to Label Force 'Institutionally Racist'",
+      "url": "https://www.express-gazette.com/world/uk-police-chief-faces-ouster-over-refusal-to-label-force-institutionally-racist-272997",
+      "summary": "Met Commissioner Sir Mark Rowley's contract renewal is in doubt after he declined to accept an independent review's finding that the force is institutionally racist, a stance London Mayor Sadiq Khan is pressing him to reverse."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Community | Country: Kenya",
+      "source": "The Eastleigh Voice",
+      "headline": "12 killed, five injured in head-on collision on Mombasa-Nairobi Highway",
+      "url": "https://eastleighvoice.co.ke/news/434545/12-killed-five-injured-in-head-on-collision-on-mombasa-nairobi-highway",
+      "summary": "Twelve people died and five were injured when a Kinatwa Sacco matatu overtaking another vehicle collided head-on with a Mash Poa bus at Mlima Kiu, Salama, around 3 a.m. on December 13."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Environment | Country: Jamaica",
+      "source": "ENNW",
+      "headline": "Jamaica and European Union begin planning a greener logistics district at Kingston port",
+      "url": "https://ennw.org/jamaica-eu-kingston-newport-west-logistics-master-plan-december-2026/",
+      "summary": "Jamaica and the EU agreed a planning framework, backed by 3.3 million euros over three years, to modernise Kingston's Newport West logistics district, including road and drainage feasibility work."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Justice | Country: Trinidad and Tobago",
+      "source": "The Gazette",
+      "headline": "Beckles presses on with Maloney legal challenge despite Eversley case",
+      "url": "https://thegazette.app/article/j974bfvgtydx9gvb7g5yfwnz4s8m0qk0",
+      "summary": "Opposition Leader Penelope Beckles will pursue her own challenge to the government's special policing powers under the Special Operations Act 2026 and the Maloney lockdown, despite a similar case by Wendell Eversley already before the court."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Politics and Policy | Country: Australia",
+      "source": "First Nations News",
+      "headline": "First Nations people unite after vow to axe Treaty",
+      "url": "https://firstnationsnews.com.au/first-nations-people-unite-after-vow-to-axe-treaty/",
+      "summary": "Aboriginal Victorians marked the first anniversary of Australia's first statewide Treaty in Thornbury while the new coalition government stood by its pledge to repeal it; the Indigenous Affairs minister offered to meet Gellung Warl representatives."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Culture and Arts | Country: Australia",
+      "source": "First Nations News",
+      "headline": "Honours for 'Warrior Women' of screen culture",
+      "url": "https://firstnationsnews.com.au/honours-for-warrior-women-of-screen-culture/",
+      "summary": "The 2026 Solid Screen Awards honoured five Indigenous women storytellers, including Australians Marlene Cummins and Natalie Ahmat and South Africa's Lydia Kruiper, for shaping screen culture."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Environment | Country: Kenya",
+      "source": "Black Hot Fire Network",
+      "headline": "Kenya Launches National Environment Policy 2026 to Strengthen Environmental Governance and Climate Resilience",
+      "url": "https://blackhotfirenetwork.com/kenya-launches-national-environment-policy-2026-to-strengthen-environmental-governance-and-climate-resilience/amp/",
+      "summary": "Kenya launched a new ten-year National Environment Policy 2026 aimed at stronger environmental governance, ecosystem restoration and integrating sustainability into national development."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Science | Country: Ethiopia",
+      "source": "HeadlinesXtra",
+      "headline": "Ethiopia Reveals Oldest Known Evidence of Elephant Butchery, Dating Back 2.6 Million Years",
+      "url": "https://headlinesxtra.com/2026/12/13/ethiopia-reveals-oldest-known-evidence-of-elephant-butchery-dating-back-2-6-million-years/",
+      "summary": "Researchers at Ethiopia's Ali Toyta 2 site found an extinct elephant's remains alongside more than 500 stone tools, described as the oldest known evidence, about 2.6 million years old, of hominins butchering an elephant."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Politics and Policy | Country: Kenya",
+      "source": "The Dar Times",
+      "headline": "Kenya Opposition Chiefs Meet in Karen Over IEBC Protests",
+      "url": "https://thedartimes.com/article/kenya-opposition-chiefs-meet-in-karen-over-iebc-protests/",
+      "summary": "Kalonzo Musyoka hosted James Orengo and Eugene Wamalwa in Karen to consolidate opposition unity and prepare a year-end principals' summit and a planned week of demonstrations against the IEBC."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "History and Heritage | Country: Africa",
+      "source": "Zoomer Africa",
+      "headline": "Africa adds 12 cultural treasures to UNESCO heritage list.",
+      "url": "https://zoomer.africa/blogs/9893/Africa-adds-12-cultural-treasures-to-UNESCO-heritage-list",
+      "summary": "Africa secured 12 new UNESCO Intangible Cultural Heritage inscriptions, taking its total to 101, with Eswatini's Marula Festival, Lesotho's Basotho hat craft, South Sudan's Yigga and Tanzania's Singeli music among the first-ever listings for their countries."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-12",
       "category": "Politics and Policy",
       "source": "CNN",
@@ -66,6 +210,114 @@
       "summary": "The Q Gentleman traces how Uncle Nearest, once valued at $1.1 billion, fell into receivership as the SEC alleges founders Fawn and Keith Weaver raised more than $136 million from over 65 investors, many of them Black retail investors, on inflated sales figures; former CFO Michael Senzaki pleaded guilty on November 30 and is cooperating, and the Weavers, arrested December 4, are presumed innocent."
     },
     {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Politics and Policy",
+      "source": "Clearview Politics",
+      "headline": "Mississippi Republicans redraw maps, eliminating three Black-majority districts",
+      "url": "https://clearviewpolitics.com/story/8c003fcd-34ac-4f4e-945c-93df9005b5db",
+      "summary": "Both chambers of Mississippi's legislature approved each other's new legislative maps on Friday over Democratic opposition, in a special session called by Gov. Reeves; reporting cited by the story says the plan is expected to eliminate three majority-Black House districts, following the Supreme Court's Louisiana v. Callais ruling."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Business",
+      "source": "United Newz Today",
+      "headline": "Black Chamber Says NYC Black Jobless Rate Hit 7.3 Percent In Q3 2026",
+      "url": "http://unitednewztoday.com/article/black-chamber-says-nyc-black-jobless-rate-hit-7-3-percent-in-q3-2026/",
+      "summary": "The Black Chamber of Commerce cited a city economic snapshot putting Black unemployment in New York City at 7.3 percent in the third quarter of 2026, versus 2.8 percent for white workers, and warned the proposed Intro 518 delivery bill could put about 10,000 jobs at risk, many held by workers of color."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Business",
+      "source": "WVIR",
+      "headline": "Local Black-owned businesses gather for holiday market in Charlottesville",
+      "url": "https://www.wvirtv.com/2026/12/12/local-black-owned-businesses-gather-holiday-market-charlottesville/",
+      "summary": "The Black Professional Network of Charlottesville, Prospect Porch, and Upscale Event Center hosted a holiday market where every vendor table was a local Black-owned business; twelve vendors set up, more than 50 had reached out, and organizers plan a market every third Saturday rotating around the area."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Business",
+      "source": "Columbia Daily Tribune",
+      "headline": "Group seeks answers after alleged targeting of Black-owned businesses",
+      "url": "https://www.columbiatribune.com/story/news/local/2026/12/12/mun-choi-white-columbia-mo-business-leaders-allegedly-target-black-businesses/93189826007/",
+      "summary": "Advocacy group Race Matters, Friends pressed Columbia, Missouri city leaders for answers after reporting that University of Missouri President Mun Choi and local business leaders allegedly worked to oust Black-owned businesses on Walnut Street, the historic Black business district, including 50 Yard Line Sports Bar and Grill and Blytz Event Space."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Health",
+      "source": "Hear Georgia NOW",
+      "headline": "Menthol's toll on Black smokers draws quit-smoking push at Atlanta's Celebration Bowl",
+      "url": "https://heargeorgianow.com/menthol-black-smokers-celebration-bowl/",
+      "summary": "Truth Initiative brought free quit-smoking help to Atlanta's Celebration Bowl, citing decades of tobacco marketing targeted at Black communities and the role of menthol in making quitting harder; nearly 81 percent of Black smokers use menthol cigarettes, compared with about 43 percent of smokers overall."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Education",
+      "source": "KashVision",
+      "headline": "Six HBCU Law Schools Face Accreditation Uncertainty After Trump Administration Removes ABA Recognition",
+      "url": "https://www.kashvision.com/news/six-hbcu-law-schools-face-accreditation-uncertainty-after-trump-administration-removes-aba-recognition",
+      "summary": "Six HBCU law schools, including Howard, North Carolina Central, Southern, Texas Southern, Florida A&M, and UDC, face uncertainty after the Education Department ended the ABA's federal recognition as law school accreditor on December 9; schools have 18 months to find another recognized accreditor, and the ABA says it will appeal."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "History and Heritage",
+      "source": "Holy City Sinner",
+      "headline": "International African American Museum Receives $500,000 Gift from TD, Marking Its Fourth Major Investment",
+      "url": "https://holycitysinner.com/news/international-african-american-museum-receives-500-000-gift-/",
+      "summary": "TD Bank U.S. gave the International African American Museum in Charleston $500,000, bringing its total support to $1.2 million over a decade; the gift supports the museum's Juneteenth celebration, its Center for Family History, and the touring launch of its Follow the North Star exhibition."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "History and Heritage",
+      "source": "CUBNSC",
+      "headline": "A vision brought home: AME Church dedicates headquarters in Bishop John Hurst Adams' honor",
+      "url": "https://www.cubnsc.com/post/a-vision-brought-home-ame-church-dedicates-headquarters-in-bishop-john-hurst-adams-honor",
+      "summary": "The AME Church's Seventh Episcopal District dedicated its renovated headquarters in Columbia, South Carolina on December 12, naming it for Bishop John Hurst Adams, whose leadership established the property; the district has invested more than $750,000 in renovations to the headquarters and grounds."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Money",
+      "source": "Culture + Times",
+      "headline": "Russell Wilson Says 3BRAND Has Sold $450 Million. That Is Sales, Not Profit.",
+      "url": "https://cultureandtimes.com/2026/12/12/russell-wilson-says-3brand-has-sold-450-million-that-is-sales-not-profit",
+      "summary": "Russell Wilson said on a December 9 podcast that 3BRAND, the children's clothing label he founded with Ciara, has done $450 million in sales over four and a half years; the piece stresses that figure is sales, not profit, and that no published filing confirms it."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Community",
+      "source": "EEW Magazine",
+      "headline": "Naomi Whitehead, 116, Is Now the World's Oldest Living Person",
+      "url": "https://www.eewmagazineonline.com/latest-news/2026/12/12/naomi-whitehead-worlds-oldest-living-person",
+      "summary": "Naomi Whitehead of Greenville, Pennsylvania, born in Patterson, Georgia in 1910, became the world's oldest living person after Ethel Caterham of England died at 117; she is the first American to hold the title in a decade and credits God for her long life."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Justice",
+      "source": "MadameNoire",
+      "headline": "Black Mother Accused Of Killing 2 Girls Says Daughter Was Bullied",
+      "url": "https://madamenoire.com/1700082/allesha-young-killing-two-girls-deadly-shooting/",
+      "summary": "The attorney for Allesha Young, charged with two counts of murder in the fatal shooting of 12-year-old Maliaya Simpson and 14-year-old Miangel Brunner outside Weinland Park Elementary in Columbus, says Young had previously reported her daughter being assaulted and had sought a meeting with school officials; Columbus police dispute the defense's self-defense characterization, and Young is held on $2 million bond."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Culture and Arts",
+      "source": "Black Enterprise",
+      "headline": "Black Authors Face Costly Fallout From AI Writing Accusations",
+      "url": "https://www.blackenterprise.com/black-authors-ai-writing-accusations/",
+      "summary": "Black authors have lost major publishing deals and prize consideration after AI-use allegations, including Jerry Falade's collapsed $2 million-plus opportunity and Hachette's cancellation of Mia Ballard's Shy Girl, raising questions about racial bias and unreliable AI detection in publishing; Zimbabwean Caine Prize winner Simbarashe Kundizeza was cleared after investigation."
+    },
+    {
       "tab": "international",
       "date": "2026-12-12",
       "category": "Sports | Country: United Kingdom",
@@ -91,6 +343,87 @@
       "headline": "Barbados Gun Court Records First Jury Acquittal After 16 Months on Remand",
       "url": "https://tttoptiermedia.com/news/barbados-gun-court-records-first-jury-acquittal-after-16-months-on-remand-mxjuoq7k",
       "summary": "Barbados' newly established Gun Court recorded its first jury acquittal as Junior Anthony Wickham was found not guilty of unlicensed firearm and ammunition charges after spending about 16 months on remand, a verdict highlighting due process in the island's new specialized court."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Business | Country: Ghana",
+      "source": "Ghana Guardian",
+      "headline": "Ghana Gas suspends supply after fault at Anokyi compressor station",
+      "url": "https://ghanaguardian.com/ghana-gas-suspends-supply-after-fault-at-anokyi-compressor-station-2/",
+      "summary": "Ghana National Gas Company temporarily halted gas supply after a failure of the Total Plant Energy Management System at its Anokyi compressor station, with engineers working to restore operations safely."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Sports | Country: South Africa",
+      "source": "The People's Register",
+      "headline": "Mbuthuma brace fires Orlando Pirates past Kaizer Chiefs 3-1 in Carling Knockout final",
+      "url": "https://www.thepeoplesregister.co.za/articles/orlando-pirates-3-1-kaizer-chiefs-carling-knockout-final-2026/",
+      "summary": "Yanela Mbuthuma scored twice and set up Tshepang Moremi's goal as Orlando Pirates beat Kaizer Chiefs 3-1 at Moses Mabhida Stadium to retain the Carling Knockout Cup."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Sports | Country: Jamaica",
+      "source": "Rehoben",
+      "headline": "Spence-Heron becomes first woman to chair Jamaican football's commercial body",
+      "url": "https://www.rehoben.com/news/jamaica-spence-heron-first-woman-pfjl-chair-football-governance-december-2026/",
+      "summary": "Ann-Marie Dawn Spence-Heron was elected at PFJL's December 12 annual general meeting as the first woman to chair Professional Football Jamaica Limited, the body commercialising the Jamaica Premier League."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Money | Country: Barbados",
+      "source": "Meridian Media",
+      "headline": "Barbados cuts the diesel retail price ceiling to BBD 4.15",
+      "url": "https://meridian-media.online/news/en/barbados-diesel-price-ceiling-si-102-december-2026",
+      "summary": "Barbados brought S.I. 2026 No. 102 into force on December 12, cutting the maximum diesel retail price by 21 cents to BBD 4.15 per litre, while petrol and kerosene ceilings stayed unchanged."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Travel | Country: Barbados",
+      "source": "Men's Journal",
+      "headline": "U.S. Increases Travel Warning Level for Popular Island Getaway",
+      "url": "https://www.mensjournal.com/travel/u-s-state-department-travel-warning-barbados-increase",
+      "summary": "The U.S. State Department raised Barbados from Level 1 to Level 2, advising increased caution because U.S. citizens there have been victims of armed robbery, serious assault, burglary and rape."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Travel | Country: Trinidad and Tobago",
+      "source": "TT Top Tier Media",
+      "headline": "T&T LOOKS TO BOOST CARIBBEAN TOURISM WITH NEW PUSH FOR BETTER REGIONAL AIR LINKS",
+      "url": "https://tttoptiermedia.com/news/tt-looks-to-boost-caribbean-tourism-with-new-push-for-better-regional-air-links-mxjuju1e",
+      "summary": "Trinidad and Tobago is deepening work with the Caribbean Tourism Organization on regional air connectivity, sustainable tourism and destination competitiveness under the CTO Reimagine Plan 2025-2027."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Justice | Country: Australia",
+      "source": "Australian Human Rights Commission",
+      "headline": "How many more of our people have to die?",
+      "url": "https://humanrights.gov.au/about-us/media-centre/opinion-pieces/opinion-pieces/how-much-injustice-is-australia-prepared-to-tolerate",
+      "summary": "Arrernte Elder William Tilmouth's Human Rights Day reflection says 647 First Nations people have died in custody since 1991, with 39 in 2025-26 alone, and urges governments to back First Nations-led solutions instead of punitive laws."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Environment | Country: Ghana",
+      "source": "StatsGH",
+      "headline": "EPA to start 18-month pilot of framework to restore polluted rivers in January",
+      "url": "https://www.statsgh.com/energy-and-utilities/epa-to-start-18-month-pilot-of-framework-to-restore-polluted-rivers-in-january-2026-12",
+      "summary": "Ghana's EPA will begin an 18-month pilot in January 2027 of its Water Restoration and Management Framework, saying about 60 percent of major freshwater sources have been degraded, largely by illegal mining."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Science | Country: Botswana",
+      "source": "Scienmag",
+      "headline": "Wastewater-Linked Stress Aligns With Gastropod Clustering in Botswana River",
+      "url": "https://scienmag.com/wastewater-linked-stress-aligns-with-gastropod-clustering-in-botswana-river/",
+      "summary": "A four-month survey of Botswana's Notwane River found 87.8 percent of three invasion-associated gastropod genera at the reach with the strongest wastewater-related stress, without establishing invasive status or causation."
     },
     {
       "tab": "america",
@@ -4303,186 +4636,6 @@
       "headline": "Mudavadi, Mbadi Meet Kenyan Professionals in Ghana During AU Mission",
       "url": "https://tukio.co.ke/mudavadi-mbadi-meet-kenyan-professionals-in-ghana-during-au-mission/",
       "summary": "Prime Cabinet Secretary Musalia Mudavadi and Treasury Cabinet Secretary John Mbadi have met Kenyan professionals and businesspeople living in Ghana on Friday, November 13, on the sidelines of the 27th Extraordinary Session of the African Union Executive Council in Accra. The session focuses on sustainable financing of the African Union and its Peace Fund, with Kenya pushing reforms, championed by President William Ruto as AU Champion for Institutional Reform, to reduce the bloc's reliance on external funding."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Sports",
-      "source": "Norfolk State University Athletics",
-      "headline": "Spartans Fall to No. 4 Duke at Echols Hall",
-      "url": "https://nsuspartans.com/news/2026/11/12/womens-basketball-spartans-fall-to-no-4-duke-at-echols-hall.aspx",
-      "summary": "No. 4 Duke scored the first 10 points and beat Norfolk State 85-23 on Thursday night in front of 1,982 fans at Joseph G. Echols Memorial Hall, becoming the first ACC program to play the Spartans at Echols Hall. Toby Fournier led Duke, now 3-0, with 20 points, while Alexis Davis led Norfolk State, now 1-3, with five points and six rebounds, and the Spartans next face Hampton in the Battle of the Bay on Saturday."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Sports",
-      "source": "NBC Sports",
-      "headline": "Pegula outlasts Noskova in 3 sets at WTA Finals, knocking out Gauff",
-      "url": "https://www.nbcsports.com/tennis/news/pegula-outlasts-noskova-in-3-sets-at-wta-finals-knocking-out-gauff",
-      "summary": "Jessica Pegula saved a match point and won the final three games to beat Linda Noskova 7-6 (2), 4-6, 7-5 on Thursday night at Indian Wells and reach the WTA Finals semifinals, a result that knocked out Coco Gauff. Earlier, Gauff had rallied from 5-1 down in the second set to beat Marta Kostyuk 6-4, 7-5 despite serving problems and treatment for a stiff back, finishing Group 1 at 2-1 alongside Pegula and Noskova but missing the last four."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Business",
-      "source": "EBONY",
-      "headline": "Hanifa Is Back: Anifa Mvuemba on 15 Years in Fashion, Rebuilding Her Brand and What Comes Next",
-      "url": "https://www.ebony.com/hanifa-is-back-anifa-mvuemba-on-15-years-in-fashion-rebuilding-her-brand-and-what-comes-next/",
-      "summary": "Fifteen years after founding Hanifa, designer Anifa Mvuemba is relaunching the independent Black-owned luxury label with a new collection after stepping away from normal operations earlier this year amid public criticism and customer frustrations, following the birth of her second child. Mvuemba told EBONY the brand has added an external customer service team, new manufacturing partners, a third-party logistics provider and a direct purchase model, as she rebuilds the business around longevity and customer trust."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Technology",
-      "source": "AfroTech",
-      "headline": "CAA And Ogilvy's New AI Platform Could Clone Celebrities To Create Advertisements",
-      "url": "https://afrotech.com/caa-and-ogilvy-launch-echo-ai-platform-for-celebrity-ads",
-      "summary": "Creative Artists Agency and Ogilvy have launched ECHO, an AI advertising platform built on the CAA Vault, which captures, stores and licenses celebrities' likenesses, voices and intellectual property with their consent. AfroTech reports, citing The Hollywood Reporter, that the companies estimate ECHO could cut production costs by as much as 75 percent and turn a shoot producing eight to 10 assets into 30 to 50 pieces of content, with every advertisement requiring the featured celebrity's approval and carrying an AI watermark."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Entertainment",
-      "source": "Montserrat Daily News (EIN Presswire)",
-      "headline": "P-Valley Stars Nicco Annan and Shannon Thornton Headline HBCU First LOOK Film & TV Festival Presented by STARZ",
-      "url": "https://www.montserratdailynews.com/article/956040856-p-valley-stars-nicco-annan-and-shannon-thornton-headline-hbcu-first-look-film-tv-festival-presented-by-starz",
-      "summary": "The 4th Annual HBCU First LOOK Film & TV Festival, presented by STARZ, turned Howard University into a three-day masterclass from November 5 to 7 under the theme How to Be the Next, headlined by P-Valley stars Nicco Annan and Shannon Thornton. The festival's 2026 Film Challenge drew more than 450 submissions, with Florida A&M's Jada Davis winning the $5,000 grand prize for Rooted in Resilience: Black Farmer Perspectives on Land, Loss, and Legacy, and Howard's Mya Delgado and Coppin State's Christian Sutton also winning awards."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Sports",
-      "source": "HBCU Sports",
-      "headline": "HBCU Chris-tal ball Week 11: two conference champs to be decided, but will there be a third?",
-      "url": "https://hbcusports.com/2026/11/11/hbcu-chris-tal-ball-week-11-two-conference-champs-to-be-decided-but-will-there-be-a-third/",
-      "summary": "Week 11 of the HBCU football season will crown the CIAA and SIAC champions on Saturday, November 14, with Virginia Union facing Johnson C. Smith in Durham and Kentucky State visiting Benedict, while North Carolina Central's visit to South Carolina State could effectively decide the MEAC race. HBCU Sports' predictions favour South Carolina State, Virginia Union and Benedict in those title contests, with Jackson State also tipped to win at Alabama State in the SWAC."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Politics and Policy",
-      "source": "HBCU News",
-      "headline": "Democrat Scott Colom wins Mississippi Senate race, breaking the GOP’s grip on the state",
-      "url": "https://hbcunews.com/2026/11/12/democrat-scott-colom-wins-mississippi-senate-race-breaking-the-gops-grip-on-the-state/",
-      "summary": "Democrat Scott Colom has defeated Republican Senator Cindy Hyde-Smith in Mississippi, NBC News projects, flipping the reddest seat yet in this year's midterms and becoming Mississippi's first Black U.S. senator since Reconstruction, in a state that last elected a Democrat to the Senate 44 years ago. Hyde-Smith conceded in a video message on Wednesday evening, Colom promised in Jackson to represent all Mississippians, and his victory means Democrats will hold at least 55 Senate seats in the next Congress."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "‘Not another dime’: Will Packer vows he’s done donating directly to FAMU, announces alumni-led fund free of ‘Florida politics’",
-      "url": "https://hbcunews.com/2026/11/12/not-another-dime-will-packer-vows-hes-done-donating-directly-to-famu-announces-alumni-led-fund-free-of-florida-politics/",
-      "summary": "Filmmaker and Florida A&M alumnus Will Packer has said he will no longer donate directly to the university, announcing in a social media video the formation of the Rattler Freedom Fund, an independent alumni fund intended to be free of Florida state politics. Packer cited the politically appointed trustees' appointment of President Marva B. Johnson and the board's approval of the largest compensation package in school history, pointed to a reported 35 percent drop in alumni donations, and called for radical transparency and independent financial power."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Claflin University’s UNCF Ecumenical Day of Prayer Breakfast Raises Nearly $50,000 for Student Scholarships",
-      "url": "https://hbcunews.com/2026/11/12/claflin-universitys-uncf-ecumenical-day-of-prayer-breakfast-raises-nearly-50000-for-student-scholarships/",
-      "summary": "Claflin University's 2026 UNCF Ecumenical Day of Prayer brought together more than 300 guests and sponsors from the campus and surrounding Orangeburg communities and raised nearly $50,000 for the university's UNCF Scholarship Campaign, under the theme Investing in Minds & Transforming Futures. Pastor Dartanyan Jamerson presided over a program of prayer, music from the Claflin Gospel Choir D.R.E.A.M. and guest vocalist Minister Jason Singleton, and the funds will support scholarship opportunities for Claflin students."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Howard HBCU Center marks five years of advancing research, leadership and policy",
-      "url": "https://hbcunews.com/2026/11/12/howard-hbcu-center-marks-five-years-of-advancing-research-leadership-and-policy/",
-      "summary": "Howard University's HBCU Center for Research, Leadership and Policy is marking its fifth year as a national hub for scholarship on America's 107 HBCUs, having funded 23 scholars, researchers and practitioners across areas from faculty mentorship to artificial intelligence. The center, conceptualized by Dr. Wayne A.I. Frederick and directed by Dr. Melanie Carter, also runs the Soul of the Yard podcast and the Turning Pages author series, and is inviting the public to the virtual launch of its Belonging At HBCUs toolkit."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "Duke basketball makes historic trip to HBCU for women's game",
-      "url": "https://hbcugameday.com/2026/11/12/duke-basketball-makes-historic-trip-to-hbcu-for-womens-game/",
-      "summary": "No. 5 Duke visits Norfolk State on Thursday night, November 12, at Joseph G. Echols Memorial Hall, the Blue Devils' first road game at an HBCU since 1977 and the first visit by an ACC women's basketball program to Echols Hall. Duke arrives 2-0 under head coach Kara Lawson, while the Spartans, 1-2, have built a demanding nonconference schedule with six Power Four opponents as one of the MEAC's leading women's programs, with tipoff at 7 p.m. on the MEAC Network."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-12",
-      "category": "Sports",
-      "source": "HBCU Sports",
-      "headline": "Faith and football: Alonzo Hampton’s belief has fueled a UAPB revival",
-      "url": "https://hbcusports.com/2026/11/12/faith-and-football-alonzo-hamptons-belief-has-fueled-a-uapb-revival/",
-      "summary": "Arkansas-Pine Bluff head coach Alonzo Hampton, a licensed minister who builds his program around daily devotionals and Bible study, has led the Golden Lions to a 6-3 overall and 4-2 SWAC record on a three-game winning streak after going 9-26 over his first three seasons. UAPB, ranked No. 6 in the latest Black College Football Poll, hosts reigning SWAC champion Prairie View A&M on Saturday at Simmons Bank Field in a game with major SWAC West implications."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Sports | Country: Nigeria",
-      "source": "Sports Village Square",
-      "headline": "Nigeria, Ghana, Senegal Headline African U-23 Olympic Qualifying Battles",
-      "url": "https://sportsvillagesquare.com/2026/11/12/nigeria-ghana-senegal-headline-african-u-23-olympic-qualifying-battles/",
-      "summary": "Africa's U-23 heavyweights have begun the second qualifying round for the CAF U-23 Africa Cup of Nations Egypt 2027, which will decide the continent's representatives in men's football at the Los Angeles 2028 Olympics, with 27 teams competing for 14 places in the final qualifying round. Nigeria's Olympic Eagles face DR Congo, first in Lubumbashi on November 13 and then in Ikenne on November 17, Ghana's Black Meteors open away to Libya in Benghazi, and Kenya, Senegal, Morocco, Cameroon and South Africa are also in action before return fixtures from November 15 to 17."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Money | Country: Ghana",
-      "source": "Reuters",
-      "headline": "AFRICA-FX-Ghanaian and Zambian currencies under pressure",
-      "url": "https://www.reuters.com/world/africa/africa-fx-ghanaian-zambian-currencies-under-pressure-2026-11-12/",
-      "summary": "Traders expect Ghana's cedi and Zambia's kwacha to weaken against the dollar over the coming week, while the currencies of Kenya, Nigeria and Uganda are seen little changed, Reuters reports. The cedi traded at 11.70 to the dollar against 11.65 a week earlier on sustained corporate dollar demand, the kwacha was quoted at 20.74 against 20.62, Kenya's shilling held at 129.90/130.10 with central bank dollar sales, and Nigeria's naira was quoted at 1,348 on the official market, little changed from 1,346."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Technology | Country: Nigeria",
-      "source": "Mega Awareness",
-      "headline": "11 Nigerian Startups Secure ₦300 Million at Wema Bank’s Hackaholics 7.0",
-      "url": "https://megaawareness.com/2026/11/12/11-nigerian-startups-secure-%E2%82%A6300-million-at-wema-banks-hackaholics-7-0/",
-      "summary": "Eleven Nigerian startups have secured a combined 300 million naira at the grand finale of Wema Bank's Hackaholics 7.0 in Lagos on November 6, from a competition that drew 5,329 participants and 1,632 ideas across seven pitch centres. The largest award, 60 million naira, went to Niteon's agritech platform connecting African farmers to processors, finance and international markets, with other winners spanning AI medical diagnostics, smart glasses for visually impaired people, plastic-waste building materials and women's healthcare."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Business | Country: Nigeria",
-      "source": "Disrupt Africa",
-      "headline": "Nigeria’s Raenest acquires UK-based payments company Remitise",
-      "url": "https://disruptafrica.com/2026/11/12/nigerias-raenest-acquires-uk-based-payments-company-remitise/",
-      "summary": "Nigerian fintech Raenest has acquired UK-based payments company Remitise for an undisclosed amount, expanding its regulatory footprint and its control over its global payments infrastructure. Founded in 2022 by Victor Alade, Sodruldeen Mustapha and Richard Oyome, Raenest says it has more than one million individual customers in over 50 countries, has processed over $2 billion in payments and serves over 300 businesses, and the deal brings money services business and payment service provider licences in Canada alongside its Nigerian international money transfer operator licence."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Money | Country: Ghana",
-      "source": "The Vaultz News",
-      "headline": "Heritage Series Bank Notes Target Safer Business Transactions",
-      "url": "https://thevaultznews.com/2026/11/12/heritage-cedis-target-safer-business-transactions/",
-      "summary": "President John Dramani Mahama has launched the Bank of Ghana's Heritage Series banknotes in Accra, an upgraded cedi series with reinforced cotton paper, enhanced security features and designs carrying Ghanaian historical figures, landmarks and cultural symbols, scheduled to enter circulation on December 1, 2026. Governor Dr. Johnson Pandit Asiama said the new notes will circulate alongside the existing series, which remains legal tender, so businesses and the public can adjust without disruption."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Politics and Policy | Country: Kenya",
-      "source": "Capital FM",
-      "headline": "Ruto opens door to EU election observers ahead of 2027 polls",
-      "url": "https://capitalfm.africa/ruto-opens-door-to-eu-election-observers-ahead-of-2027-polls/",
-      "summary": "President William Ruto has signalled Kenya's willingness to host European Union election observers for the August 2027 General Election, telling 44 EU ambassadors serving across Africa at State House, Nairobi, that Kenya welcomes consultations on an observer mission consistent with its laws. Ruto also said Kenya has addressed 13 of the 21 strategic deficiencies identified by the Financial Action Task Force and is seeking EU cooperation to complete the remaining reforms and come off the FATF Grey List, as the two sides marked 50 years of diplomatic relations."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Education | Country: Kenya",
-      "source": "Capital FM",
-      "headline": "Nyakera pushes for free school uniforms for learners through NGCDF",
-      "url": "https://capitalfm.africa/nyakera-pushes-for-free-school-uniforms-for-learners-through-ngcdf/",
-      "summary": "Former Kenya Medical Supplies Authority board chair Irungu Nyakera is pushing for legislation to provide free school uniforms to learners in public schools through the National Government Constituencies Development Fund, arguing that uniform costs should not be a barrier to a child's education. His foundation has launched a pilot Free School Uniform Support Programme in Makadara Constituency for vulnerable learners moving from Grade 6 to Grade 7, using local tailors to make the uniforms."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-12",
-      "category": "Education | Country: Kenya",
-      "source": "The Eastleigh Voice",
-      "headline": "President Ruto announces Sh4 billion boost for teachers’ career progression, 50,000 set for promotion",
-      "url": "https://eastleighvoice.co.ke/news/422880/president-ruto-announces-sh4-billion-boost-for-teachers-career-progression-50000-set-for-promotion",
-      "summary": "President William Ruto has announced an additional Sh4 billion for teachers' career progression in Kenya, with 50,000 teachers set for promotion this financial year in what he described as the largest such exercise in a single year, after the Salaries and Remuneration Commission approved the new CPG 2026 guidelines agreed by the Teachers Service Commission and teachers' unions. Speaking at the Kenya Comprehensive School Heads Association conference in Mombasa, he also said 100,000 teachers have been recruited over four years, with another 20,000 expected in December 2026."
     }
   ],
   "updated": "2026-12-10",
