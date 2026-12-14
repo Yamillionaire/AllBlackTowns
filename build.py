@@ -185,7 +185,7 @@ index_body = f"""
 <section class="block alt"><div class="wrap">
 <div class="rule"></div>
 <h2 class="section-title">The music</h2>
-<p class="section-sub">Original songs and counting - each written for a specific town, carrying its history in the lyrics. Human-written words, composed with AI instruments, sung so the names are never forgotten.</p>
+<p class="section-sub">Original songs and counting - each written for a specific town, carrying its history in the lyrics, sung so the names are never forgotten.</p>
 <a class="btn ghost" style="margin-left:0" href="music.html">Browse the catalog</a>
 </div></section>
 """
@@ -248,7 +248,7 @@ music_body = f"""
 <section class="block"><div class="wrap">
 <div class="rule"></div>
 <h2 class="section-title">The music</h2>
-<p class="section-sub">Original songs - one for every town. Search the catalog by song, town, or state. Every lyric is human-written from historical research; the music is composed with AI instruments. Streaming and downloads open with the store - join the list below to hear each song first.</p>
+<p class="section-sub">Original songs - one for every town. Search the catalog by song, town, or state. Every lyric is human-written from historical research. Streaming and downloads open with the store - join the list below to hear each song first.</p>
 <div class="tools">
 <input id="mq" type="text" placeholder="Search songs or towns..." oninput="filterMusic()">
 <select id="mst" onchange="filterMusic()"><option value="">All states</option>{music_state_opts}</select>
@@ -277,14 +277,6 @@ function filterMusic() {{
 filterMusic();
 </script>
 
-<section class="block alt"><div class="wrap">
-<div class="rule"></div>
-<h2 class="section-title">How it's made</h2>
-<div class="prose">
-<p><strong>Research first.</strong> Each song starts with the real history of a Black town - its founding, its people, what it built, and what happened to it.</p>
-<p><strong>Human words.</strong> The lyrics are written by hand from that research, carrying names, dates, and details the history books left out.</p>
-<p><strong>New instruments.</strong> The music is composed with AI tools - a new instrument for an old mission: making sure these names are sung, remembered, and never erased.</p>
-</div></div></section>
 """
 
 # ---------- ABOUT ----------
