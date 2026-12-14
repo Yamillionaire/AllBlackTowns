@@ -4,6 +4,123 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-14",
+      "category": "Justice",
+      "source": "The Black Observer",
+      "headline": "A Boston officer wrote 83% of his tickets to Black drivers. They are 14% of the city's drivers.",
+      "url": "https://theblackobserver.com/a-boston-officer-wrote-83-of-his-tickets-to-black-drivers-they-are-14-of-the-citys-drivers/",
+      "summary": "The Massachusetts Supreme Judicial Court vacated Neil E. Tom Jr.'s conviction after data showed Boston Officer Renzo Monzon wrote 83.1 percent of his 89 tickets from 2018 to 2020 to Black drivers, though Black drivers are an estimated 14.1 percent of the city's drivers. The court held that once statistics raise an inference of racial profiling, prosecutors must prove the stop was free of racial motivation."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Community",
+      "source": "RINewsToday",
+      "headline": "BREAKING: NAACP Providence Branch to rise again - Jim Vincent is back, elected President",
+      "url": "https://boiseherald.com/stories/breaking-naacp-providence-branch-to-rise-again-jim-vincent-is-back-elected-president,2343662",
+      "summary": "Jim Vincent won 63.89 percent of the vote to again lead the Providence NAACP branch, which is being reestablished after being shuttered for about 18 months under national administratorship."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Politics and Policy",
+      "source": "Religion News Service",
+      "headline": "The sheriff embraced ICE and guarded a Confederate statue. A Black pastor ousted him.",
+      "url": "https://religionnews.com/2026/12/14/in-a-county-trump-won-easily-a-pastor-unseats-a-sheriff-who-embraced-ice/",
+      "summary": "Pastor Shannon Long was sworn in on December 7 as Alamance County, North Carolina's first Black sheriff in its 177-year history, having beaten six-term incumbent Terry Johnson with 34,865 votes, a margin of about 5 percent, running unaffiliated on dignity and fairness."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Entertainment",
+      "source": "News One USA",
+      "headline": "Michael Jackson Biopic 'Michael' Wins Six AAFCA Awards Including Best Picture",
+      "url": "https://newsoneusa.com/michael-jackson-biopic-michael-wins-six-aafca-awards-including-best-picture/",
+      "summary": "The Antoine Fuqua Michael Jackson biopic 'Michael' won six African American Film Critics Association awards, including Best Picture, Best Director, Best Ensemble, both supporting prizes for Colman Domingo and Nia Long, and Emerging Actor for Jaafar Jackson, and topped the AAFCA Top 10 list. Winners will be honoured January 31, 2027 at the Skirball Cultural Center."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Sports",
+      "source": "Reuters",
+      "headline": "NBA roundup: Bulls halt Rockets' seven-game winning streak",
+      "url": "https://www.reuters.com/sports/nba-roundup-bulls-halt-rockets-seven-game-winning-streak--flm-2026-12-14/",
+      "summary": "Chicago beat Houston 115-107 to end the Rockets' seven-game winning streak on December 13, while Shai Gilgeous-Alexander's 32 points led Oklahoma City past Toronto 116-110 and Jayson Tatum scored 36 as Boston beat Brooklyn 115-105. Victor Wembanyama had 46 points, 15 rebounds and 8 assists in San Antonio's 111-106 overtime win over the Clippers, and Michael Porter Jr. scored 28 in his New Orleans debut, a 122-110 win at Sacramento."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Obituaries",
+      "source": "SoulTracks",
+      "headline": "Nathan Leftenant, co-founder of legendary funk group Cameo, dies at 73",
+      "url": "https://soultracks.com/nathan-leftenant-cameo-dies/",
+      "summary": "Nathan Leftenant, an original member of Cameo and co-writer of 'Talkin' Out the Side of Your Neck' and 'Back and Forth,' died on December 12 at 73, according to an announcement by The Word Up Story, the group of former Cameo members he had been performing with. The trumpeter, vocalist, songwriter and arranger appeared on at least 16 Cameo albums."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Technology | Country: South Africa",
+      "source": "Workforce Observer",
+      "headline": "OpenAI-Andela Cape Town Sprint Builds African AI Talent Pipeline",
+      "url": "https://www.workforceobserver.com/wire/company/2026/12/openai-andela-cape-town-sprint-builds-african-ai-talent-pipeline",
+      "summary": "OpenAI Academy and Andela concluded the Cape Town Codex Champions accelerator, training 85 engineers in agentic workflows designed for low-bandwidth connectivity, multilingual processing and source verification. Five software prototypes focused on African cultural preservation and narrative ownership shared a $6,000 prize purse, with first place going to My Africa, My Narrative."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Politics and Policy | Country: Nigeria",
+      "source": "CrispNG",
+      "headline": "ECOWAS Commission commits $8.2 million towards regional counter-terrorism force",
+      "url": "https://crispng.com/africa-morning-news-wrap-december-14-2026/",
+      "summary": "Nigeria's Vice President Kashim Shettima told West African leaders at the Abuja summit on Sunday that the ECOWAS Commission has committed $8.2 million towards activating a regional counter-terrorism force. He urged member countries to honour their own financial commitments so the force can move towards operation."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Politics and Policy | Country: Kenya",
+      "source": "CrispNG",
+      "headline": "Kenya's Ruto arrives in Miami for G20 talks",
+      "url": "https://crispng.com/africa-morning-news-wrap-december-14-2026/",
+      "summary": "President William Ruto arrived in Miami on Sunday for the G20 leaders' summit, which Kenya is attending as a guest of the United States, holder of the G20 presidency. The Kenyan delegation will take part in two days of talks on economic growth, energy, technology and trade."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Money | Country: Ghana",
+      "source": "CrispNG",
+      "headline": "Ghana's private-sector credit grows 37.2%",
+      "url": "https://crispng.com/africa-morning-news-wrap-december-14-2026/",
+      "summary": "Bank of Ghana figures show outstanding bank credit to Ghana's private sector reached GH¢135.70 billion in October, up 37.2 percent from a year earlier. Private-sector lending made up 96.7 percent of all outstanding credit, up from 95.9 percent."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Health | Country: Ghana",
+      "source": "CrispNG",
+      "headline": "Ghana begins building medical oxygen plant in Western North",
+      "url": "https://crispng.com/africa-morning-news-wrap-december-14-2026/",
+      "summary": "The Ghana Medical Trust Fund has begun building Western North Region's first medical oxygen plant at Sefwi Wiawso Municipal Hospital, designed to produce 80 normal cubic metres of oxygen an hour. The hospital has relied on supplies brought from Kumasi, which caused logistical delays for emergencies and critical care."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Sports | Country: South Africa",
+      "source": "CrispNG",
+      "headline": "South Africa win Bangladesh T20 series after rain ends final match",
+      "url": "https://crispng.com/africa-morning-news-wrap-december-14-2026/",
+      "summary": "South Africa won their home Twenty20 series against Bangladesh 1-0 after rain and lightning ended Sunday's final match in Centurion, with Bangladesh 32 for five when play stopped. The result closed a tour in which South Africa went unbeaten across formats."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Business | Country: Nigeria",
+      "source": "ThisDay",
+      "headline": "Hammoud, Board of Directors set sights on Africa as Mamuda Group launches Pop Cola in Lagos, unveils Davido",
+      "url": "https://thisday.com.ng/hammoud-board-of-directors-set-sights-on-africa-as-mamuda-group-launches-pop-cola-in-lagos-unveils-davido/",
+      "summary": "Mamuda Group launched its Pop Cola brand in Lagos and unveiled Afrobeats superstar Davido as brand ambassador for the 'Taste the Pop' campaign, five years after the drink first launched in Kano. Chairman and CEO Hassan Hammoud set out a plan to build a Nigerian beverage brand able to compete across Africa on quality and affordability."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-13",
       "category": "Politics and Policy",
       "source": "HERE Lansing",
@@ -46,6 +163,60 @@
       "headline": "A city divided over a data center: Would it save or sink St. Louis?",
       "url": "https://www.usatoday.com/story/money/2026/12/13/st-louis-data-center-debate/92823838007/",
       "summary": "St. Louis is split over a $3 billion Midtown data center promising $432 million in tax revenue over a decade, nearly half for public schools; opponents cite the city's redlining history and a Washington University report that home energy costs in Black communities are twice the city median."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Politics and Policy",
+      "source": "USA State Wire",
+      "headline": "Miguez Flips Louisiana 6th District",
+      "url": "https://usastatewire.com/2026/12/13/miguez-flips-louisianas-6th-district-results-by-parish-for-both-runoffs/",
+      "summary": "Republicans swept both December 12 Louisiana House runoffs: Blake Miguez beat Chauna Banks 56 to 44 percent in the redrawn 6th District, flipping Cleo Fields' former seat, and Gabe Firment beat Pat Moore 58 to 42 percent in the 5th. The new map eliminated one of Louisiana's two majority-Black districts after the Supreme Court ruling, leaving Troy Carter as the delegation's only Black member and only Democrat; figures are unofficial until certification."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Justice",
+      "source": "Katal Center",
+      "headline": "12th Person Dies in DOC Custody Under the Mamdani Administration",
+      "url": "https://katalcenter.org/2026/12/2th-person-dies-in-doc-custody-under-the-mamdani-administration/",
+      "summary": "Carmelo Murray, 41, died at Rikers Island's George R. Vierno Center early on December 13, at least the 12th death in DOC custody since Mayor Mamdani took office and the second that week. The Katal Center renewed calls to close Rikers well ahead of the administration's December 31, 2032 timeline."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Obituaries",
+      "source": "J-C-A",
+      "headline": "Camilla Moore Obituary: Georgia Black Republican Council Chairwoman Dies",
+      "url": "https://j-c-a.org/camilla-moore-obituary/",
+      "summary": "The Georgia Republican Party announced on December 12 the death of Camilla Moore, chairwoman of the Georgia Black Republican Council since 2021 and the first Black Georgian to serve as the state party's First Vice-Chairman. The party did not release her age, cause of death or funeral details."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "Environment",
+      "source": "Phys.org",
+      "headline": "Data center burdens disproportionately fall on communities of color",
+      "url": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html?deviceType=mobile",
+      "summary": "New research finds data centers are more likely to be sited in neighborhoods with higher shares of people of color, with majority-Black neighborhoods more than twice as likely to host one as majority-white neighborhoods, even after accounting for density, income and grid access. The scholars argue the pattern extends the history of redlining and call for racial impact assessments in permitting."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "History and Heritage",
+      "source": "HistorianSpeaks",
+      "headline": "Standing the Watch: Old Station 30, the Stentorians and the Fight to Protect Black Firefighting History",
+      "url": "http://historianspeaks.org/blog/old-station-30-stentorians-african-american-firefighter-museum",
+      "summary": "Los Angeles's African American Firefighter Museum, housed in the once-segregated Fire Station No. 30, has been closed for more than a year after a May 2025 arson attack, repeated break-ins and a swastika carved into the building; in November 2026 vandals destroyed a $35,000 bronze bust of co-founder Arnett L. Hartsfield. Volunteers estimate about $300,000 in fire damage and are fundraising for repairs and security."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-13",
+      "category": "History and Heritage",
+      "source": "Rehoben",
+      "headline": "African Meeting House milestone puts Black heritage stewardship in focus",
+      "url": "https://www.rehoben.com/news/boston-african-meeting-house-220-anniversary-black-heritage-december-2026/",
+      "summary": "Boston's African Meeting House, the country's oldest surviving Black church building, built in 1806 by free Black artisans, celebrated its 220th anniversary on December 13, honouring Byron Rushing, whose preservation work preceded his long career in the Massachusetts legislature. The Museum of African American History acquired the building in 1972 with Rushing's help."
     },
     {
       "tab": "international",
@@ -145,6 +316,24 @@
       "headline": "Africa adds 12 cultural treasures to UNESCO heritage list.",
       "url": "https://zoomer.africa/blogs/9893/Africa-adds-12-cultural-treasures-to-UNESCO-heritage-list",
       "summary": "Africa secured 12 new UNESCO Intangible Cultural Heritage inscriptions, taking its total to 101, with Eswatini's Marula Festival, Lesotho's Basotho hat craft, South Sudan's Yigga and Tanzania's Singeli music among the first-ever listings for their countries."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Sports | Country: Barbados",
+      "source": "Caribbean Times",
+      "headline": "Barbados staged a come-from-behind victory to defeat Trinidad and Tobago in four sets",
+      "url": "https://caribbeantimes.com/category/sports/",
+      "summary": "Barbados came from behind to beat archrivals Trinidad and Tobago in four sets in Willemstad, Curacao, in Caribbean volleyball action reported by CMC on December 13."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-13",
+      "category": "Sports | Country: Canada",
+      "source": "Caribbean Times",
+      "headline": "Harper named new Cricket Canada CEO",
+      "url": "https://caribbeantimes.com/category/sports/",
+      "summary": "Barbadian Jason Harper has been selected as Cricket Canada's new chief executive officer, the organisation's board announced, in a move reported by CMC on December 13."
     },
     {
       "tab": "america",
@@ -318,6 +507,42 @@
       "summary": "Black authors have lost major publishing deals and prize consideration after AI-use allegations, including Jerry Falade's collapsed $2 million-plus opportunity and Hachette's cancellation of Mia Ballard's Shy Girl, raising questions about racial bias and unreliable AI detection in publishing; Zimbabwean Caine Prize winner Simbarashe Kundizeza was cleared after investigation."
     },
     {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Justice",
+      "source": "CNN",
+      "headline": "Community grieving after gunman kills volunteer security guard in 'targeted attack' on Milwaukee mosque. Here's what we know",
+      "url": "https://www.cnn.com/2026/12/12/us/milwaukee-mosque-shooting-hnk?cid=external-feeds_iluminar_meta",
+      "summary": "A 19-year-old gunman livestreaming the December 11 attack on the Milwaukee Islamic Dawah Center, wearing armor bearing a swastika and leaving white-supremacist writings, killed 21-year-old volunteer guard David (Dawud) Alston and wounded Antonio McGee, 40, before a second volunteer guard fatally shot him. Police call it a targeted attack, and more than $800,000 had been raised for the affected families as of Saturday evening."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Justice",
+      "source": "SWOK News",
+      "headline": "Charges formally dismissed against former LPD officers",
+      "url": "https://www.swoknews.com/community_news/charges-formally-dismissed-against-former-lpd-officers/article_15f05d87-5bdd-5d64-bb7c-3ce06d90e061.html",
+      "summary": "Charges in the December 2021 death of Quadry Malik Sanders were formally dismissed against former Lawton officers Robert Leslie Hinkle, 34, and Nathan Michael Ronan, 34, following the December 3 Oklahoma Court of Criminal Appeals ruling granting them immunity. Sanders' family has moved to lift the stay on its federal civil rights lawsuit now that the criminal case is over."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Science",
+      "source": "PubMed",
+      "headline": "Examining Central Sensitization, Cardiovascular Risk Factors, and Knee Osteoarthritis Pain by Race and Sex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180175/",
+      "summary": "A secondary analysis of 188 middle-aged and older adults with knee osteoarthritis, published in Biological Research for Nursing, found non-Hispanic Black participants reported greater knee pain, greater pressure-pain sensitivity and more cardiovascular risk factors than non-Hispanic White participants. Hypertension was the only risk factor modestly associated with experimental pain in some models."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-12",
+      "category": "Education",
+      "source": "The Charlotte Tribune",
+      "headline": "NCCU celebrates 148th commencement with theme of seeking, serving others, and quieting the noise",
+      "url": "https://thecharlottetribune.com/nccu-celebrates-148th-commencement-with-theme-of-seeking-serving-others-and-quieting-the-noise/",
+      "summary": "North Carolina Central University conferred about 715 degrees at its 148th commencement on December 11, including its first cohort of online health administration graduates. Attorney Nana Asante-Smith addressed the graduate and professional ceremony and alumni association president Nikki Davis-Green the baccalaureate ceremony, and the class logged more than 44,000 hours of community service."
+    },
+    {
       "tab": "international",
       "date": "2026-12-12",
       "category": "Sports | Country: United Kingdom",
@@ -424,6 +649,15 @@
       "headline": "Wastewater-Linked Stress Aligns With Gastropod Clustering in Botswana River",
       "url": "https://scienmag.com/wastewater-linked-stress-aligns-with-gastropod-clustering-in-botswana-river/",
       "summary": "A four-month survey of Botswana's Notwane River found 87.8 percent of three invasion-associated gastropod genera at the reach with the strongest wastewater-related stress, without establishing invasive status or causation."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-12",
+      "category": "Culture and Arts | Country: Martinique",
+      "source": "Velvet Classic",
+      "headline": "Exhibition & Catalog: 'Paris Noir'",
+      "url": "https://www.velvetclassic.net/exhibition-catalog-paris-noir/",
+      "summary": "A new chapter of 'Paris Noir,' the exhibition tracing the presence and influence of Black artists in France from 1950 to 2000, opened December 12 at Fondation Clement in Le Francois, Martinique, running to March 14, 2027. Its 280-page catalog presents more than 150 artworks by artists from Africa, the Americas and the Caribbean and connects Paris to the wider Black Atlantic."
     },
     {
       "tab": "america",
@@ -4465,180 +4699,9 @@
       "headline": "South African court clears Phala Phala committee to choose a new evidence leader",
       "url": "https://www.uanworld.com/story/za-section-89-evidence-leader-process-2026",
       "summary": "The Western Cape High Court has dismissed two applications challenging Parliament's withdrawal of advocate Thandazani Madonsela SC as chief evidence leader for the Section 89 inquiry into President Cyril Ramaphosa, leaving the committee free to choose another appointment. The November 13 judgment, which made no costs order, addressed only the appointment process and not the underlying Phala Phala allegations, and committee chair Makashule Gana says the committee will meet next week to consider a new evidence leader."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Technology",
-      "source": "Inc.",
-      "headline": "AfroTech's Growth Shows the Power of Black Tech Talent",
-      "url": "https://www.inc.com/sophie-meharenna/afrotech-started-with-650-people-now-its-bringing-35000-together-to-shape-the-future-of-tech/91435714",
-      "summary": "Inc. traces AfroTech's growth from a planned 400-person San Francisco gathering in 2016, which drew more than 650, to last week's 10th anniversary conference in Houston, which brought together more than 35,000 people and over 300 speakers. Blavity founder Morgan DeBaun told the magazine the conference, newsroom, recruiting platform and year-round AfroTech Insider membership were each built by starting over as the work evolved, with this year's edition emphasising hands-on AI learning and a new HealthStack programme for clinicians."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Technology",
-      "source": "HBCU News",
-      "headline": "Microsoft 365 Outage: What Campuses Should Know",
-      "url": "https://alcorn.hbcu.news/story/microsoft-365-global-outage-campus-technology-readiness-2026",
-      "summary": "A Microsoft 365 outage that began on Thursday, November 12 entered a second day on Friday, disrupting Outlook, Teams, Copilot and other services worldwide, with Reuters reporting 138,058 Downdetector reports at the peak and Microsoft linking the problem to infrastructure supporting Exchange Online while reporting improving availability. HBCU News notes Microsoft's incident notices listed Microsoft 365 Education services as potentially affected, while establishing no outage at any specific HBCU, and frames the episode as a prompt for campuses to review backup communication plans for financial aid, faculty and student-services messages."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Crankstart awards Morgan State University $800,000 to expand reentry scholarships for adult learners",
-      "url": "https://hbcunews.com/2026/11/13/crankstart-awards-morgan-state-university-800000-to-expand-reentry-scholarships-for-adult-learners-2/",
-      "summary": "Morgan State University's Center for Continuing and Professional Studies has received an $800,000 Crankstart Foundation grant to continue reentry scholarships for nontraditional adult learners pursuing their first bachelor's degrees. The four-year award, effective September 1, 2026 through August 31, 2030, extends a partnership running since 2016 that has brought Morgan nearly $2.4 million in scholarship support for returning students, in a state where about 600,000 working-age adults have college credits but no degree."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Health",
-      "source": "BusinessWire",
-      "headline": "Wellcome Care Group Marks Successful Launch of Behavioral Health Platform for HBCU Students at AfroTech 2026",
-      "url": "https://www.businesswire.com/news/home/20261113836320/en/Wellcome-Care-Group-Marks-Successful-Launch-of-Behavioral-Health-Platform-for-HBCU-Students-at-AfroTech-2026",
-      "summary": "Wellcome Care Group has launched Wellcome, a digital behavioral health platform connecting HBCU students with licensed clinicians who understand their culture, identity and lived experience, debuting it at AfroTech Conference 2026 in Houston from November 3 to 6. Founded by Jack A. Brown, the platform offers virtual therapy, substance use counseling and care coordination, supported by Wellma, an AI navigation assistant, and began recruiting Black and Brown clinicians at the conference."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Technology",
-      "source": "AfroTech",
-      "headline": "Meet Emma, The Black Woman AI Persona Raising Questions About Race, Identity, And Digital Blackface",
-      "url": "https://afrotech.com/emma-ai-persona-sparks-questions-about-black-representation",
-      "summary": "Nuance Labs introduced Emma on November 9, a real-time AI persona presented as a Black woman who converses face to face using facial expressions, gestures and conversational cues, built over 18 months on the company's Nuplex 1.0 audiovisual model. AfroTech reports that Emma's face and voice were licensed from a real actress, but a team video does not visibly identify any Black team members, raising questions about representation, digital Blackface and who shapes AI identities."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Business",
-      "source": "AfroTech",
-      "headline": "After 340% Growth Without Outside Ownership, Mifland’s Founder Is Planning The Brand’s First Permanent Store In NYC",
-      "url": "https://afrotech.com/mifland-growth-and-first-permanent-nyc-store-planned",
-      "summary": "Nigerian-American designer Tobi Egberongbe has grown his independent fashion brand Mifland by 340 percent since the pandemic without giving up ownership, selling more than 200,000 products to over 61,000 customers, AfroTech reports. After sold-out pop-ups in New York and Atlanta and collaborations with Nike, the Atlanta Falcons and Sperry, the handcrafted leather goods label, worn organically by LeBron James and Jalen Hurts, is now planning its first permanent store in New York."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "More Employers, More Opportunities: Fall Career Fair Connects 766 Students With 89 Partners",
-      "url": "https://hbcunews.com/2026/11/13/more-employers-more-opportunities-fall-career-fair-connects-766-students-with-89-partners/",
-      "summary": "Bowie State University's Fall 2026 Career and Internship Fair connected 766 students and alumni with recruiters from 89 organisations, including Enterprise Mobility, Motorola, Under Armour and WSSC, at the Martin Luther King, Jr. Center on November 4. Hosted by the Engage Center for Experiential Learning and Career Readiness, the fair is part of year-round support that includes resume help, interview preparation and one-on-one career appointments."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-13",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "HBCU football league's gamble could have NCAA implications",
-      "url": "https://hbcugameday.com/2026/11/12/hbcu-football-leagues-gamble-could-have-ncaa-implications/",
-      "summary": "The CIAA will make history on Friday night, November 13, when Fayetteville State and Virginia State meet in the inaugural Friday Night Blitz at Durham County Memorial Stadium, a third-versus-fourth-place game added to championship weekend with major NCAA Division II playoff implications. Both teams enter 7-3 overall and 6-2 in the CIAA, with Fayetteville State ranked seventh and Virginia State ninth in Super Region 1, from which eight teams reach the playoffs."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Technology | Country: Kenya",
-      "source": "Dealroom News",
-      "headline": "Kenya's Farmerlifeline wins $50K Smart Africa AI farming grant",
-      "url": "https://dealroom.co/news/172499-kenya-s-farmerlifeline-wins-50k-smart-africa-ai-farming-grant/",
-      "summary": "Kenya-based Farmerlifeline Technologies has won the third edition of Smart Africa's Innovate Africa Challenge, securing a $50,000 implementation grant for its artificial intelligence solution for climate-smart agriculture, against 11 finalist teams from Ghana, Kenya, Malawi, Rwanda and Uganda. Its solar-powered AI cameras monitor crops in the field, detect pests and diseases early and send farmers SMS treatment recommendations in local languages, and the team will deploy the system over the next six months after a finalist bootcamp in Kigali, in a competition run with the FAO and Norad support."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Technology | Country: Kenya",
-      "source": "TechMoran",
-      "headline": "Kenya’s Satlyt Among 10 Startups Joining Google’s Applied AI Lab",
-      "url": "https://techmoran.com/2026/11/13/kenyas-satlyt-among-10-african-startups-selected-for-googles-inaugural-applied-ai-lab/",
-      "summary": "Kenya's Satlyt, which recently raised $8 million for software that turns satellites into virtual AI data centers processing data in orbit, is among 10 startups chosen for Google's inaugural Africa Applied AI Lab, announced on November 11 from thousands of applications across more than 45 countries. The cohort, which also includes Nigeria's Intron, Termii and Vendy, Uganda's Crane AI Labs and Senegal's Tolbi, will work with Google engineers on Gemini and Gemma models ahead of a December demo day in Accra."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Politics and Policy | Country: Ghana",
-      "source": "Nsem360",
-      "headline": "“Ghana’s money should buy Ghana’s rice”: Finance minister wants public kitchens tied to local farms by law",
-      "url": "https://nsem360.com/2026/11/13/ghanas-money-should-buy-ghanas-rice-finance-minister-wants-public-kitchens-tied-to-local-farms-by-law/",
-      "summary": "Ghana's Finance Minister Dr Cassiel Ato Forson says the government will amend the Public Procurement Act so institutions spending public money on food must buy from Ghanaian farms, with locally grown rice at a minimum for schoolchildren and uniformed services. Forson told the Citi Breakfast Show on November 13 that the School Feeding Programme and Free Senior High School feeding together spend about GH¢6 billion a year, a market he wants local growers to be able to count on, with sanctions for institutions that ignore the rule."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Technology | Country: Nigeria",
-      "source": "TechCabal",
-      "headline": "Lagos-based AI-powered entertainment company, Vibe Jungle Limited, secures $400,000",
-      "url": "https://techcabal.com/2026/11/13/lagos-based-ai-powered-entertainment-company-vibe-jungle-limited-secures-400000/",
-      "summary": "Lagos-based AI entertainment company Vibe Jungle Limited has reportedly secured $400,000 in founder-led investment, TechCabal reports. Founded in 2023 by chief executive Keziah Aboribo, the company offers a catalogue of pre-cleared music for independent artists and Nollywood productions and is developing an AI-powered platform for video generation and music production, currently in internal testing ahead of a public launch with subscription plans."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Business | Country: Nigeria",
-      "source": "Disrupt Africa",
-      "headline": "8 Nigerian startups bag $4k each at FMYD, Cascador youth founders pitch day",
-      "url": "https://disruptafrica.com/2026/11/13/8-nigerian-startups-bag-4k-each-at-fmyd-cascador-youth-founders-pitch-day/",
-      "summary": "Eight Nigerian startups have each won 5 million naira, about $4,000, in non-dilutive funding at the pitch day of the Founders Programme run by the Federal Ministry of Youth Development through the Nigerian Youth Academy and Cascador. The pilot drew more than 19,000 applications, with 17 founders from 13 states completing a four-week accelerator; the winners are SewPro, Biuda, Sparklean Station Nigeria, Backel Food Services, Shellify, Rekool Access Technology, Agrosavvy Consult and Craft Planet."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Business | Country: Nigeria",
-      "source": "Billionaires.Africa",
-      "headline": "Billionaire Dangote raises Africa investment target to $70bn",
-      "url": "https://www.billionaires.africa/2026/11/13/nigerian-billionaire-aliko-dangote-raises-his-africa-investment-target-to-70-billion/",
-      "summary": "Aliko Dangote, Africa's richest man, has raised his group's planned investment across the continent to $70 billion, $10 billion more than the $60 billion figure he gave on November 4, and says he is considering a 10,000-megawatt power programme that could include Nigeria. Dangote Industries has not said where the power plants would be built, how they would be financed or when they would start, and its announced projects across Africa already add up to more than $35 billion."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Money | Country: Ghana",
-      "source": "Ghana News Online",
-      "headline": "2027 Budget: Government allocates GH¢389bn for spending, GH¢30bn for New Economy programme",
-      "url": "https://ghananewss.com/2027-budget-government-allocates-gh%C2%A2389bn-for-spending-gh%C2%A230bn-for-new-economy-programme/",
-      "summary": "Finance Minister Dr Cassiel Ato Forson has presented Ghana's 2027 Budget to Parliament, a 389.2 billion cedi spending plan that introduces no new taxes and commits 30 billion cedis to the first year of a four-year, $10 billion New Economy Programme. The budget projects revenue and grants of 323.4 billion cedis, targets growth of at least 5.2 percent in 2027, and announces early redemption of 29 billion cedis in Domestic Debt Exchange Programme bonds due in February 2027."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Politics and Policy | Country: South Africa",
-      "source": "African News Agency",
-      "headline": "Left-wing parties reject ANC coalition with DA, dismiss claims they would return if Ramaphosa resigns",
-      "url": "https://africannewsagency.com/left-wing-parties-reject-anc-coalition-with-da-dismiss-claims-they-would-return-if-ramaphosa-resigns/",
-      "summary": "South Africa's Conference of the Left, including the SACP, EFF, MK Party and Afrika Mayibuye Movement, has warned it will not support ANC-led coalitions with the DA in hung municipalities and has dismissed claims its parties would return to the ANC if President Cyril Ramaphosa resigns. Speaking in Boksburg on Thursday, the grouping, which says it secured just over 20 percent of the vote in the 2026 local elections, also called for the DA and Freedom Front Plus to be removed from the Government of National Unity."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Community | Country: Kenya",
-      "source": "SRN News (Reuters)",
-      "headline": "Six people dead near Kenya's capital after building collapses - Citizen TV",
-      "url": "https://srnnews.com/six-people-dead-near-kenyas-capital-after-building-collapses-citizen-tv/",
-      "summary": "Six people have died after the top floor of a building under construction collapsed on Friday in the Syokimau area southeast of Nairobi, Reuters reports, with five people taken to Imara Daima Hospital. Police disaster chief Duncan Ochieng said all 405 workers on site had been accounted for and the site was closed afterwards, in the latest of 24 building collapses recorded in Kenya in 2026 as of October, more than in any other year this decade."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Politics and Policy | Country: Nigeria",
-      "source": "Prime 9ja Online",
-      "headline": "ECOWAS appoints Akufo-Addo to lead Nigeria observer mission",
-      "url": "https://www.prime9ja.com.ng/2026/11/ecowas-appoints-akufo-addo-to-lead.html",
-      "summary": "Former Ghanaian President Nana Addo Dankwa Akufo-Addo will lead 200 ECOWAS observers to monitor Nigeria's presidential and National Assembly elections on January 16, 2027, his office confirmed in a statement dated November 12. The delegation will bring together diplomats, election administrators and representatives of regional institutions and civil society, constituted under ECOWAS's 2001 Supplementary Protocol on Democracy and Good Governance."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-13",
-      "category": "Politics and Policy | Country: Kenya",
-      "source": "Tukio",
-      "headline": "Mudavadi, Mbadi Meet Kenyan Professionals in Ghana During AU Mission",
-      "url": "https://tukio.co.ke/mudavadi-mbadi-meet-kenyan-professionals-in-ghana-during-au-mission/",
-      "summary": "Prime Cabinet Secretary Musalia Mudavadi and Treasury Cabinet Secretary John Mbadi have met Kenyan professionals and businesspeople living in Ghana on Friday, November 13, on the sidelines of the 27th Extraordinary Session of the African Union Executive Council in Accra. The session focuses on sustainable financing of the African Union and its Peace Fund, with Kenya pushing reforms, championed by President William Ruto as AU Champion for Institutional Reform, to reduce the bloc's reliance on external funding."
     }
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
