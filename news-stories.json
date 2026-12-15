@@ -4,6 +4,150 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-15",
+      "category": "Politics and Policy",
+      "source": "I Messenger",
+      "headline": "Congressional Black Caucus picks new chair to lead largest class ever",
+      "url": "https://www.myimessenger.com/news/congressional-black-caucus-picks-new-chair-to-lead-largest-class-ever/",
+      "summary": "Members elected Rep. Troy A. Carter Sr. by acclamation to chair the Congressional Black Caucus for the 120th Congress, which will seat a record 68 members including six Black senators. Carter named health care, housing, voting rights, living wages and government accountability as priorities."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Business",
+      "source": "Billionaires.Africa",
+      "headline": "Billionaire David Grain gives $5m to study racial inequality",
+      "url": "https://www.billionaires.africa/2026/12/15/american-billionaire-david-grain-gives-5-million-to-study-race-based-inequality/",
+      "summary": "David Grain, founder and CEO of Grain Management and one of few Black US billionaires, gave $5 million to his alma mater, the College of the Holy Cross, to establish a research initiative on race-based inequality and economic opportunity. The college announced the gift on Dec. 14."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Technology",
+      "source": "Smart's Business Wire",
+      "headline": "The Hustle Grant Backs Maryland Founder's AI Platform That Turns Family Photos and Stories Into Cinematic Life Journeys",
+      "url": "https://www.smartsbusinesswire.com/article/961904316-the-hustle-grant-backs-maryland-founder-s-ai-platform-that-turns-family-photos-and-stories-into-cinematic-life-journeys",
+      "summary": "The Hustle Grant awarded its $1,000 December grant to Alpha Roberts, a Black woman founder in AI, for Memoracity, a platform that turns photos and speech-to-text stories into animated, narrated life stories. The funds will go to advertising, security upgrades and patent fees ahead of a planned January launch."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Education",
+      "source": "HBCU News",
+      "headline": "Delaware State University Awarded $10 Million Department of Defense Grant to Expand Defense Research and Graduate Training",
+      "url": "https://hbcunews.com/2026/12/15/delaware-state-university-awarded-10-million-department-of-defense-grant-to-expand-defense-research-and-graduate-training/",
+      "summary": "Delaware State University won a five-year, $10 million DoD BRIDGE grant, the maximum under the HBCU/MSI Pilot Program, to expand defence research and graduate training in areas including applied AI and directed energy. It will fund six faculty pilot projects and a training pipeline from undergraduate interns to postdoctoral fellows."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Culture and Arts",
+      "source": "Mood Magazine",
+      "headline": "Harlem as Homeplace: What It Takes for a Neighborhood to Thrive",
+      "url": "https://moodmagazinenyc.org/harlem-as-homeplace-what-it-takes-for-a-neighborhood-to-thrive/",
+      "summary": "The piece centres on THRIVING! HARLEM AS HOMEPLACE, the inaugural special exhibition at the new Urban Civil Rights Museum on 125th Street, arguing Harlem should be seen as a living homeplace, not just a historic symbol. It frames culture itself as neighbourhood infrastructure alongside housing, schools and small businesses."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Culture and Arts",
+      "source": "ESSENCE",
+      "headline": "Susan L. Taylor Accepts The Root 100's Inaugural Publisher's Award And Asks The Community To Join Her 'Sacred Assignment' For Black Youth",
+      "url": "https://www.essence.com/awards-events/susan-l-taylor-the-root-100/",
+      "summary": "Former ESSENCE editor-in-chief Susan L. Taylor received The Root 100's first Publisher's Award in New York and urged the audience to join her National Cares Mentoring Movement work on the Black youth suicide crisis."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Entertainment",
+      "source": "American Songwriter",
+      "headline": "\"Over & Out\": Dionne Warwick Announces Retirement From Performing After 66 Years",
+      "url": "https://americansongwriter.com/over-out-dionne-warwick-announces-retirement-from-performing-after-66-years/",
+      "summary": "Two days after turning 86, Dionne Warwick announced on social media that she is retiring from performing after close to 66 years on stage, saying her feet are getting tired. She said any future stage appearance would only be to present to someone else, and her book is due February 2, 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Community",
+      "source": "Delnic Media News Network",
+      "headline": "New Orleans board takes up closing the Lower Ninth Ward's last public school after a judge declines to step in",
+      "url": "https://news.delnicmedia.com/2026/12/15/new-orleans-board-takes-up-closing-the-lower-ninth-wards-last-public-school-after-a-judge-declines-to-step-in/",
+      "summary": "The Orleans Parish School Board met Dec. 15 on a recommendation to close Dr. Martin Luther King Jr. Charter School, the Lower Ninth Ward's last public school, after a federal judge refused to block the agenda item. A parent's lawsuit alleges the district's 74 school closures since 2009, all majority-Black, violate the 14th Amendment."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Justice",
+      "source": "National Urban League",
+      "headline": "Supreme Court Affirms What Leading Civil Rights Organizations Have Always Known: Children Born Here are U.S. Citizens",
+      "url": "https://nul.org/index.php/news/supreme-court-affirms-what-leading-civil-rights-organizations-have-always-known",
+      "summary": "A coalition including the National Urban League, NAACP, Legal Defense Fund and Lawyers' Committee welcomed a Supreme Court decision fully affirming birthright citizenship under the 14th Amendment, rejecting the executive order that sought to redefine it. The groups said voting rights, weakened months earlier, must also be restored for full freedom."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Justice",
+      "source": "Urban City Podcast Group",
+      "headline": "East Cleveland Police Department Will Be Dismantled",
+      "url": "https://www.urbancitypodcast.com/east-cleveland-police-department-will-be-dismantled/",
+      "summary": "Ohio approved $10 million on Dec. 14, with East Cleveland pledging another $9.5 million, to shift policing in the 87.3 percent Black city to the Cuyahoga County Sheriff over five years. The move follows criminal and civil cases against the local department and a staffing collapse to fewer than 20 officers."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Money",
+      "source": "National Urban League",
+      "headline": "Urban League Report Reveals Economic Disparities for Black Middle Tennesseans",
+      "url": "https://nul.org/news/urban-league-report-reveals-economic-disparities-black-middle-tennesseans",
+      "summary": "The Urban League of Middle Tennessee's inaugural State of Black Middle Tennessee report finds nearly 50 percent of Black Middle Tennesseans live below the poverty level, measuring disparities across housing, workforce, health, justice and civic engagement."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-15",
+      "category": "Obituaries",
+      "source": "Black Virginia News",
+      "headline": "Hanover Parent Wants John Lewis Book Removed; Marty Jewell Passes at 81; McQuinn's Kickoff; Rasoul Announces New Legal Fund to Fight ICE",
+      "url": "https://blackvirginianews.substack.com/p/hanover-parent-wants-john-lewis-book",
+      "summary": "The Dec. 15 Virginia Black-community roundup reports former Richmond City Council member and activist E. Martin 'Marty' Jewell has died at 81, announced Dec. 14 by Mayor Danny Avula's office, alongside other Virginia items in the headline."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-15",
+      "category": "Politics and Policy | Country: Ghana",
+      "source": "CrispNG",
+      "headline": "Africa morning wrap: Ghana passes revised anti-LGBTQ+ bill, EU sanctions Rwandan mining official",
+      "url": "https://crispng.com/africa-morning-wrap-december-15-2026/",
+      "summary": "Ghanaian lawmakers passed the revised Human Sexual Rights and Family Values Bill after a fresh third reading, sending it to President John Mahama for assent. The wrap also covers EU sanctions on a Rwandan mining official over Congo minerals and Chad's planned visa-free entry for African citizens."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-15",
+      "category": "Business | Country: Nigeria",
+      "source": "Serrari Group",
+      "headline": "S&P Global Acquires Agusto to Expand African Debt Reach",
+      "url": "https://serrarigroup.com/sp-global-acquires-agusto-to-expand-african-debt-reach/",
+      "summary": "S&P Global completed its majority-stake acquisition of Agusto & Company, the Nigerian-founded credit rating agency licensed in Nigeria, Kenya, Rwanda and Ghana, on December 14. Agusto, founded in 1992 by Olabode Agusto, will keep its separate rating identity and methodologies within S&P's affiliate network."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-15",
+      "category": "Sports | Country: Kenya",
+      "source": "EssentiallySports",
+      "headline": "Kenyan Runner MIA for Over a Year Hit With 8-Year Ban Over Testosterone and Tampering Violations",
+      "url": "https://www.essentiallysports.com/olympics-news-track-and-field-news-kenyan-runner-mia-for-over-a-year-hit-with-eight-year-ban-over-testosterone-and-tampering-violations/",
+      "summary": "Former African U-20 steeplechase champion Emmanuel Wafula, 21, of Kenya received an eight-year Athletics Integrity Unit ban for testosterone presence and use and tampering, after investigators found his submitted medical documents were not genuine. His results from May 29, 2026 are disqualified and he is suspended until July 2034."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-15",
+      "category": "Obituaries | Country: South Africa",
+      "source": "Vozia Africa",
+      "headline": "Wally Serote dies aged 82: South Africa's poet laureate and anti-apartheid activist",
+      "url": "https://vozia.africa/story/wally-serote-south-africa-poet-laureate-dies-aged-82/",
+      "summary": "Mongane Wally Serote, South Africa's national poet laureate since 2018, died in hospital aged 82 after a short illness, the ANC announced. A Black Consciousness Movement and ANC member exiled under apartheid, he documented Black South Africans' pain and resistance in collections including his 1972 debut Yakhal'inkomo."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-14",
       "category": "Justice",
       "source": "The Black Observer",
@@ -55,6 +199,177 @@
       "headline": "Nathan Leftenant, co-founder of legendary funk group Cameo, dies at 73",
       "url": "https://soultracks.com/nathan-leftenant-cameo-dies/",
       "summary": "Nathan Leftenant, an original member of Cameo and co-writer of 'Talkin' Out the Side of Your Neck' and 'Back and Forth,' died on December 12 at 73, according to an announcement by The Word Up Story, the group of former Cameo members he had been performing with. The trumpeter, vocalist, songwriter and arranger appeared on at least 16 Cameo albums."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Politics and Policy",
+      "source": "Delaware Legislative Black Caucus",
+      "headline": "Delaware Legislative Black Caucus Selects New Leadership For The 154th General Assembly",
+      "url": "https://dlbc.delaware.gov/2026/12/14/delaware-legislative-black-caucus-selects-new-leadership-for-the-154th-general-assembly/",
+      "summary": "The caucus, now at a record 20 members after the midterms, elected Sen. Darius J. Brown as Chair and Rep. Alonna Berry as Vice-Chair for the 154th General Assembly. Brown, the caucus's first-ever chair, returns to lead a refocused agenda on equity and opportunity."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Politics and Policy",
+      "source": "Black Enterprise",
+      "headline": "Trump Administration Revokes ABA Authority To Accredit Law Schools",
+      "url": "https://www.blackenterprise.com/trump-administration-revokes-american-bar-associations-authority-to-accredit-law-schools/",
+      "summary": "The Education Department stripped the American Bar Association of federal recognition as the law-school accreditor after a 74-year run, a move the ABA says it will appeal, with implications for federal aid and bar eligibility."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Business",
+      "source": "AfroTech",
+      "headline": "When Nike Rejected Russell Wilson's Pitch, He And Ciara Launched A Kid's Apparel Brand That's Made $450M In Revenue",
+      "url": "https://afrotech.com/russell-wilson-ciara-childrens-apparel-brand-generated-450m-in-revenue",
+      "summary": "Wilson recounted how, after Nike declined his youth venture and he reclaimed ownership of his hand-drawn logo, he and Ciara launched 3BRAND with Haddad in 2021. He said the children's apparel brand, sold at Dick's, Marshalls, Ross and TJ Maxx, has generated $450 million in revenue in four and a half years."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Kai Cenat Multiyear Amazon Deal Reportedly Worth $125M",
+      "url": "https://www.blackenterprise.com/kai-cenat-125-million-amazon-deal-twitch-prime-video/",
+      "summary": "Streamer Kai Cenat signed a multiyear Amazon deal spanning Twitch, Prime Video, Amazon MGM Studios and Wondery, reported at up to $125M, with a first-look film and TV deal and Amazon and Wondery handling ad sales."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Science",
+      "source": "Academic Emergency Medicine",
+      "headline": "\"I'm Not Just the Doctor-I'm the Black Doctor\": Black Emergency Physicians' Academic and Professional Experiences and Implications for Diversity",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/acem.70450",
+      "summary": "A qualitative study interviewing 17 Black attending emergency physicians at 15 institutions found frequent microaggressions, reliance on mutual support from Black colleagues, and a critical need for more Black physicians and trainees. The authors say the findings should inform recruitment, retention and diversity efforts in emergency medicine."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Health",
+      "source": "Scientific Inquirer",
+      "headline": "Signs of Accelerated Immune Aging May Help Explain Black Women's Higher Risk of Early Breast Cancer",
+      "url": "https://scientificinquirer.com/2026/12/14/signs-of-accelerated-immune-aging-may-help-explain-black-womens-higher-risk-of-early-breast-cancer/",
+      "summary": "Mass General Brigham and Dana-Farber researchers built a single-cell immune atlas from Black and white women with breast lesions or early cancer and found Black women showed more inflammation and immune-aging gene activity, even at the precancerous stage. They caution the snapshot data does not prove cause and longitudinal studies are needed."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Health",
+      "source": "CDS News",
+      "headline": "Giving birth in Philly? You're more likely to be drug tested if you're Black, study finds",
+      "url": "https://cdsnews.com/article/giving-birth-in-philly-you-re-more-likely-to-be-drug-tested-if-you-re-black-study-finds-586262/",
+      "summary": "A three-year University of Pennsylvania study found Philadelphia hospitals drug tested Black patients more often than white patients during labour and delivery despite similar substance-use rates, often triggering child welfare investigations. The report recommends universal verbal screening and written informed consent instead."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Education",
+      "source": "Black Enterprise",
+      "headline": "D.C. Public School Principal Penalized For Holding Down 2 Full-Time Jobs",
+      "url": "https://www.blackenterprise.com/dc-public-schools-principal-fined-20k-irs/",
+      "summary": "Ballou High principal William Haith agreed to a $20,000 fine after a District ethics settlement found he held DCPS and IRS jobs with overlapping schedules for about 12 years, earning over $340,000 a year combined."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Education",
+      "source": "Black Enterprise",
+      "headline": "Black Professors Face Workplace And Health Challenges",
+      "url": "https://www.blackenterprise.com/black-professors-face-workplace-health-challenges-new-study-finds/",
+      "summary": "A Columbia-led pilot of 250 Black professors found 55 percent had seriously considered leaving academia in the past five years and 41 percent reported frequent difficulty sleeping, with a 1,000-person full study planned."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Entertainment",
+      "source": "AfroTech",
+      "headline": "David Banner Was Able To Keep His Stage Name Under This Condition With Marvel",
+      "url": "https://afrotech.com/why-marvel-let-david-banner-keep-his-stage-name",
+      "summary": "Rapper David Banner said on a Baltimore radio show that Marvel had trademarked Bruce Banner but forgot to trademark David Banner, the Hulk character's TV name. He said Marvel let him keep the stage name on one condition: that he does not make comic books."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Entertainment",
+      "source": "ESSENCE",
+      "headline": "J. Alphonse Nicholson Challenges Black Masculinity's Unwritten Rules In 'P-Valley'",
+      "url": "https://www.essence.com/entertainment/j-alphonse-nicholson-p-valley-s3/",
+      "summary": "Nicholson discusses playing Lil Murda in STARZ's third and final P-Valley season, and why portraying a closeted Southern rapper's fear of rejection matters to viewers who see themselves in him."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Sports",
+      "source": "The Q Gentleman",
+      "headline": "Tremaine Jackson and Prairie View A&M Finish the Fight, Winning Their First HBCU National Title Since 1964",
+      "url": "https://www.theqgentleman.com/post/2026-12-tremaine-jackson-and-prairie-view-am-finish-the-fight-winning-their-first-hbcu-national-title-since-1964/",
+      "summary": "Prairie View A&M beat South Carolina State 51-34 in the Celebration Bowl in Atlanta for its first HBCU national title since 1964, with QB Tevin Carter named offensive MVP."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Sports",
+      "source": "The Q Gentleman",
+      "headline": "Jeremiah Smith Wins the 2026 Heisman Trophy and Dedicates It to His Mother's Fight With Cancer",
+      "url": "https://www.theqgentleman.com/post/2026-12-jeremiah-smith-wins-the-2026-heisman-trophy-and-dedicates-it-to-his-mothers-fight-with-cancer/",
+      "summary": "Ohio State receiver Jeremiah Smith won the 2026 Heisman with 2,341 points after a 1,572-yard, 20-touchdown season, dedicating the award to his mother's two-year cancer fight."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "History and Heritage",
+      "source": "Unmuted Nation",
+      "headline": "Black Wall Street's historic congressional victory could fuel a broader fight for reparations",
+      "url": "https://unmutednation.com/black-wall-streets-historic-congressional-victory-could-fuel-a-broader-fight-for-reparations",
+      "summary": "Congress passed the bill to make Tulsa's Greenwood District, Black Wall Street, a national monument, and it now awaits the President's signature. Descendants including Dr. Tiffany Crutcher call the preservation a first step of reparative justice, while cautioning that remembrance is not the same as reparations for the 1921 massacre."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Justice",
+      "source": "The Q Gentleman",
+      "headline": "Trump Urges States to Treat Violent Teens as Adults After Brooklyn Subway Killing",
+      "url": "https://www.theqgentleman.com/post/2026-12-trump-urges-states-to-treat-violent-teens-as-adults-after-brooklyn-subway-killing/",
+      "summary": "Trump signed an order urging states to try minors accused of serious violent crimes as adults with 30-year mandatory minimums, a proposal experts and advocates warn would disproportionately affect Black boys."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Money",
+      "source": "Black Enterprise",
+      "headline": "Student Loan Relief Is Still Stuck For Hundreds Of Borrowers. DOE Could Face Court Fines",
+      "url": "https://www.blackenterprise.com/student-loan-relief-doe-face-court-fines/",
+      "summary": "Hundreds of borrowers in the $23B Sweet v. McMahon settlement are still awaiting discharges and refunds, and borrower attorneys are seeking $500-per-day fines against the Education Department for non-compliance."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Money",
+      "source": "Workforce Observer",
+      "headline": "Credit Access Partnership Targets Black Workers, Entrepreneurs and Homeowners",
+      "url": "https://www.workforceobserver.com/wire/company/2026/12/credit-access-partnership-targets-black-workers-entrepreneurs-and-homeowners",
+      "summary": "The National Urban League and Experian North America launched a partnership giving Urban League Young Professionals and 12 Entrepreneurship Centers free credit reports, FICO scores, Experian Boost and small-business tools. The aim is to link credit access to job mobility, entrepreneurship and homeownership in underserved communities."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Environment",
+      "source": "Pique Media",
+      "headline": "Columbus Grants $40,000 for Clean Energy Upgrades in American Addition",
+      "url": "https://piquemedia.co/stories/pique-package-7a1712b4-f7d4-4c6e-8f09-8f7e00e4cb33",
+      "summary": "Columbus City Council approved a $40,000 grant agreement with IMPACT Community Action for home repair and energy retrofit services in American Addition, one of Ohio's oldest African American communities, including weatherization, heat pumps and solar installations. The Bloomberg Philanthropies-funded work supports the push to create Ohio's first Black net-zero community."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-14",
+      "category": "Travel",
+      "source": "Travel Noire",
+      "headline": "What Is Tiny Tourism, And Who Does It Really Benefit?",
+      "url": "https://travelnoire.com/tiny-tourism-travel-trend",
+      "summary": "Travel Noire explains tiny tourism - filling a trip with hyper-local, everyday experiences like grocery stores, transit and neighbourhood businesses instead of landmark attractions - as a response to overtourism. It weighs the benefit of spreading spending to small businesses against the risk of pushing visitors, gentrification and displacement deeper into residential areas."
     },
     {
       "tab": "international",
@@ -118,6 +433,78 @@
       "headline": "Hammoud, Board of Directors set sights on Africa as Mamuda Group launches Pop Cola in Lagos, unveils Davido",
       "url": "https://thisday.com.ng/hammoud-board-of-directors-set-sights-on-africa-as-mamuda-group-launches-pop-cola-in-lagos-unveils-davido/",
       "summary": "Mamuda Group launched its Pop Cola brand in Lagos and unveiled Afrobeats superstar Davido as brand ambassador for the 'Taste the Pop' campaign, five years after the drink first launched in Kano. Chairman and CEO Hassan Hammoud set out a plan to build a Nigerian beverage brand able to compete across Africa on quality and affordability."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Business | Country: South Africa",
+      "source": "Inside Politic",
+      "headline": "SAFTU, Black Business Council condemn Meyer's proposed Doral Accords minerals deal with US",
+      "url": "https://insidepolitic.co.za/saftu-black-business-council-condemn-meyers-proposed-doral-accords-minerals-deal-with-us/",
+      "summary": "South Africa's SAFTU federation and the Black Business Council condemned ambassador Roelf Meyer's reported proposal to give Washington preferential access to South Africa's strategic minerals in exchange for trade concessions. The BBC said no ambassador may commit the country's mineral resources or trade policy without authorisation and called for an investigation."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Business | Country: Bermuda",
+      "source": "Black Enterprise",
+      "headline": "Entrepreneurs And Creatives Talk Business And Culture At Driven Society's Inspire Bermuda Festival",
+      "url": "https://www.blackenterprise.com/inspire-bermuda-business-entrepreneurship-driven-society/",
+      "summary": "US founders and creatives joined Bermudian entrepreneurs for the Nov. 19-22 Inspire Bermuda Festival, aimed at connecting the island's talent to Caribbean, diaspora and global business opportunities."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Technology | Country: United Kingdom",
+      "source": "StartupNews Africa",
+      "headline": "NALA buys FCA-authorised UK payment firm Mon Remit",
+      "url": "https://startupnews.africa/2026/12/14/nala-acquires-mon-remit/",
+      "summary": "Tanzanian-founded cross-border payments company NALA, founded by Benjamin Fernandes, bought London money-transfer firm Mon Remit, giving it its own FCA-authorised UK payment institution after the regulator approved the change of control in October. NALA, which launched in the UK in 2022 for remittances to Africa, now cites licences or approvals from 17 regulators."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Science | Country: Uganda",
+      "source": "Medical Xpress",
+      "headline": "Researchers recommend review of malaria chemoprevention for children with sickle cell in malaria-endemic settings",
+      "url": "https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html",
+      "summary": "The H-PRIME trial in eastern Uganda, with 1,795 children with sickle cell anaemia, found weekly dihydroartemisinin-piperaquine produced 55 percent fewer malaria-associated hospital admissions than the standard monthly drug, with no serious unforeseen side effects. Researchers recommend guideline committees consider replacing the current preventive medicines."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Health | Country: Canada",
+      "source": "EnterpriseCEO Africa",
+      "headline": "Canada's first Black CMA president",
+      "url": "https://enterpriseceo.africa/index.php/2026/12/14/canadas-first-black-cma-president/",
+      "summary": "Nigerian-born dermatologist Dr. Boluwaji Ogunyemi, a Memorial University academic based in Newfoundland and Labrador, has become the first Black president of the Canadian Medical Association. He outlined priorities of equitable, timely access to care, stronger primary and community-based services, physician wellness, and tackling health misinformation."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Education | Country: Canada",
+      "source": "Wisevoter",
+      "headline": "Walkerville Students Win $5,000 Grant for Mental Health Workshop",
+      "url": "https://wisevoter.com/world/ca/on/windsor/2026/12/14/walkerville-students-grant-black-mental-health-workshop",
+      "summary": "Students in Walkerville Collegiate's Black Empowered Voices Alliance in Windsor, Ontario won a $5,000 Press Start Colab grant for a workshop destigmatising Black mental health for youth. They plan transport vouchers for participants and care packages with culturally relevant resources for guidance counsellors across Windsor-Essex County."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Justice | Country: United Kingdom",
+      "source": "Black AF Media",
+      "headline": "Chris Kaba Campaign Launches National Letter-Writing Drive to Force a Full Inquest",
+      "url": "https://www.blackafmedia.com/news/chris-kaba-campaign-launches-national-letter-writing-drive-to-force-a-full-inquest",
+      "summary": "The Justice for Chris Kaba campaign, launched Dec. 10, is urging letters to 11 UK bodies to resume a full inquest into the 2022 Metropolitan Police shooting of Kaba, 24, in Streatham, London."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-14",
+      "category": "Money | Country: Antigua and Barbuda",
+      "source": "Caribbean Today",
+      "headline": "Antigua and Barbuda Government Looking to ACB Caribbean to Manage Investment Initiative For Children",
+      "url": "https://www.caribbeantoday.com/sections/business-blog/antigua-and-barbuda-government-looking-to-acb-caribbean-to-manage-investment-initiative-for-children",
+      "summary": "Prime Minister Gaston Browne says ACB Caribbean, the country's largest indigenous bank, may manage a new fund giving eligible newborns EC$2,000 from Jan. 1, 2027, held until age 18."
     },
     {
       "tab": "america",
@@ -4582,126 +4969,9 @@
       "headline": "Melissa Sigodo wins Global Majority Impact Award for journalism",
       "url": "https://jamradio.uk/news/2026/11/15/melissa-sigodo-global-majority-impact-award-journalism",
       "summary": "Journalist Melissa Sigodo, founder of The Community Reporter, received a Global Majority Impact Award for journalism at the inaugural ceremony in Basildon on Saturday, November 14, recognising a year of reporting on policing, healthcare and Black communities across Britain. Her publication's work included prompting West Midlands Police to reopen an investigation into a racist image reported by Leah-Ruth Daniel, covering the campaign to restore a dedicated sickle cell emergency unit at the Royal London Hospital, and a four-part Windrush compensation series following one couple's five-year fight for redress."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-14",
-      "category": "Sports",
-      "source": "Virginia Union University Athletics",
-      "headline": "VUU WINS CIAA FOOTBALL CHAMPIONSHIP",
-      "url": "https://vuusports.com/news/2026/11/14/football-vuu-wins-ciaa-football-championship.aspx",
-      "summary": "Virginia Union beat Johnson C. Smith 15-14 in Durham on Saturday to win the 2026 CIAA Football Championship, game MVP Ramon Brown sprinting 69 yards for the winning touchdown with 12:37 left after Gage Miller's three first-half field goals had kept the Panthers close. The title is Virginia Union's second in three years and its first 10-win season since 1991, and it carries the CIAA's automatic NCAA Division II playoff berth, with the Panthers' opponent to be named in Sunday's selection show."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-14",
-      "category": "Sports",
-      "source": "South Carolina State University Athletics",
-      "headline": "THREE-PEAT CHAMPIONS! SC State Captures 21st MEAC Football Title With 38-24 Victory Over NC Central",
-      "url": "https://www.scsuathletics.com/news/2026/11/14/three-peat-champions-sc-state-captures-21st-meac-football-title-with-38-24-victory-over-nc-central.aspx",
-      "summary": "South Carolina State beat North Carolina Central 38-24 in Orangeburg on Saturday to capture its 21st MEAC football championship and its third straight title under head coach Chennis Berry, breaking a 24-24 halftime tie with a 14-point third quarter while holding the Eagles scoreless in the second half. Keely Watson threw three touchdown passes and Malaqhi Jones caught two scores for the Bulldogs, who finished 4-0 in the MEAC at 9-2 overall and earned the conference's berth in the Cricket Celebration Bowl in Atlanta."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-14",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Dr. Glenda Baskin Glover Urges Congress to Strengthen Morrill Act Funding for HBCUs",
-      "url": "https://tstate.hbcu.news/story/dr-glenda-baskin-glover-says-the-next-congress-should-focus-?mode=listen",
-      "summary": "Tennessee State University President Dr Glenda Baskin Glover is pressing Congress to strengthen Morrill Act funding for historically Black land-grant universities, arguing that the dual system created by the Second Morrill Act of 1890 has never reached funding parity with predominantly white peers. Glover, who has led Tennessee State since 2013 and focused on recovering decades of missing state funding, says closing the gap requires deliberate federal action on appropriations, not just individual institutional efforts."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-14",
-      "category": "Sports",
-      "source": "TennisWorldUSA",
-      "headline": "Coco Gauff is youngest player since Maria Sharapova to have 40+ top-10 wins",
-      "url": "https://www.tennisworldusa.org/tennis/news/WTA_Tennis/171476/coco-gauff-is-youngest-player-since-maria-sharapova-to-have-40-top10-wins/",
-      "summary": "Coco Gauff's 6-4, 7-5 win over Marta Kostyuk in her WTA Finals group finale made her the youngest player since Maria Sharapova in 2009 to reach 40 career wins over top-10 opponents, OptaAce figures show. Gauff, 22 and ranked No. 4, rallied from 5-1 down in the second set, saving three set points and winning the last six games, but still missed the semifinals despite a 2-1 group record after Jessica Pegula beat Linda Noskova."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-14",
-      "category": "Sports",
-      "source": "SI.com",
-      "headline": "CIAA Friday Night Blitz: Fayetteville State Overcomes 21-Point Deficit, Defeats Virginia State",
-      "url": "https://www.si.com/college/hbcu/football/ciaa-friday-night-blitz-fayetteville-state-defeats-virginia-state-2026",
-      "summary": "Fayetteville State erased a 21-point deficit to beat Virginia State 31-29 in the CIAA's inaugural Friday Night Blitz at Durham County Memorial Stadium, John Hernandez-Vargas kicking the winning 30-yard field goal with 1:47 left before Virginia State missed a 29-yarder as time expired. The Broncos, now 8-3 with six straight wins, outgained the Trojans 406-370 and strengthened their NCAA Division II playoff case, while Virginia State fell to 7-4 with a third straight loss."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-14",
-      "category": "Health",
-      "source": "The Legacy Newspaper",
-      "headline": "New NAACP Report Warns AI Could Deepen Health Disparities in Black Communities",
-      "url": "https://www.legacynewspaper.com/new-naacp-report-warns-ai-could-deepen-health-disparities-in-black-communities/",
-      "summary": "A new NAACP and Sanofi report, AI Fluency is a Challenge on Both Sides of the Exam Room, released at AfroTech 2026 as the third ACE Your Health StoryMap, warns that healthcare deserts, broadband gaps and distrust could stop Black Americans benefiting from AI in medicine. Drawing on input from nearly 23,000 community members, it notes that one in three Americans lives in a healthcare desert, about 3.8 million Black Americans lack a home broadband subscription, and nearly two-thirds of Black adults see racial bias as a major problem in healthcare."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-14",
-      "category": "Community",
-      "source": "Global Culture Review (EIN Presswire)",
-      "headline": "NEW YORK CITY LANDMARKS SHINE PINK AND BLUE AS JACK AND JILL CELEBRATES THE NEXT GENERATION OF BLACK LEADERS",
-      "url": "https://www.globalculturereview.com/article/956577897-new-york-city-landmarks-shine-pink-and-blue-as-jack-and-jill-celebrates-the-next-generation-of-black-leaders",
-      "summary": "Four New York City buildings, including One World Trade Center, were to light up in pink and blue on November 13-14 as Jack and Jill of America marked its Eastern Region Metropolitan Cluster Area Work Day under the theme Empowered Women, Empowering Generations. Nearly 1,000 mothers, youth and leaders were expected for the two-day gathering, whose Metropolitan Chapter, founded in 1939, has awarded 24 four-year college scholarships since 2020 and provides winter essentials to about 800 New Yorkers a year."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-14",
-      "category": "Sports | Country: Egypt",
-      "source": "Pause and Ponder News",
-      "headline": "AFCON qualifiers: Salah scores twice as Egypt hit Malawi for five; Libya stun Tunisia and Kenya hold South Africa",
-      "url": "https://www.pauseandpondernews.com/news/afcon-2027-qualifiers-egypt-5-0-malawi-morocco-5-1-niger-libya-stun-tunisia.html",
-      "summary": "Mohamed Salah scored twice as Egypt beat Malawi 5-0 in Cairo in the AFCON 2027 qualifiers, while Libya stunned Tunisia 2-0, Morocco thrashed Niger 5-1 and Nigeria beat Tanzania 3-1 in Uyo. Kenya held South Africa 2-2 through Ryan Ogam's stoppage-time equaliser, and Ghana won an AFCON qualifier for the first time since November 2023, beating Somalia 2-0, with the return games set for Tuesday."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-14",
-      "category": "Business | Country: Ghana",
-      "source": "Brand Icon Image",
-      "headline": "Dangote in Talks with Ghana Over 500,000-Tonne Cocoa Processing Deal",
-      "url": "https://www.brandiconimage.com/2026/11/dangote-in-talks-with-ghana-over-500000.html",
-      "summary": "Nigerian billionaire Aliko Dangote is in talks with Ghana over a proposed deal to process 500,000 metric tonnes of cocoa locally, Finance Minister Dr Cassiel Ato Forson told Joy News, saying Dangote had contacted him and President John Dramani Mahama directly. No terms have been finalised or signed, and the proposal would support Ghana's target of processing at least 50 percent of its cocoa domestically by 2028 and 100 percent by 2030."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-14",
-      "category": "Technology | Country: Kenya",
-      "source": "Capital FM",
-      "headline": "Young African innovators develop digital tools to track blood supplies,predict shortages",
-      "url": "https://capitalfm.africa/young-african-innovators-develop-digital-tools-to-track-blood-suppliespredict-shortages/",
-      "summary": "Young innovators from five African countries showcased digital tools to track blood supplies and predict shortages at the Terumo BCT Africa Hackathon 2026 at Strathmore University in Nairobi on November 13. Team Relay, of Kenyan and Nigerian innovators, won the $5,000 top prize for HemoGrid, which helps hospitals find available blood stocks and coordinate transfers, while Kenya's Medibora was second with Providus, a forecasting system usable by dashboard, USSD and SMS, though the prototypes are not yet ready for nationwide use."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-14",
-      "category": "Sports | Country: South Africa",
-      "source": "ICC",
-      "headline": "Proteas unveil playing XI for opening Bangladesh Test",
-      "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/proteas-unveil-playing-xi-for-opening-bangladesh-test",
-      "summary": "South Africa have named their playing XI for the first World Test Championship Test against Bangladesh, starting Sunday in Johannesburg, making two changes to the side that beat Australia. Zubayr Hamza returns at No. 3 for the first time since February 2024 and Dane Paterson joins a pace attack led by Kagiso Rabada, while captain Temba Bavuma leads a side now top of the Test rankings, with the second Test in Centurion from November 23."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-14",
-      "category": "Politics and Policy | Country: Kenya",
-      "source": "Nairobi News",
-      "headline": "Ruto, Cabinet Secretaries Make Fresh Government Appointments",
-      "url": "https://nairobinews.co.ke/ruto-cabinet-secretaries-make-fresh-government-appointments/",
-      "summary": "President William Ruto and several Cabinet Secretaries have made a fresh round of appointments and reappointments to Kenyan government institutions and state agencies in a Gazette Notice dated November 13, 2026. Ruto appointed Dr Geoffrey Odundo as Chancellor of Machakos University for five years, while other appointments covered bodies including the Kenya Institute for Public Policy Research and Analysis, the Private Security Regulatory Authority and the Kenya Forest Service, mostly for three-year terms."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-14",
-      "category": "Justice | Country: South Africa",
-      "source": "UAN World",
-      "headline": "South African court clears Phala Phala committee to choose a new evidence leader",
-      "url": "https://www.uanworld.com/story/za-section-89-evidence-leader-process-2026",
-      "summary": "The Western Cape High Court has dismissed two applications challenging Parliament's withdrawal of advocate Thandazani Madonsela SC as chief evidence leader for the Section 89 inquiry into President Cyril Ramaphosa, leaving the committee free to choose another appointment. The November 13 judgment, which made no costs order, addressed only the appointment process and not the underlying Phala Phala allegations, and committee chair Makashule Gana says the committee will meet next week to consider a new evidence leader."
     }
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
