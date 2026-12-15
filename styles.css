@@ -218,3 +218,39 @@ footer .brand-logo{height:30px;width:30px}
 
 a.town-card{display:block;text-decoration:none;color:inherit;cursor:pointer}
 .town-card .sample-link{display:inline-block;margin-top:10px;color:var(--gold);font-weight:700;font-size:.92rem;letter-spacing:.02em}
+
+/* Listen player (2026-12-15) */
+.player { max-width: 720px; border: 1px solid var(--line); border-radius: 14px; background: var(--ink-soft); padding: 26px; }
+.player-now { margin-bottom: 18px; }
+.player-now-label { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gold); margin-bottom: 4px; }
+.player-now-title { font-family: 'Playfair Display', Georgia, serif; font-size: 1.5rem; font-weight: 700; color: var(--cream); }
+.player-controls { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
+.player-btn {
+  width: 52px; height: 52px; min-width: 52px; border-radius: 50%; border: 1px solid var(--gold);
+  background: transparent; color: var(--gold-soft); font-size: 1.05rem; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; transition: background .15s ease, transform .15s ease;
+}
+.player-btn:hover { background: rgba(201,162,39,0.14); }
+.player-btn-main { background: var(--gold); color: var(--ink); font-size: 1.2rem; }
+.player-btn-main:hover { background: var(--gold-soft); }
+.player-progress { flex: 1; min-width: 140px; height: 26px; display: flex; align-items: center; cursor: pointer; position: relative; background: linear-gradient(rgba(201,162,39,0.25), rgba(201,162,39,0.25)) center / 100% 6px no-repeat; border-radius: 999px; }
+.player-progress-fill { height: 6px; border-radius: 999px; background: var(--gold); width: 0%; }
+.player-time { font-size: 0.9rem; color: var(--cream-dim); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.player-tracks { list-style: none; display: grid; gap: 10px; }
+.player-track { display: flex; align-items: stretch; gap: 10px; }
+.player-track-main {
+  flex: 1; display: flex; justify-content: space-between; align-items: baseline; gap: 18px;
+  padding: 15px 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--ink);
+  color: var(--cream); font: inherit; text-align: left; cursor: pointer; min-height: 52px;
+}
+.player-track-main:hover { border-color: var(--gold); }
+.player-track.is-active .player-track-main { border-color: var(--gold); background: rgba(201,162,39,0.08); }
+.player-track.is-playing .player-track-name::before { content: "\25B6  "; color: var(--gold); font-size: 0.8em; }
+.player-track-name { font-weight: 600; }
+.player-track-dur { color: var(--gold); font-size: 0.85rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.player-track-link { display: inline-flex; align-items: center; padding: 0 6px; font-size: 0.85rem; white-space: nowrap; }
+@media (max-width: 560px) {
+  .player { padding: 20px 16px; }
+  .player-now-title { font-size: 1.3rem; }
+  .player-track-main { padding: 14px 16px; }
+}

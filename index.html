@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261026-beta">
+<link rel="stylesheet" href="styles.css?v=20261215-listen">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -74,6 +74,30 @@
 <h2 class="section-title" data-rv>The music</h2>
 <p class="section-sub" data-rv>Original songs and counting - each written for a specific town, carrying its history in the lyrics, sung so the names are never forgotten.</p>
 <a class="btn ghost" style="margin-left:0" href="music.html">Browse the catalog</a>
+</div></section>
+
+<section class="block" id="listen"><div class="wrap">
+<div class="rule"></div>
+<h2 class="section-title" data-rv>Listen</h2>
+<p class="section-sub" data-rv>Five towns, five songs. Press play and hear the names sung back into history.</p>
+<div class="player" id="abt-player">
+<div class="player-now"><span class="player-now-label">Now playing</span><span class="player-now-title" id="abt-now-title">Fort Mose, Florida</span></div>
+<div class="player-controls">
+<button class="player-btn" id="abt-prev" type="button" aria-label="Previous song">&#9198;</button>
+<button class="player-btn player-btn-main" id="abt-play" type="button" aria-label="Play">&#9654;</button>
+<button class="player-btn" id="abt-next" type="button" aria-label="Next song">&#9197;</button>
+<div class="player-progress" id="abt-progress" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="player-progress-fill" id="abt-progress-fill"></div></div>
+<div class="player-time"><span id="abt-time-cur">0:00</span> / <span id="abt-time-dur">3:21</span></div>
+</div>
+<ol class="player-tracks" id="abt-tracks">
+<li class="player-track is-active"><button class="player-track-main" type="button" data-src="audio/samples/fort-mose.mp3" data-title="Fort Mose, Florida"><span class="player-track-name">Fort Mose, Florida</span><span class="player-track-dur">3:21</span></button><a class="player-track-link" href="dossiers/fort-mose.html">Town page</a></li>
+<li class="player-track"><button class="player-track-main" type="button" data-src="audio/samples/washington.mp3" data-title="Washington, Louisiana"><span class="player-track-name">Washington, Louisiana</span><span class="player-track-dur">3:45</span></button><a class="player-track-link" href="dossiers/washington.html">Town page</a></li>
+<li class="player-track"><button class="player-track-main" type="button" data-src="audio/samples/parting-ways.mp3" data-title="Parting Ways, Massachusetts"><span class="player-track-name">Parting Ways, Massachusetts</span><span class="player-track-dur">4:30</span></button><a class="player-track-link" href="dossiers/parting-ways.html">Town page</a></li>
+<li class="player-track"><button class="player-track-main" type="button" data-src="audio/samples/mossville.mp3" data-title="Mossville, Louisiana"><span class="player-track-name">Mossville, Louisiana</span><span class="player-track-dur">2:39</span></button><a class="player-track-link" href="dossiers/mossville.html">Town page</a></li>
+<li class="player-track"><button class="player-track-main" type="button" data-src="audio/samples/treme.mp3" data-title="Trem&eacute;, Louisiana"><span class="player-track-name">Trem&eacute;, Louisiana</span><span class="player-track-dur">2:50</span></button><a class="player-track-link" href="dossiers/treme.html">Town page</a></li>
+</ol>
+<audio id="abt-audio" preload="none"></audio>
+</div>
 </div></section>
 
 <section class="block alt newsletter" id="newsletter"><div class="wrap">
@@ -131,6 +155,74 @@
         .catch(function(){ if (status) status.textContent = 'That did not go through. Please try again, or write to us at info@allblacktowns.com.'; });
     });
   }
+})();
+</script>
+<script>
+(function(){
+  var audio = document.getElementById('abt-audio');
+  if (!audio) return;
+  var playBtn = document.getElementById('abt-play');
+  var prevBtn = document.getElementById('abt-prev');
+  var nextBtn = document.getElementById('abt-next');
+  var nowTitle = document.getElementById('abt-now-title');
+  var progress = document.getElementById('abt-progress');
+  var fill = document.getElementById('abt-progress-fill');
+  var timeCur = document.getElementById('abt-time-cur');
+  var timeDur = document.getElementById('abt-time-dur');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#abt-tracks .player-track'));
+  var mains = rows.map(function(r){ return r.querySelector('.player-track-main'); });
+  var idx = 0, loaded = false;
+  function fmt(s){ if (!isFinite(s)) s = 0; s = Math.max(0, Math.floor(s)); return Math.floor(s/60) + ':' + ('0' + (s%60)).slice(-2); }
+  function setRow(){
+    rows.forEach(function(r, i){ r.classList.toggle('is-active', i === idx); r.classList.toggle('is-playing', i === idx && !audio.paused); });
+    nowTitle.textContent = mains[idx].getAttribute('data-title');
+    playBtn.innerHTML = audio.paused ? '&#9654;' : '&#10073;&#10073;';
+    playBtn.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
+  }
+  function load(i, autoplay){
+    idx = (i + mains.length) % mains.length;
+    audio.src = mains[idx].getAttribute('data-src');
+    loaded = true;
+    fill.style.width = '0%';
+    timeCur.textContent = '0:00';
+    timeDur.textContent = rows[idx].querySelector('.player-track-dur').textContent;
+    setRow();
+    if (autoplay) audio.play();
+  }
+  mains.forEach(function(btn, i){
+    btn.addEventListener('click', function(){
+      if (i === idx && loaded) { if (audio.paused) audio.play(); else audio.pause(); }
+      else load(i, true);
+    });
+  });
+  playBtn.addEventListener('click', function(){
+    if (!loaded) { load(idx, true); return; }
+    if (audio.paused) audio.play(); else audio.pause();
+  });
+  prevBtn.addEventListener('click', function(){ load(idx - 1, loaded && !audio.paused); });
+  nextBtn.addEventListener('click', function(){ load(idx + 1, loaded && !audio.paused); });
+  audio.addEventListener('play', setRow);
+  audio.addEventListener('pause', setRow);
+  audio.addEventListener('loadedmetadata', function(){ timeDur.textContent = fmt(audio.duration); });
+  audio.addEventListener('timeupdate', function(){
+    if (audio.duration) { fill.style.width = (audio.currentTime / audio.duration * 100) + '%'; progress.setAttribute('aria-valuenow', Math.round(audio.currentTime / audio.duration * 100)); }
+    timeCur.textContent = fmt(audio.currentTime);
+  });
+  audio.addEventListener('ended', function(){ load(idx + 1, true); });
+  function seek(ev){
+    if (!audio.duration) return;
+    var rect = progress.getBoundingClientRect();
+    var x = (ev.touches ? ev.touches[0].clientX : ev.clientX) - rect.left;
+    var ratio = Math.min(1, Math.max(0, x / rect.width));
+    audio.currentTime = ratio * audio.duration;
+  }
+  progress.addEventListener('click', seek);
+  progress.addEventListener('keydown', function(ev){
+    if (!audio.duration) return;
+    if (ev.key === 'ArrowRight') { audio.currentTime = Math.min(audio.duration, audio.currentTime + 10); ev.preventDefault(); }
+    if (ev.key === 'ArrowLeft') { audio.currentTime = Math.max(0, audio.currentTime - 10); ev.preventDefault(); }
+  });
+  setRow();
 })();
 </script>
 </body></html>
