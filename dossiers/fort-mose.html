@@ -241,6 +241,19 @@ html:not(.abt-cc-unlocked) .dossier section.chapter:not(#intro):not(#ch7){displa
 <div class="beta-banner"><strong>Complete dossier, published with its chapters.</strong> This is the complete Fort Mose, Florida dossier, published on the Education page with its educational chapters as they are created: Chapter 1, Founding, is the first chapter video to join the page, and each further chapter video is added here as it is completed.</div>
 <div class="orient"><div class="meta">About 52 min read &middot; 10 chapters &middot; Complete dossier</div><p>This dossier follows Fort Mose, Florida in order: beginning with its song, then how it was founded, how it was built, its peak years, the turning point, and the town today, ending with the primary sources behind the record. Work through it one chapter at a time: a short check for understanding at the end of each chapter unlocks the next, and the contents rail maps where you are.</p><div class="fork"><a href="#intro">Start reading</a><button type="button" id="teach-btn">Teach this town</button><button type="button" class="ghost" onclick="window.print()">Print / save PDF</button></div><p class="map-link"><a href="../map.html">Find Fort Mose on the map</a></p><div id="resume-chip"></div></div>
 <div id="teacher-controls"><h3>Teacher controls</h3><p>For classroom use on this device. Unlocking opens every chapter for this reader; resetting clears the saved progress and check-for-understanding answers stored on this device.</p><div class="row"><label><input type="checkbox" id="unlock-all"> Unlock all chapters (teacher)</label><button type="button" id="reset-progress">Reset progress</button></div></div>
+<!-- abt-build-card -->
+<div class="abt-build-card">
+<h3 class="abt-build-title">This build is in progress</h3>
+<p>This town's song is here, and its build is still in progress: more chapters and the full record behind them are on the way. Join the email list to stay updated, and we will write to you as each new piece lands.</p>
+<form class="abt-build-form" action="https://formsubmit.co/info@allblacktowns.com" method="POST">
+<input type="email" name="email" placeholder="Your email address" autocomplete="email" aria-label="Your email address" required>
+<input type="hidden" name="_subject" value="New All Black Towns subscriber">
+<button type="submit">Join the list</button>
+</form>
+<p class="abt-build-status" role="status"></p>
+<p class="abt-build-note">Free forever. Unsubscribe anytime.</p>
+</div>
+<!-- /abt-build-card -->
 <div class="facts"><h2>Key Facts Box</h2>
 <ul>
 <li>Founded: 1738. Governor Manuel de Montiano of Spanish Florida granted freedom to Francisco Menendez and the other freedom seekers who had been re-enslaved in Florida, on March 15, 1738 in the National Park Service women history account, and established their town that year (National Park Service, Fort Mose and Castillo de San Marcos pages; Florida State Parks, History of Fort Mose; Archaeology Magazine, March-April 2024). Florida Memory dates the establishment to 1739; see conflict 1.</li>
@@ -784,4 +797,27 @@ The first free town. Remember the name, remember the date.</p></div><div class="
 })();
 </script>
 <!-- /abt-cc-gate:script -->
+<!-- abt-build-card:script -->
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded', function(){
+    var forms = document.querySelectorAll('.abt-build-form');
+    Array.prototype.forEach.call(forms, function(form){
+      form.addEventListener('submit', function(ev){
+        ev.preventDefault();
+        var input = form.querySelector('input[type="email"]');
+        var status = form.parentNode.querySelector('.abt-build-status');
+        var email = (input && input.value ? input.value : '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { if (status) status.textContent = 'Please enter a valid email address.'; return; }
+        if (status) status.textContent = 'Joining...';
+        fetch('https://formsubmit.co/ajax/info@allblacktowns.com', {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, body: JSON.stringify({email: email, _subject: 'New All Black Towns subscriber'})})
+          .then(function(r){ if (!r.ok) throw new Error('send failed'); return r.json(); })
+          .then(function(){ if (status) status.textContent = 'You are on the list. Watch your inbox for updates on this town.'; form.reset(); })
+          .catch(function(){ if (status) status.textContent = 'That did not go through. Please try again, or write to us at info@allblacktowns.com.'; });
+      });
+    });
+  });
+})();
+</script>
+<!-- /abt-build-card:script -->
 </body></html>

@@ -254,3 +254,15 @@ a.town-card{display:block;text-decoration:none;color:inherit;cursor:pointer}
   .player-now-title { font-size: 1.3rem; }
   .player-track-main { padding: 14px 16px; }
 }
+
+/* Build-in-progress email card (done-town pages, added 2026-12-15) */
+.abt-build-card{background:#1a1712;border:1px solid rgba(201,162,39,.22);border-left:5px solid #c9a227;border-radius:8px;padding:20px 24px;margin:0 0 22px;color:#f5efe0;line-height:1.6}
+.abt-build-card .abt-build-title{font-family:'Playfair Display',serif;font-size:1.25rem;margin:0 0 8px;color:#f5efe0}
+.abt-build-card p{margin:0 0 12px}
+.abt-build-form{display:flex;gap:8px;flex-wrap:wrap;max-width:460px;margin:2px 0 0}
+.abt-build-form input{flex:1;min-width:190px;background:#0e0c09;border:1px solid rgba(201,162,39,.45);border-radius:6px;padding:10px 13px;color:#f5efe0;font-family:Inter,sans-serif;font-size:.95rem}
+.abt-build-form input:focus{outline:none;border-color:#c9a227}
+.abt-build-form button{background:#c9a227;color:#0e0c09;border:0;border-radius:6px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:.95rem;font-family:Inter,sans-serif}
+.abt-build-card .abt-build-status{min-height:1.2em;margin:10px 0 0;font-size:.95rem}
+.abt-build-card .abt-build-note{margin:8px 0 0;font-size:.88rem;opacity:.75}
+@media (max-width:560px){.abt-build-card{padding:16px 18px}.abt-build-form button{width:100%}}

@@ -148,6 +148,19 @@ details.inline[open] > summary::after{content:" \2212"}
 <h1 class="section-title">West End, Atlanta, Georgia</h1>
 <div class="beta-banner">One town, one song. West End, Atlanta, Georgia is part of the All Black Towns collection.</div>
 <div class="orient"><div class="meta">Georgia &middot; Song: West End, Atlanta, Georgia</div><p>Every town page follows the same path: the story so far, the song, the map, and the full dossier as the research lands.</p><div class="fork"><a href="#story">Read the story</a><button type="button" class="ghost" onclick="window.print()">Print / save PDF</button></div><div id="resume-chip"></div></div>
+<!-- abt-build-card -->
+<div class="abt-build-card">
+<h3 class="abt-build-title">This build is in progress</h3>
+<p>This town's song is here, and its build is still in progress: more chapters and the full record behind them are on the way. Join the email list to stay updated, and we will write to you as each new piece lands.</p>
+<form class="abt-build-form" action="https://formsubmit.co/info@allblacktowns.com" method="POST">
+<input type="email" name="email" placeholder="Your email address" autocomplete="email" aria-label="Your email address" required>
+<input type="hidden" name="_subject" value="New All Black Towns subscriber">
+<button type="submit">Join the list</button>
+</form>
+<p class="abt-build-status" role="status"></p>
+<p class="abt-build-note">Free forever. Unsubscribe anytime.</p>
+</div>
+<!-- /abt-build-card -->
 <div class="facts"><h3>Key Facts</h3><table><tr><th>Town</th><td>West End, Atlanta</td></tr><tr><th>State</th><td>Georgia</td></tr><tr><th>Song</th><td>West End, Atlanta, Georgia</td></tr><tr><th>Map pin</th><td>Placed</td></tr></table></div>
 <div id="chapter-bar"><span id="chapter-bar-label">The Story So Far</span><button type="button" id="chapter-sheet-btn">Contents</button></div><div id="chapter-sheet"><a href="#story">The Story So Far</a><a href="#song">The Song</a><a href="#map">On the Map</a><a href="#dossier">The Full Dossier</a></div>
 <div class="layout"><aside class="rail"><h4>Chapters</h4><a href="#story" data-ch="story"><span class="tick"></span>The Story So Far</a><a href="#song" data-ch="song"><span class="tick"></span>The Song</a><a href="#map" data-ch="map"><span class="tick"></span>On the Map</a><a href="#dossier" data-ch="dossier"><span class="tick"></span>The Full Dossier</a></aside><div class="dossier"><section class="chapter" id="story" data-label="The Story So Far"><p>West End is a 19th-century Atlanta streetcar suburb that became a largely Black neighborhood by the 1970s, closely linked to the Atlanta University Center. Listed on the National Register, it anchors Black southwest Atlanta.</p><p>This page grows as the research lands: the full dossier, the song's annotated lyrics, and the primary sources behind the record are added town by town.</p><figure class="video-embed"><div class="video-frame"><iframe src="https://www.youtube.com/embed/yCN92Y6qFrU" title="West End Atlanta, Georgia | Chapter 1: Founding (Educational Version)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Watch: West End Atlanta, Georgia | Chapter 1: Founding (Educational Version)</figcaption></figure><figure class="video-embed"><div class="video-frame"><iframe src="https://www.youtube.com/embed/92zMPJ5v2i8" title="West End Atlanta, Georgia | Chapter 2: Building the Town (Educational Version)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Watch: West End Atlanta, Georgia | Chapter 2: Building the Town (Educational Version)</figcaption></figure><figure class="video-embed"><div class="video-frame"><iframe src="https://www.youtube.com/embed/7y5i5wB-sY0" title="West End Atlanta, Georgia | Chapter 3: People (Educational Version)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Watch: West End Atlanta, Georgia | Chapter 3: People (Educational Version)</figcaption></figure><figure class="video-embed"><div class="video-frame"><iframe src="https://www.youtube.com/embed/PPcxq8A93aM" title="West End Atlanta, Georgia | Chapter 4: Peak Years (Educational Version)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Watch: West End Atlanta, Georgia | Chapter 4: Peak Years (Educational Version)</figcaption></figure><figure class="video-embed"><div class="video-frame"><iframe src="https://www.youtube.com/embed/_3Itd3OtHF8" title="West End Atlanta, Georgia | Chapter 5: The Turning Point (Educational Version)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Watch: West End Atlanta, Georgia | Chapter 5: The Turning Point (Educational Version)</figcaption></figure><figure class="video-embed"><div class="video-frame"><iframe src="https://www.youtube.com/embed/7yvcENl1By8" title="West End Atlanta, Georgia | Chapter 6: Rebuilding, Decline, and Survival (Educational Version)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Watch: West End Atlanta, Georgia | Chapter 6: Rebuilding, Decline, and Survival (Educational Version)</figcaption></figure><figure class="video-embed"><div class="video-frame"><iframe src="https://www.youtube.com/embed/mHZ9lLFAF4Q" title="West End Atlanta, Georgia | Chapter 7: The Town Today (Educational Version)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Watch: West End Atlanta, Georgia | Chapter 7: The Town Today (Educational Version)</figcaption></figure><div class="chap-nav"><span></span><a href="#song">Next: The Song &rarr;</a></div></section>
@@ -234,4 +247,27 @@ details.inline[open] > summary::after{content:" \2212"}
   window.addEventListener('beforeprint', function(){ document.querySelectorAll('details').forEach(function(d){ d.open = true; }); });
 })();
 </script>
+<!-- abt-build-card:script -->
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded', function(){
+    var forms = document.querySelectorAll('.abt-build-form');
+    Array.prototype.forEach.call(forms, function(form){
+      form.addEventListener('submit', function(ev){
+        ev.preventDefault();
+        var input = form.querySelector('input[type="email"]');
+        var status = form.parentNode.querySelector('.abt-build-status');
+        var email = (input && input.value ? input.value : '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { if (status) status.textContent = 'Please enter a valid email address.'; return; }
+        if (status) status.textContent = 'Joining...';
+        fetch('https://formsubmit.co/ajax/info@allblacktowns.com', {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, body: JSON.stringify({email: email, _subject: 'New All Black Towns subscriber'})})
+          .then(function(r){ if (!r.ok) throw new Error('send failed'); return r.json(); })
+          .then(function(){ if (status) status.textContent = 'You are on the list. Watch your inbox for updates on this town.'; form.reset(); })
+          .catch(function(){ if (status) status.textContent = 'That did not go through. Please try again, or write to us at info@allblacktowns.com.'; });
+      });
+    });
+  });
+})();
+</script>
+<!-- /abt-build-card:script -->
 </body></html>

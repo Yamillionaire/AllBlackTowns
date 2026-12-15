@@ -218,7 +218,20 @@ html:not(.abt-cc-unlocked) .dossier section.chapter:not(#intro):not(#ch7){displa
 <h1 class="section-title">Mount Olive, Maryland - Town Dossier</h1>
 <p class="kicker layer-badge">The Complete Curriculum</p>
 <div class="beta-banner"><strong>Dossier published with its chapters.</strong> This is the Mount Olive, Maryland dossier, published on the Education page with its educational chapters as they are created: each chapter video is added here as it is completed.</div>
-<div class="orient"><div class="meta">About 6 min read &middot; 1 chapter &middot; More chapters to come</div><p>This dossier follows Mount Olive, Maryland in order: beginning with its song, then the church on the county line that anchored the community, with the remaining chapters added as they are completed. Work through it one chapter at a time: a short check for understanding at the end of the introduction unlocks the next step, and the contents rail maps where you are.</p><div class="fork"><a href="#intro">Start reading</a><button type="button" id="teach-btn">Teach this town</button><button type="button" class="ghost" onclick="window.print()">Print / save PDF</button></div><p class="map-link"><a href="../map.html">Find Mount Olive on the map</a></p><div id="resume-chip"></div></div><div class="facts"><h2>Key Facts Box</h2>
+<div class="orient"><div class="meta">About 6 min read &middot; 1 chapter &middot; More chapters to come</div><p>This dossier follows Mount Olive, Maryland in order: beginning with its song, then the church on the county line that anchored the community, with the remaining chapters added as they are completed. Work through it one chapter at a time: a short check for understanding at the end of the introduction unlocks the next step, and the contents rail maps where you are.</p><div class="fork"><a href="#intro">Start reading</a><button type="button" id="teach-btn">Teach this town</button><button type="button" class="ghost" onclick="window.print()">Print / save PDF</button></div><p class="map-link"><a href="../map.html">Find Mount Olive on the map</a></p><div id="resume-chip"></div></div><!-- abt-build-card -->
+<div class="abt-build-card">
+<h3 class="abt-build-title">This build is in progress</h3>
+<p>This town's song is here, and its build is still in progress: more chapters and the full record behind them are on the way. Join the email list to stay updated, and we will write to you as each new piece lands.</p>
+<form class="abt-build-form" action="https://formsubmit.co/info@allblacktowns.com" method="POST">
+<input type="email" name="email" placeholder="Your email address" autocomplete="email" aria-label="Your email address" required>
+<input type="hidden" name="_subject" value="New All Black Towns subscriber">
+<button type="submit">Join the list</button>
+</form>
+<p class="abt-build-status" role="status"></p>
+<p class="abt-build-note">Free forever. Unsubscribe anytime.</p>
+</div>
+<!-- /abt-build-card -->
+<div class="facts"><h2>Key Facts Box</h2>
 <ul>
 <li>Founded: 1850, carried as a closest estimate. Basis: the Mount Olive Methodist Episcopal Church was established in 1850, serving a Black cluster on the Frederick and Carroll County line that had begun to form before the Civil War and continued to grow after 1865 (Crossroads of War, &quot;Post-1865 African American Communities in Mid-Maryland&quot;). The estimate marks the church&#x27;s establishment, the earliest dated institution of the community in any source read; no deed, charter, or founding document for the community itself dated 1850 is in the record.</li>
 <li>Founded by: not established as named individuals. No source read names a founder, land donor, or founding family for the cluster or its 1850 church. The earliest named officeholders are from a generation later: Benjamin Jones, Calvin Dunson, and Thomas Harp, founding trustees of the Priestland Colored School in 1874 in the associated McKinstry&#x27;s Mill and Priestland community, and Benjamin Dunson, Benjamin Harp, and Benjamin Washington, trustees in 1871 of the Flower of the Day Lodge No. 1462 of the Grand United Order of Odd Fellows, formed in Mount Olive (Crossroads of War).</li>
@@ -585,4 +598,27 @@ html:not(.abt-cc-unlocked) .dossier section.chapter:not(#intro):not(#ch7){displa
 })();
 </script>
 <!-- /abt-cc-gate:script -->
+<!-- abt-build-card:script -->
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded', function(){
+    var forms = document.querySelectorAll('.abt-build-form');
+    Array.prototype.forEach.call(forms, function(form){
+      form.addEventListener('submit', function(ev){
+        ev.preventDefault();
+        var input = form.querySelector('input[type="email"]');
+        var status = form.parentNode.querySelector('.abt-build-status');
+        var email = (input && input.value ? input.value : '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { if (status) status.textContent = 'Please enter a valid email address.'; return; }
+        if (status) status.textContent = 'Joining...';
+        fetch('https://formsubmit.co/ajax/info@allblacktowns.com', {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, body: JSON.stringify({email: email, _subject: 'New All Black Towns subscriber'})})
+          .then(function(r){ if (!r.ok) throw new Error('send failed'); return r.json(); })
+          .then(function(){ if (status) status.textContent = 'You are on the list. Watch your inbox for updates on this town.'; form.reset(); })
+          .catch(function(){ if (status) status.textContent = 'That did not go through. Please try again, or write to us at info@allblacktowns.com.'; });
+      });
+    });
+  });
+})();
+</script>
+<!-- /abt-build-card:script -->
 </body></html>
