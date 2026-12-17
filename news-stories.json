@@ -4,6 +4,231 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-17",
+      "category": "Justice",
+      "source": "Legal News",
+      "headline": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+      "url": "https://www.legalnews.com/Home/Articles?DataId=1633441",
+      "summary": "The U.S. Supreme Court threw out a lower court ruling that Alabama's congressional map intentionally diluted Black voting power, ordering the appeal dismissed as moot after the midterm elections. Justice Ketanji Brown Jackson dissented, and the underlying dispute is expected to continue in lower courts."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-17",
+      "category": "Obituaries",
+      "source": "We Are Chicagoland",
+      "headline": "Catherine Stokes, Latter-day Saint Matriarch, Dies at 90",
+      "url": "https://wearechicagoland.com/news/2026/12/17/catherine-stokes-latter-day-saint-matriarch-dies",
+      "summary": "Catherine Stokes, a longtime Black Latter-day Saint matriarch and former Illinois public health official who rose to deputy director of the Illinois Department of Public Health, died December 12, 2026, at age 90. Raised in Chicago from age 5, she led the Hyde Park Ward choir for decades and founded youth summer camps that became the Inner City Youth Charitable Foundation."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-17",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Tamara Paul Is The 2nd-Generation Owner Behind Trio Trucking",
+      "url": "https://www.blackenterprise.com/tamara-paul-trio-transportation-and-logistics-second-generation-owner/",
+      "summary": "Tamara Paul, who bought Cincinnati-based Trio Trucking in June 2024, discusses leading the second-generation, multimillion-dollar transportation company founded by her stepfather in 1982 and positioning it for longevity and legacy."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-17",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Dark Side Of Job Hunting: Jay Jones Exposes Employment Scams",
+      "url": "https://www.blackenterprise.com/jay-jones-exposes-employment-scams/",
+      "summary": "Fraud investigator Jay Jones warns job seekers about sophisticated employment scams, fake postings and fake recruiters, saying he has helped remove nearly 60,000 fraudulent postings and more than 7,000 fake recruiter profiles."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-17",
+      "category": "Sports",
+      "source": "Fetchlens",
+      "headline": "Tremaine Jackson Emerges as ULM Coaching Candidate",
+      "url": "https://fetchlens.com/story/118787-tremaine-jackson-emerges-as-ulm-coaching-candidate",
+      "summary": "Prairie View A&M coach Tremaine Jackson is being considered for the University of Louisiana Monroe football job after leading Prairie View to the Celebration Bowl win and an HBCU national title. ULM, which finished 2-10, has not announced a hire and was also evaluating another candidate."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-17",
+      "category": "Culture and Arts",
+      "source": "ARTSK",
+      "headline": "$100,000 each: eight arts leaders named inaugural Vanguard awardees",
+      "url": "https://artsk.ai/news/remuseum-vanguard-inaugural-awardees-100k-dec2026",
+      "summary": "Remuseum and the Doris Duke Foundation named eight inaugural Vanguard arts organizations, each receiving $100,000 and a year-long accelerator. The cohort includes New Orleans' Andre Cailloux Center for the Performing Arts and Cultural Justice, noted as Louisiana's first Black-owned performing arts space after buying its former church home."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Politics and Policy | Country: Dominica",
+      "source": "Caribbean360",
+      "headline": "Dominica's Skerrit wins again: 16 Seats, a stronger opposition and a CBI clock",
+      "url": "https://caribbean360.com/dominica-s-skerrit-wins-again-16-seats-a-stronger-opposition-and-a-cbi-clock",
+      "summary": "Dominica's December 16 election returned Prime Minister Roosevelt Skerrit and the Dominica Labour Party with 16 of 21 seats, down three. The opposition UWP won four seats, giving parliament a stronger opposition voice."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Politics and Policy | Country: South Africa",
+      "source": "Reuters",
+      "headline": "New Johannesburg mayor's ANC alliance complicates his campaign to fix the city",
+      "url": "https://www.reuters.com/world/africa/new-johannesburg-mayors-anc-alliance-complicates-his-campaign-fix-city-2026-12-17/",
+      "summary": "Johannesburg's new mayor Herman Mashaba has vowed to collect debts and rebuild city finances, but his alliance gives the ANC control of the finance portfolio. Councillors have already approved pay rises of up to 4% despite his spending-cut pledge."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Business | Country: South Africa",
+      "source": "CEO Frontier",
+      "headline": "Woolworths' R8bn Supplier Spend Boosts Black SMMEs",
+      "url": "https://ceofrontier.com/articles/r8bn-in-black-supplier-spend-woolworths-lifts-smme-revenue",
+      "summary": "Woolworths directed R8bn in procurement to Black-owned suppliers and contributed R1.8bn to SMME revenue in the last financial year. Case studies show supplier firms expanding from a garage and imported lines into factories and local manufacturing."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Technology | Country: Nigeria",
+      "source": "Worldstage News",
+      "headline": "Africa Steps Into Semiconductor Age: Historic Africa-Taiwan partnership in sealed in Taipei",
+      "url": "https://www.worldstagenews.com/africa-steps-into-semiconductor-age-historic-africa-taiwan-partnership-in-sealed-in-taipei/",
+      "summary": "On December 16, 2026 in Taipei, Africa-Taiwan Semiconductor Initiatives via New Horizons Nigeria signed an MoU with National Taipei University of Technology to transfer chip skills to African youth. Pillars include a standalone programme at Babcock University, a proposed AI City in Epe, Lagos, and the FLOOR9 OS platform."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Technology | Country: Kenya",
+      "source": "People Daily",
+      "headline": "Govt announces 1,450 digital hubs in every Ward: What young people stand to gain",
+      "url": "https://peopledaily.digital/news/govt-announces-1450-digital-hubs-in-every-ward-what-young-people-stand-to-gain",
+      "summary": "Kenya is establishing 1,450 digital innovation hubs, one per ward, announced at the UN Internet Governance Forum in Nairobi on December 16. The hubs aim to give young people digital and AI skills and a role in developing technology, not only consuming it."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Science | Country: Kenya",
+      "source": "GEANT CONNECT Online",
+      "headline": "Low-cost removal of heavy metals from water",
+      "url": "http://connect.geant.org/2026/12/17/low-cost-removal-of-heavy-metals-from-water",
+      "summary": "A Kenyatta University team led by Dr Lucy Kiruri is using modified maize tassels to remove lead, cadmium and other heavy metals from water by bio-sorption. KENET grant support enabled the computational simulations behind the low-cost method."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Health | Country: Democratic Republic of the Congo",
+      "source": "ReliefWeb / IRC",
+      "headline": "DRC: As fastest-growing Ebola outbreak on record spreads, nearly 45% of IRC-surveyed households delay or avoid care out of fear",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/drc-fastest-growing-ebola-outbreak-record-spreads-nearly-45-irc-surveyed-households-delay-or-avoid-care-out-fear",
+      "summary": "The DRC Ebola outbreak has passed 13,300 confirmed cases and 6,600 deaths and is the second largest on record. In Beni, 44.7% of surveyed households delayed or avoided care out of fear, and the Bundibugyo strain has no approved vaccine or treatment."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Health | Country: Kenya",
+      "source": "The Eastleigh Voice",
+      "headline": "Kenya attains WHO recognition for stronger regulation of medicines, vaccines",
+      "url": "https://eastleighvoice.co.ke/health/435961/kenya-attains-who-recognition-for-stronger-regulation-of-medicines-vaccines",
+      "summary": "Kenya attained WHO Maturity Level 3 for medicines and imported vaccines regulation, announced December 17 after WHO notified the Pharmacy and Poisons Board on December 16. Kenya is the 11th African country at ML3, supporting its aim to manufacture 50% of essential health products locally by 2030."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Health | Country: Australia",
+      "source": "University of Western Australia / The Conversation",
+      "headline": "Aboriginal mental health workers bridge a gap in a fragmented system - here's how",
+      "url": "https://www.uwa.edu.au/news/article/2026/december/aboriginal-mental-health-workers-bridge-a-gap-in-a-fragmented-system-heres-how",
+      "summary": "An Aboriginal-led study, originally published in The Conversation on Thursday 17 December 2026, found regional mental health care was fragmented and often culturally unsafe. Aboriginal mental health workers were the key links connecting patients, families, hospital staff and outside services."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Education | Country: Jamaica",
+      "source": "Roadblock Radio / The Gleaner",
+      "headline": "Digicel gifts Moneague College $12m smart lab",
+      "url": "https://roadblockradio.com/news/digicel-gifts-moneague-college-12m-smart-lab",
+      "summary": "The Digicel Foundation donated a smart lab costing US$80,000 (about $12 million) to Moneague College. It is the foundation's 31st smart lab in Jamaica, bringing its total investment to about US$2.4 million."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Culture and Arts | Country: Nigeria",
+      "source": "Voice of Nigeria",
+      "headline": "Badagry Festival Unveils Fourth Edition Programme",
+      "url": "https://von.gov.ng/badagry-festival-unveils-fourth-edition-programme/",
+      "summary": "The fourth Badagry International Film, Cultural and Sports Festival runs December 17-19 in Badagry, Lagos State, under the theme Roots and Routes. It combines African film screenings, cultural exhibitions, coastal sports and hands-on creative training."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Entertainment | Country: Rwanda / Nigeria / Ghana / South Africa / Kenya",
+      "source": "Afrocritik",
+      "headline": "\"Ben'Imana\", \"Clarissa\", \" The Eyes of Ghana\" and Three African Short Films Make 99th Oscars Shortlist",
+      "url": "https://afrocritik.com/benimana-clarissa-the-eyes-of-ghana-short-films-99th-oscars-shortlist/",
+      "summary": "Six African productions made the 99th Academy Awards shortlist, including Rwanda's Ben'Imana as the only African entry in Best International Feature Film. Nigerian Clarissa, The Eyes of Ghana and three African short films also advanced."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Sports | Country: Morocco / Senegal",
+      "source": "Reuters",
+      "headline": "Morocco fails in bid to challenge CAS arbitrator's impartiality in AFCON title dispute",
+      "url": "https://www.reuters.com/sports/soccer/morocco-fails-bid-challenge-cas-arbitrators-impartiality-afcon-title-dispute-2026-12-17/",
+      "summary": "Morocco's federation failed to challenge the impartiality of a CAS arbitrator who helped reinstate Senegal as Africa Cup of Nations champions, with ICAS saying no supporting evidence was provided. The CAS panel had overturned CAF's award of the final to Morocco and restored Senegal's 1-0 win."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Justice | Country: United Kingdom",
+      "source": "Crown Prosecution Service",
+      "headline": "CPS strengthens gang prosecution guidance to tackle potential bias and protect musical expression",
+      "url": "https://www.cps.gov.uk/national-news/news/cps-strengthens-gang-prosecution-guidance-tackle-potential-bias-and-protect",
+      "summary": "The CPS published new guidance requiring prosecutors to scrutinise drill music and lyrics evidence and use a conduct-based definition of gang free of race, age or geography references. It responds to concerns that young Black men faced unfair stereotyping."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Justice | Country: Australia",
+      "source": "AAP",
+      "headline": "Indigenous DV defendants face uphill battle for bail",
+      "url": "https://aapnews.aap.com.au/news/indigenous-dv-defendants-face-uphill-battle-for-bail",
+      "summary": "A NSW Bureau of Crime Statistics report released Thursday found Aboriginal defendants are refused bail for domestic violence offences about twice as often as non-Indigenous counterparts. About 81% of all NSW domestic violence defendants were granted bail in 2022-2024."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Money | Country: Nigeria",
+      "source": "The Government and Business Journal",
+      "headline": "Strong NTB demand pushes DMO allotment to N2.09 trillion, stop rates rise",
+      "url": "https://govbusinessjournal.com/strong-ntb-demand-pushes-dmo-allotment-to-n2-09-trillion-stop-rates-rise/",
+      "summary": "Nigeria's Treasury bill auction drew N3.68 trillion in subscriptions against a N1 trillion offer, prompting a N2.09 trillion allotment. Stop rates rose across tenors, with the one-year bill at 17.85%."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Environment | Country: Kenya / Uganda / Tanzania",
+      "source": "Kenyan Mirror",
+      "headline": "Sh5.4 Billion CREATES Initiative Launches in Kenya, Uganda and Tanzania",
+      "url": "https://kenyanmirror.com/article/sh5-4-billion-creates-initiative-launches-in-kenya-uganda-and-tanzania",
+      "summary": "A Sh5.4 billion, Denmark-funded CREATES programme launched across Kenya, Uganda and Tanzania to restore ecosystems, manage water and improve flood resilience. It is implemented by IUCN and NELSAP and overseen by the Lake Victoria Basin Commission."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Travel | Country: Africa (pan-African)",
+      "source": "African Times News",
+      "headline": "Africa Leads Global Tourism Growth with 4% Rise in International Arrivals",
+      "url": "https://www.atnews.co.za/africa-leads-global-tourism-growth-with-4-rise-in-international-arrivals/",
+      "summary": "Africa recorded the world's highest growth in international arrivals in January-September 2026, up 4%, more than triple the global average. South Africa, Egypt and Ethiopia drove momentum, with strong receipts in Mauritius and Morocco."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-17",
+      "category": "Travel | Country: South Africa",
+      "source": "Tech Across Africa",
+      "headline": "South Africa becomes Uber's first African market for hotel bookings",
+      "url": "https://techacrossafrica.com/2026/12/17/south-africa-becomes-uber-s-first-african-market-for-hotel-bookings/",
+      "summary": "South Africa is Uber's first African market for in-app hotel bookings, via Expedia Group's Hotels on Uber. The launch comes as international arrivals to South Africa exceeded 9.4 million in January-October 2026."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-16",
       "category": "Politics and Policy",
       "source": "Black AF Media",
@@ -102,6 +327,150 @@
       "summary": "Cecil Holmes, co-founder of Casablanca Records, has died at 89. The LA Times item, dated December 16, 2026, notes his work with acts including Michael Jackson, Gladys Knight and the Pips and Luther Vandross."
     },
     {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Money",
+      "source": "Black Enterprise",
+      "headline": "BLACK ENTERPRISE Prioritized Women's Wealth At 'Martha's Vineyard Tea'",
+      "url": "https://www.blackenterprise.com/black-women-wealth-building-marthas-vineyard-tea/amp/",
+      "summary": "Black women executives and entrepreneurs gathered on Martha's Vineyard for a BLACK ENTERPRISE Women of Power tea hosted by Manulife/John Hancock focused on closing wealth gaps. Speakers urged moving from cautious saving to investing, passive income, larger emergency reserves, and estate planning to build generational wealth."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Environment",
+      "source": "Capital B News",
+      "headline": "As the Sea Rises and Rents Triple, Miami's Black Neighborhoods Are Disappearing",
+      "url": "https://capitalbnews.org/black-miami-climate-gentrification-displacement/",
+      "summary": "Rising seas are making Miami's historically Black neighborhoods on higher ground, such as Overtown, Liberty City and Little Haiti, targets for outside buyers, while rents have roughly tripled on some blocks and longtime Black residents are being displaced in a pattern researchers call climate gentrification."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Education",
+      "source": "PR Newswire",
+      "headline": "DC CAP and the University of the District of Columbia Partner to Help More DC Students Earn College Degrees",
+      "url": "https://www.prnewswire.com/news-releases/dc-cap-and-the-university-of-the-district-of-columbia-partner-to-help-more-dc-students-earn-college-degrees-302968547.html",
+      "summary": "DC CAP named the University of the District of Columbia, the District's only public university and a historically Black land-grant institution, as its newest University Partner. Eligible D.C. scholars will get scholarship support, a dedicated success coach and a peer cohort to help them graduate with little to no debt."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Community",
+      "source": "EIN Presswire",
+      "headline": "Senator Gaston Selected as One of the 100 Most Influential Blacks in Connecticut in 2026",
+      "url": "https://cop.einnews.com/pr_news/963024610/senator-gaston-selected-as-one-of-the-100-most-influential-blacks-in-connecticut-in-2026",
+      "summary": "State Senator Herron Keyon Gaston (D-Bridgeport) was named one of the NAACP's 100 Most Influential Blacks in Connecticut for 2026, his second such honor, and will be recognized at an award ceremony honoring community leaders and trailblazers. Gaston credited the families and advocates of Bridgeport and Stratford and pointed to work on gun-violence prevention and community funding."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Community",
+      "source": "We Are Jacksonville",
+      "headline": "Terrance Brisbane Sr. Named Jacksonville NAACP President",
+      "url": "https://wearejacksonville.com/news/2026/12/16/brisbane-installed-jacksonville-naacp-president",
+      "summary": "Terrance Brisbane Sr. was installed as Jacksonville NAACP president at the branch's December 2026 meeting, succeeding Isaiah Rumlin, whose 26-year tenure ends December 31. Brisbane, the branch's former economic development chair and a pastor, pledged to push for equitable resources across Jacksonville and plans candidate forums before the March municipal elections."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Politics and Policy",
+      "source": "Delaware Online / The News Journal",
+      "headline": "New Delaware lawmakers share 2027 priorities across aisle",
+      "url": "https://www.delawareonline.com/story/news/politics/2026/12/16/meet-new-promoted-faces-joining-delaware-general-assembly-in-2027/93129312007/",
+      "summary": "More than a dozen new Delaware lawmakers outlined their 2027 priorities, including several Black Caucus members: Rep. Ayanna Khan-Flowers, founder and CEO of the Delaware Black Chamber of Commerce and the caucus's new treasurer, is focused on affordability; Rep. Pamela Salaam plans to tackle environmental justice and food access; and Rep. Tyeisha Grier, the caucus secretary, ran on working-family issues."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Shelley Stewart On Opening Doors For The Next Generation Of Black Leaders",
+      "url": "https://www.blackenterprise.com/shelley-stewart-on-opening-doors-for-the-next-generation-of-black-leaders/amp/",
+      "summary": "As the Executive Leadership Council marks 40 years, its board chair Shelley Stewart stresses executive sponsorship, board development, and leadership training to prepare the next generation of Black corporate leaders."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Floyd Mayweather Faces Bankruptcy Petition Over Alleged Debt",
+      "url": "https://www.blackenterprise.com/floyd-mayweather-faces-bankruptcy-petition-alleged-debt/",
+      "summary": "Three creditors filed an involuntary Chapter 7 petition on Dec. 15 in Nevada claiming Floyd Mayweather Jr. owes $15.7 million from default judgments; the filing does not mean he has been declared bankrupt and he can contest it."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Health",
+      "source": "Medical Xpress",
+      "headline": "Study explores barriers to colorectal cancer screening among Black immigrants",
+      "url": "https://medicalxpress.com/news/2026-12-explores-barriers-colorectal-cancer-screening.html",
+      "summary": "Johns Hopkins researchers studying 24 Black immigrant and refugee adults in Maryland found knowledge alone does not drive colorectal screening, with access, cost, logistics, fear, misconceptions and cultural and religious beliefs shaping decisions."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Education",
+      "source": "Yale Divinity School",
+      "headline": "Yale receives $5 million grant from Lilly Endowment Inc. to preserve and share Black Gospel stories",
+      "url": "https://divinity.yale.edu/news/2026-12-16-yale-receives-5-million-grant-from-lilly-endowment-inc-to-preserve-and-share-black",
+      "summary": "Yale received $5 million from Lilly Endowment for a five-year national project, based at its Institute of Sacred Music and Divinity School, to revive and record storytelling traditions carried in Black gospel music. The work will be led by the Rev. Dr. Braxton D. Shelley."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Entertainment",
+      "source": "ESSENCE",
+      "headline": "Zendaya And Anya Taylor-Joy Examine The Price Of Loyalty In 'Dune: Part Three'",
+      "url": "https://www.essence.com/entertainment/dune-part-three/",
+      "summary": "Ahead of the Dec. 18 theatrical release, Zendaya discusses Chani's break with Paul Atreides, framing her resistance as driven by hope for her children and the Fremen rather than reconciliation. Anya Taylor-Joy contrasts that with Alia's devotion to protecting her brother and his throne."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Entertainment",
+      "source": "FunTimes Magazine",
+      "headline": "How Nollywood, Afrobeats and Black Hollywood Defined Entertainment in 2026",
+      "url": "https://funtimesmagazine.com/black-entertainment-2026-year-in-review/",
+      "summary": "A year-in-review argues Black Hollywood reshaped 2026 entertainment, citing the Michael Jackson biopic Michael, the Wayans brothers' Scary Movie return, Tyler Perry's streaming run, and Sinners dominating the awards circuit. It pairs that American record with Nollywood and Afrobeats milestones from the same year."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Sports",
+      "source": "ClutchPoints",
+      "headline": "HBCU classic drops football focus in shocking move",
+      "url": "https://clutchpoints.com/hbcu/hbcu-classic-drops-football-focus-in-shocking-move",
+      "summary": "The Circle City Classic is dropping football and will relaunch in November 2027 as a men's and women's basketball invitational at Hinkle Fieldhouse. Howard and Florida A&M will headline the new format, presented by Indiana Black Expo with Butler University."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "History and Heritage",
+      "source": "KVIA",
+      "headline": "El Paso International Airport unveils 'On Alameda Black History Exhibit'",
+      "url": "https://live-kvia.pantheonsite.io/news/2026/12/16/el-paso-international-airport-unveils-on-alameda-black-history-exhibit/",
+      "summary": "El Paso International Airport and the Eastside-Central Coalition unveiled an exhibit recreating Alameda Avenue storefronts to tell how Black El Pasoans shaped local business, education, public service, literature and music. Inspired by a 38-site Black History Tour, it stays on display through Aug. 31, 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "History and Heritage",
+      "source": "North State Now",
+      "headline": "Weed Group Works Toward a Museum for Lincoln Heights' Black History",
+      "url": "https://northstatenow.net/stories/weed-lincoln-heights-museum-project/",
+      "summary": "In Weed, California, the Lincoln Heights Legacy Project is gathering oral histories and artifacts for a proposed museum and cultural center honoring the Black families who built the Lincoln Heights neighborhood through lumber-industry work. The group has also begun seeking a National Register listing and raised $10,000 at a May dinner."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-16",
+      "category": "Community",
+      "source": "The Columbus Post",
+      "headline": "Columbus Alumni Chapter of Kappa Alpha Psi spreads holiday cheer with 17th annual toy giveaway",
+      "url": "https://thecolumbuspost.com/article/columbus-alumni-chapter-of-kappa-alpha-psi-spreads-holiday-cheer-with-17th-annual-toy-giveaway",
+      "summary": "The Columbus alumni chapter of the historically Black fraternity Kappa Alpha Psi held its 17th annual Christmas Toy Giveaway at Linden STEM Academy, giving local families free toys, produce and eggs, hot chocolate, gift wrapping and Santa photos. Sponsors included Franklin County commissioners, Walmart, Urban One and AEP."
+    },
+    {
       "tab": "international",
       "date": "2026-12-16",
       "category": "Business | Country: South Africa",
@@ -163,6 +532,51 @@
       "headline": "Recipients of the Cassels Black-Owned Business Grant for 2026 Announced",
       "url": "http://cassels.com/our-latest/recipients-of-the-cassels-black-owned-business-grant-for-2026-announced/",
       "summary": "Three Canadian Black-owned businesses - FLIK Industries, Minds I Like Consulting & Community Practice Inc., and Stush Foods Inc. - were named 2026 recipients of the Cassels grant. They will share funding and pro bono legal services valued at up to $138,500."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-16",
+      "category": "Business | Country: Canada",
+      "source": "Canada News Centre via OttawaNews.net",
+      "headline": "Government of Canada investment to strengthen Black entrepreneurship and business growth across southern Ontario",
+      "url": "https://www.ottawanews.net/news/279507903/government-of-canada-investment-to-strengthen-black-entrepreneurship-and-business-growth-across-southern-ontario",
+      "summary": "FedDev Ontario is investing over $23.2 million in 11 organisations to support Black entrepreneurs in southern Ontario. Black-led Pitch Better Inc. receives over $2.2 million for accelerator and advisory programming."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-16",
+      "category": "Business | Country: Nigeria",
+      "source": "BusinessCabal",
+      "headline": "Dangote Refinery to Supply Fuel to African Countries",
+      "url": "https://businesscabal.com/dangote-refinery-supply-fuel-african-countries/",
+      "summary": "Dangote Refinery will supply initial fuel volumes under an Afreximbank-backed arrangement announced December 16, 2026. Participating countries could pay in domestic currencies in year one, cutting immediate foreign-currency needs by up to a targeted 75%."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-16",
+      "category": "Science | Country: Benin",
+      "source": "BENIN WEB TV",
+      "headline": "Benin: Six Scientists Elected to the African Academy of Sciences",
+      "url": "https://beninwebtv.bj/en/benin-six-scientists-elected-to-the-african-academy-of-sciences/",
+      "summary": "Six Beninese scientists were named among 95 new African Academy of Sciences members unveiled December 14, spanning biosciences, medical, agricultural and engineering fields. The Academy's conference runs December 15-17 in Dar es Salaam, Tanzania."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-16",
+      "category": "History and Heritage | Country: Guinea",
+      "source": "The Vancouver Times",
+      "headline": "Guinea plans museum to preserve centuries-old manuscripts, but families fear losing their heritage",
+      "url": "https://vancouvertimes.ca/story/c8b715243013",
+      "summary": "Guinea plans a Museum of the Book in Conakry to gather centuries-old manuscripts, but families in Afia who have guarded them for generations fear losing their heritage. Officials cite theft, decay and trafficking risks and say Guinea has also asked France to return items linked to Almamy Samory Toure."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-16",
+      "category": "Community | Country: Jamaica",
+      "source": "Roadblock Radio / Jamaica Observer",
+      "headline": "Flow and Liberty Business give back for Mission Week",
+      "url": "https://roadblockradio.com/news/flow-and-liberty-business-give-back-for-mission-week",
+      "summary": "During Mission Week, Flow staff donated building materials to finish a classroom at Solomon Levy Basic School in Mountain View. Liberty Business colleagues served meals and gave care packages to 100 people at the Marie Atkins Night Shelter in downtown Kingston."
     },
     {
       "tab": "america",
@@ -5068,162 +5482,9 @@
       "headline": "Ghana Sends a Record 13,268 Students to the United States as Nigeria Falls to 20,634",
       "url": "https://todaynewsafrica.com/story/ghana-sends-record-13268-students-united-states-nigeria-falls-20634",
       "summary": "Ghana sent a record 13,268 students to the United States in the 2025/26 academic year, up 3.5 percent, according to the Open Doors 2026 count reported by Today News Africa. Nigeria's total fell 5.6 percent from its own record to 20,634 students over the same period."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-16",
-      "category": "Science",
-      "source": "HBCU News",
-      "headline": "21 HBCUs Form National Research Alliance at UVI Summit on St. Thomas",
-      "url": "https://hbcunews.com/2026/11/16/21-hbcus-form-national-research-alliance-at-uvi-summit-on-st-thomas/",
-      "summary": "Representatives of 21 HBCUs have agreed to form the HBCU RISE Alliance, a national research alliance to share resources, coordinate federal funding proposals and expand opportunities for students and faculty, following a November 10-11 summit hosted by the University of the Virgin Islands on St. Thomas and convened by the Thurgood Marshall College Fund's Payne Research Center. Summit data showed HBCUs are 3 percent of U.S. colleges but award 25 percent of STEM bachelor's degrees earned by Black students, while submitting less than 2 percent of National Science Foundation proposals, and a new alignment report found 582 of 1,322 faculty research profiles matching federal priorities in fields including agriculture, health, advanced materials and artificial intelligence."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-16",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Delaware State University Certifies Record Fall 2026 Enrollment of 7,407 Students",
-      "url": "https://hbcunews.com/2026/11/16/delaware-state-university-certifies-record-fall-2026-enrollment-of-7407-students/",
-      "summary": "Delaware State University has certified its fall 2026 enrollment at 7,407 students, the largest in its 135-year history and up 784 students, or 11.8 percent, from last fall's 6,623. Of the total, 5,959 are on the Dover campuses and in online programs, itself a record, with the rest enrolled through international partnerships spanning the Caribbean, Asia and Africa; graduate enrollment rose 27.1 percent, the in-state freshman class is the largest ever, and the Delaware State-led eHBCU online consortium has grown in its first year to include Alabama State, the Southern University System and Pensole Lewis College."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-16",
-      "category": "Sports",
-      "source": "HBCU News",
-      "headline": "Six HBCU Football Programs Reach 2026 NCAA Division II Playoffs",
-      "url": "https://hbcunews.com/2026/11/16/six-hbcu-football-programs-reach-2026-ncaa-division-ii-playoffs/",
-      "summary": "Six HBCU football programs were selected on Sunday, November 15 for the 32-team NCAA Division II championship, with the SIAC setting a conference record by placing four teams: No. 1 seed Benedict, Kentucky State, Central State and Edward Waters. CIAA champion Virginia Union and at-large pick Fayetteville State complete the six, four of them host first-round games on Saturday, November 21, Central State is making its first playoff appearance since 1986, ending a 40-year drought, and Edward Waters is in the playoffs for the first time."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-16",
-      "category": "Sports",
-      "source": "HBCU Sports",
-      "headline": "Southern’s Ckelby Givens on the brink of making SWAC",
-      "url": "https://hbcusports.com/2026/11/15/southerns-ckelby-givens-on-the-brink-of-making-swac/",
-      "summary": "Southern defensive star Ckelby Givens became the university's all-time career sacks leader on Saturday night, recording two sacks in the Jaguars' 41-28 win over Alcorn State to reach 41 for his career. The second sack broke the school record, and Givens now needs just half a sack to match Michael Strahan's SWAC record of 41.5, set at Texas Southern from 1989 to 1992; he finished with three tackles, two sacks and two tackles for loss as Southern improved to 6-5 in its final home game."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-16",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "Fort Valley State has fired its head football coach",
-      "url": "https://hbcugameday.com/2026/11/15/fort-valley-state-has-fired-its-head-football-coach/",
-      "summary": "Fort Valley State University has parted ways with head football coach Marlon Watson, announcing the decision on Friday, November 13 through social media, with the dismissal effective immediately and an interim head coach to be appointed. Watson was hired in February 2025 after serving as linebackers coach at Georgia Military College; the university gave no specific reason and no timetable for a permanent replacement, and the move came the same weekend Bethune-Cookman dismissed Raymond Woodie Jr. and named Alvin “Shine” Wyatt interim coach."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-16",
-      "category": "Business",
-      "source": "EIN Presswire",
-      "headline": "Baltimore Boudoir Photographer Nicole Griffin Wins Boudoir Category in 2026 Best of Baltimore Weddings Readers’ Poll",
-      "url": "https://fda.einnews.com/pr_news/956941985/baltimore-boudoir-photographer-nicole-griffin-wins-boudoir-category-in-2026-best-of-baltimore-weddings-readers-poll",
-      "summary": "Nicole Griffin Photography, a Black woman-owned, appointment-only boudoir studio in Baltimore serving Washington, DC, Maryland and Northern Virginia, has been named the Boudoir category winner in the 2026 Best of Baltimore Weddings Readers' Poll, which drew 22,198 votes across 95 categories. Founder Nicole Griffin built the studio around photographing women exactly as they are, and the reader-voted win adds to her Gold and Bronze medals at the Professional Photographers of America International Photographic Competition in 2026."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Sports | Country: Ghana",
-      "source": "Ghana Football Association",
-      "headline": "Amputee Football World Cup:: Black Challenge storm into Round of 16 with emphatic 6-0 rout of Iraq",
-      "url": "https://www.ghanafa.org/amputee-football-world-cup-black-challenge-storm-into-round-of-16-with-emphatic-6-0-rout-of-iraq",
-      "summary": "Ghana's Black Challenge amputee football team thrashed Iraq 6-0 on Monday in their final Group D match at Lucia II in San Juan de los Lagos to reach the round of 16 at the 2026 WAFF Amputee Football World Cup in Mexico. The two-time African champions, coached by Stephen Richard Obeng, finished second in the group behind Angola's seven points after recovering from a 2-0 opening defeat to Angola and a 1-1 draw with Colombia on Sunday."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Health | Country: Eritrea",
-      "source": "Today News Africa",
-      "headline": "WHO Validates Eritrea's Elimination of Trachoma as a Public Health Problem",
-      "url": "https://todaynewsafrica.com/story/who-validates-eritrea-elimination-of-trachoma-as-public-health-problem",
-      "summary": "The World Health Organization has validated Eritrea's elimination of trachoma as a public health problem, the 11th such validation in the WHO African Region and the 34th worldwide, Today News Africa reports. The milestone follows two decades of work under the SAFE strategy across all 58 of the country's sub-zobas."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Politics and Policy | Country: Cape Verde",
-      "source": "Today News Africa",
-      "headline": "Jose Maria Neves Wins a Second Term as President of Cape Verde as Joana Rosa Concedes Defeat",
-      "url": "https://todaynewsafrica.com/story/jose-maria-neves-wins-second-term-president-cape-verde-joana-rosa-concedes-defeat",
-      "summary": "Cape Verde President Jose Maria Neves has won a second five-year term with 63.8 percent of the vote in provisional results, Today News Africa reports. His opponent Joana Rosa, the first woman to run for the country's presidency, has conceded defeat."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Technology | Country: South Africa",
-      "source": "Today News Africa",
-      "headline": "DFC Puts Its Largest-Ever Equity Bet at the Center of Africa Tech Festival Week in South Africa",
-      "url": "https://todaynewsafrica.com/story/dfc-puts-largest-ever-equity-bet-center-africa-tech-festival-week-south-africa",
-      "summary": "The U.S. International Development Finance Corporation is taking its largest-ever equity investment, up to $155 million in African connectivity provider WIOCC, into Africa Tech Festival week in Cape Town, Today News Africa reports. The corporation is using the festival to hunt for further deals under a $205 billion mandate."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Technology | Country: Nigeria",
-      "source": "Reuters",
-      "headline": "Nigeria expects six-country African digital trade accord this month, minister says",
-      "url": "https://www.reuters.com/world/africa/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-2026-11-16/",
-      "summary": "Nigeria expects to sign an agreement this month with Ghana, Rwanda, Kenya, South Africa and Egypt to make it easier for digital-service companies to expand across their markets, Trade and Investment Minister Jumoke Oduwole told Reuters. The accord is expected to be signed at an African Continental Free Trade Area Council of Ministers meeting in Zimbabwe, following a regulatory roundtable with the six countries' central banks and trade ministries, though Oduwole gave no details on whether it would change licensing, taxation or capital requirements, and the push is aimed particularly at fintech and other digitally enabled services."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Politics and Policy | Country: Togo",
-      "source": "Reuters",
-      "headline": "UN labour agency chief Houngbo wins second term",
-      "url": "https://www.reuters.com/world/africa/un-labour-agency-chief-houngbo-wins-second-term-2026-11-16/",
-      "summary": "Togo's Gilbert Houngbo, the International Labour Organization's first African director-general, won a second five-year term on Monday with 51 of the 56 votes cast, after his two rivals, Spain's Labour Minister Yolanda Diaz and Peru's former foreign minister Javier Gonzalez-Olaechea, withdrew. Reuters notes the ILO faces a financial crisis over United States non-payments that could lead to further job cuts."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Justice | Country: South Africa",
-      "source": "Reuters",
-      "headline": "South Africa police probe two weekend shootings that left 17 dead",
-      "url": "https://www.reuters.com/world/africa/south-africa-police-probe-two-weekend-shootings-that-left-17-dead-2026-11-16/",
-      "summary": "South African police are investigating two weekend shootings that left 17 people dead: nine victims, including three women, were found shot inside a shack in Jeffsville, an informal settlement in Pretoria's Atteridgeville township, in a shooting late on Sunday whose motive has not been established and in which no arrests have been made. Separately, eight people were found shot dead inside a vehicle outside Pietermaritzburg in KwaZulu-Natal on Sunday night, in a country where police note the murder rate averages about 60 a day."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Sports | Country: Ghana",
-      "source": "GhanaMMA",
-      "headline": "Black Challenge Held By Colombia As Ghana Search For First World Cup Victory",
-      "url": "https://www.ghanamma.com/2026/11/16/black-challenge-held-by-colombia-as-ghana-search-for-first-world-cup-victory/",
-      "summary": "Ghana's Black Challenge amputee football team drew 1-1 with Colombia on Sunday in their second Group D match at the 2026 WAFF Amputee Football World Cup in San Juan de los Lagos, Mexico, a 24-team tournament running November 13 to 22. The improved performance under head coach Stephen Richard Obeng followed a 2-0 opening defeat to former champions Angola, and Ghana must now beat Iraq in their final group game on Monday to keep their knockout hopes alive, with the Ghana Amputee Football Association calling on Ghanaians to support the team."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Technology | Country: South Africa",
-      "source": "Summit Post News",
-      "headline": "Ramaphosa Urges South Africa to Harness AI Opportunities",
-      "url": "https://summitpostnews.com/ramaphosa-urges-south-africa-to-harness-ai-opportunities/",
-      "summary": "President Cyril Ramaphosa used a Monday address in Silicon Valley to urge South Africa to seize the opportunities of the global AI revolution to boost economic growth, create jobs and improve competitiveness, leading a delegation of government officials, business leaders, academics and researchers. He cited a Microsoft AI Economy Institute report ranking South Africa 46th of 147 economies for AI adoption and a Google and Ipsos survey showing South Africans embracing AI above the global average, pointed to data centres, fibre and cloud as investment areas where South Africa already holds Africa's largest share of data centre capacity, and said the country must become a creator and producer of AI, not only a consumer, while protecting jobs and digital sovereignty."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Technology | Country: Jamaica",
-      "source": "TT Gazette",
-      "headline": "Gov’t approves MOU for creation of AI infrastructure in Jamaica, says Holness",
-      "url": "https://ttgazette.com/article/j977cret5sw84xbv5162xgpc9n8jb77e",
-      "summary": "Jamaica's Government has approved a memorandum of understanding with a group of investors to explore establishing artificial intelligence infrastructure in Jamaica, Prime Minister Andrew Holness announced on Sunday at the Jamaica Labour Party's annual conference in Montego Bay. Holness did not say whether the MOU covers AI data centres on the island, but said it means Jamaica can have a footprint in the technology and be part of creating it, not only a consumer of it; the report is sourced from the Jamaica Observer."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-16",
-      "category": "Justice | Country: Nigeria",
-      "source": "Reuters",
-      "headline": "US basketball player arrested after cannabis seizure at Nigeria airport, authorities say",
-      "url": "https://www.reuters.com/world/africa/us-basketball-player-arrested-after-cannabis-seizure-nigeria-airport-authorities-2026-11-16/",
-      "summary": "Nigeria's National Drug Law Enforcement Agency said it arrested American basketball professional Greene Da'monte Khiree, 28, of Savannah, Georgia, after officers found 33.95 kilograms of cannabis in two suitcases he abandoned at Lagos's Murtala Muhammed International Airport. The agency said he arrived on November 11 on an Emirates flight from Thailand via Dubai, that the bags held 32 parcels of cannabis and a tracking device, and that he was arrested in the airport car park after being kept under surveillance; he told officers he has lived and played professionally in Thailand since October 2025 and had come to Nigeria on holiday."
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
