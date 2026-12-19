@@ -4,6 +4,96 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-19",
+      "category": "Business",
+      "source": "Signal Akron",
+      "headline": "Black-owned businesses add $521M to Greater Akron economy",
+      "url": "https://signalakron.org/black-owned-businesses-add-521m-to-greater-akron-economy-summit-county/",
+      "summary": "A Black Chamber of Commerce Summit County study found Black-owned businesses add $521 million in value to Greater Akron, provide more than 4,700 jobs and pay over $78 million in taxes. The report, presented Dec. 18, is intended as a baseline to measure growth and access to capital."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-19",
+      "category": "Justice",
+      "source": "Tulsa Flyer",
+      "headline": "Vote against raising Tulsa's cap for civil rights payouts divides council",
+      "url": "https://tulsaflyer.org/2026/12/18/government/post/civil-rights-payouts-vote-diides-city-council/",
+      "summary": "Tulsa's city council voted 5-3 against raising its civil-rights indemnification cap from $1 million to $10 million. The debate centered on the pending Terence Crutcher estate lawsuit, with speakers calling alleged anti-Black sentiment in the discussion unacceptable."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-19",
+      "category": "History and Heritage",
+      "source": "24X7 News",
+      "headline": "Congress Approves 761st Tank Battalion Medal With Smithsonian Display Plan",
+      "url": "https://24x7news.us/articles/761st-tank-battalion-gold-medal-smithsonian-tuskegee-precedent-december-18-2026",
+      "summary": "Congress approved a Congressional Gold Medal for the predominantly Black 761st Tank Battalion of World War II, to be placed at the National Museum of African American History and Culture after presentation. The Senate passed it by unanimous consent on Dec. 18; presidential action is still needed."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-19",
+      "category": "Justice",
+      "source": "The Black Observer",
+      "headline": "Isaiah Kirby was weeks from graduating. Four officers fired 28 rounds, and no one will be charged.",
+      "url": "https://theblackobserver.com/isaiah-kirby-was-weeks-from-graduating-four-officers-fired-28-rounds-and-no-one-will-be-charged/",
+      "summary": "Michigan Attorney General Dana Nessel announced no charges against four East Lansing officers who fired 28 rounds at 21-year-old Michigan State senior Isaiah Kirby on April 15, concluding they acted in self-defense. The decision closes the criminal case weeks before Kirby would have graduated."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-19",
+      "category": "Obituaries",
+      "source": "WVLT / Gray News",
+      "headline": "Celebration of life for Vegas Chamber trustee Shaundell Newsome",
+      "url": "https://www.wvlt.tv/video/2026/12/19/celebration-life-vegas-chamber-trustee-shaundell-newsome/?outputType=apps",
+      "summary": "Las Vegas held a celebration of life for Shaundell Newsome, a Vegas Chamber trustee and local business leader who died at age 58. Newsome was a prominent Black business voice in Las Vegas, Nevada."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-19",
+      "category": "Politics and Policy | Country: Ghana",
+      "source": "The Eastleigh Voice",
+      "headline": "Ghana begins early preparations for Mahama's 2027 African Union chairmanship",
+      "url": "https://eastleighvoice.co.ke/africa/436486/ghana-begins-early-preparations-for-mahamas-2027-african-union-chairmanship",
+      "summary": "Ghana is preparing for President John Dramani Mahama to take the African Union chair in late January 2027, holding an all-of-government retreat on Dec. 17 and earlier talks with former African heads of state. Its six-point blueprint covers AU finance reform, peace and security, health sovereignty and reparatory justice."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-19",
+      "category": "Justice | Country: Jamaica",
+      "source": "Crimesite / Jamaica Gleaner",
+      "headline": "Over 4,700 removed from Jamaica hurricane relief lists amid welfare fraud crackdown",
+      "url": "https://crimesite.com/jm/over-4700-removed-from-jamaica-hurricane-relief-lists-amid-welfare-fraud-63266353",
+      "summary": "Jamaica removed 4,712 people from hurricane relief lists after GIS, satellite imagery and tax-number checks flagged attempts to claim multiple Shelter Recovery Programme benefits. Officials said cases of deliberate wrongdoing may be referred to police."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-19",
+      "category": "Politics and Policy | Country: Australia",
+      "source": "Red Flag",
+      "headline": "Defend Treaty, fight Wilson",
+      "url": "https://redflag.org.au/article/defend-treaty-fight-wilson/",
+      "summary": "Victoria's newly elected Liberal government plans to tear up the state's Treaty with First Nations people, as figures show 39 Aboriginal and Torres Strait Islander people died in custody in the year to June 2026, the highest since reporting began. Premier Jess Wilson also signalled cutting Welcome to Country ceremonies, prompting a Together for Treaty rally call."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-19",
+      "category": "Health | Country: South Africa",
+      "source": "The Times Zim",
+      "headline": "SA Initiation Death Toll Rises to 22",
+      "url": "https://thetimeszim.com/article/south-africa-eastern-cape-initiation-deaths-22-parliament-inspection",
+      "summary": "Twenty-two initiates have died in South Africa's Eastern Cape in the current summer initiation season, with Parliament's national count at 26 by Dec. 13, as lawmakers inspected sites on Dec. 17-18. Inspectors reported overcrowding, under-age admissions and widespread unregistered schools despite the 2021 Customary Initiation Act."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-19",
+      "category": "Entertainment | Country: Nigeria",
+      "source": "Verita Post",
+      "headline": "Bright Chimezie, Queen of Egedege Win Lifetime Awards at SEMA",
+      "url": "https://veritapost.com/entertainment/bright-chimezie-queen-of-egedege-honoured-south-east-music-awards",
+      "summary": "Highlife veteran Sir Bright Chimezie and traditional music icon Queen Theresa Nuorah, the Queen of Egedege, received Lifetime Achievement Awards at the maiden South-East Music Awards (SEMA) in Enugu on Dec. 17. Both were honoured for contributions to Nigerian music and the preservation of the South-East's musical heritage."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-18",
       "category": "Politics and Policy",
       "source": "Black Enterprise",
@@ -93,6 +183,87 @@
       "summary": "Raising Cane's and the LSU gymnastics team gave 200 bikes and helmets to Baton Rouge children from Youth City Lab and the Boys and Girls Clubs of Metro Louisiana at the seventh annual Holiday Bike Giveaway on Dec. 17. Front Yard Bikes, a local youth repair program, assembled bikes for giveaways in Baton Rouge and New Orleans."
     },
     {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Health",
+      "source": "Medical Xpress",
+      "headline": "Breast cancer screening rose for white women, not other racial groups, after updated guidelines",
+      "url": "https://medicalxpress.com/news/2026-12-breast-cancer-screening-rose-white.html",
+      "summary": "After the 2024 guideline lowering the mammogram starting age to 40, screening rose overall for women ages 40 to 49, but gains were concentrated among white, more educated, higher-income women. By 2025 Black women's screening rate was 62.8 percent versus 70.2 percent for white women, according to a JAMA Internal Medicine study."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Education",
+      "source": "The Journal of Blacks in Higher Education",
+      "headline": "Good News: Florida Memorial University Has Been Removed From Accreditation Probation",
+      "url": "https://jbhe.com/2026/12/good-news-florida-memorial-university-has-been-removed-from-accreditation-probation-2/",
+      "summary": "Florida Memorial University in Miami Gardens was removed from accreditation probation after the accrediting commission found it now meets financial health, fiscal controls and compliance standards. The HBCU had been on probation for good cause since December 2025."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Environment",
+      "source": "The Journal of Blacks in Higher Education",
+      "headline": "Two Black Scholars Join the Leadership Team at the Yale Center for Natural Carbon Capture",
+      "url": "https://jbhe.com/2026/12/two-black-scholars-join-the-leadership-team-at-the-yale-center-for-natural-carbon-capture/",
+      "summary": "Yale appointed David Kwabi and Sparkle Malone as deputy directors of its Center for Natural Carbon Capture for two-year terms. Kwabi works on electrochemical decarbonization systems and Malone on ecosystem carbon capture and greenhouse gas fluxes."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Health",
+      "source": "Black Enterprise",
+      "headline": "Susan L. Taylor Calls For Action To Protect Black Children At The 'Root 100'",
+      "url": "https://www.blackenterprise.com/susan-l-taylor-protect-black-children-root-100/",
+      "summary": "Former ESSENCE editor Susan L. Taylor used her Root 100 Publisher's Award acceptance to call for action on Black youth mental health, citing a 144 percent rise in suicide rates among Black children ages 10 to 17 between 2007 and 2020. She urged mentorship and collective support through her Love Black Children campaign and National CARES Mentoring Movement."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Money",
+      "source": "AfroTech",
+      "headline": "Serena Williams Is Now The Highest-Paid Female Athlete Of 2026 After Returning From Retirement",
+      "url": "https://afrotech.com/serena-williams-is-now-the-highest-paid-female-athlete-of-2026",
+      "summary": "Forbes' 2026 list puts Serena Williams at No. 1 among women athletes with $40.2 million in earnings, $40 million of it off court, after her return to tennis in June. Coco Gauff is No. 2 at $37.8 million."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Technology",
+      "source": "AfroTech",
+      "headline": "Thousands Of Entry-Level Hiring Opportunities Have Declined As AI Adoption Continues To Grow, Research Finds",
+      "url": "https://afrotech.com/thousands-of-entry-level-hiring-opportunities-have-declined-as-ai-adoption-grows",
+      "summary": "Research cited by AfroTech finds AI-exposed industries have hired far fewer 22-to-24-year-olds since ChatGPT launched, with spillover job and GDP losses. Most U.S. workers surveyed want protection and human control over AI."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Education",
+      "source": "AfroTech",
+      "headline": "78 High School Seniors Across 25 Chicago Public Schools Surprised With On-The-Spot Acceptance To Morehouse College",
+      "url": "https://afrotech.com/78-chicago-public-schools-high-school-seniors-accepted-to-morehouse-college",
+      "summary": "Seventy-eight seniors from 25 Chicago Public Schools were surprised at Percy L. Julian High School with on-the-spot acceptance to Morehouse College, the all-men's HBCU in Atlanta. The cohort was described as the first in the country to receive Morehouse acceptances for the incoming class."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Justice",
+      "source": "The Black Observer",
+      "headline": "Federal agents detained at least 80 U.S. citizens in Minnesota. Most were protesting or protecting a neighbor.",
+      "url": "https://theblackobserver.com/federal-agents-detained-at-least-80-u-s-citizens-in-minnesota-most-were-protesting-or-protecting-a-neighbor/",
+      "summary": "A five-newsroom investigation found federal immigration agents detained at least 80 U.S. citizens during Operation Metro Surge in Minnesota, most while protesting or protecting a neighbor, with most charges later dropped or dismissed. Cases include a Minneapolis school aide tackled at Roosevelt High School and a naturalized citizen arrested at a St. Cloud mall."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-18",
+      "category": "Community",
+      "source": "Detroit Free Press",
+      "headline": "Detroit-area leaders stand with Muslims after Milwaukee mosque attack",
+      "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/12/18/abdul-el-sayed-jocelyn-benson-milwaukee-shooter/93295144007/",
+      "summary": "Michigan political, Muslim and community leaders gathered at Detroit's historic, predominantly Black Masjid Wali Muhammed to condemn the Dec. 11 Milwaukee mosque attack that killed volunteer guard David Alston, 21. Speakers including Gov.-elect Jocelyn Benson and Sen.-elect Abdul El-Sayed called for shared safety and funding for security at places of worship."
+    },
+    {
       "tab": "international",
       "date": "2026-12-18",
       "category": "Science | Country: South Africa",
@@ -145,6 +316,78 @@
       "headline": "Benin for Black Expats: An Open Letter to the President",
       "url": "https://metricsuite.tools/benin-black-expats-open-letter/",
       "summary": "A Jamaican-born, Canada-based holder of Benin's Afro-descendant nationality certificate published an open letter on Dec. 18 urging Benin to make land titles checkable, license relocation agents and publish My Afro Origins numbers before diaspora return grows. The letter warns that a homecoming which prices out Beninese neighbors would fail, and asks for a diaspora business incubator and partnership program."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Justice | Country: Canada",
+      "source": "Devdiscourse / Reuters",
+      "headline": "Canada's top court rules random police stops are racial profiling and violate rights",
+      "url": "https://www.devdiscourse.com/article/international/4023103-canadas-top-court-rules-random-police-stops-are-racial-profiling-and-violate-rights?amp",
+      "summary": "Canada's Supreme Court ruled Quebec random traffic stops breach equality and arbitrary-detention rights, in a case brought by Black Montrealer Joseph-Christopher Luamba, who was stopped repeatedly with no charges. The court said unstructured police discretion lets racial bias taint stops, a ruling likely to affect similar laws in other provinces."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Business | Country: Canada",
+      "source": "Federation of Black Canadians",
+      "headline": "Federation of Black Canadians Welcomes New Federal Investment of nearly $2.9M to Strengthen Black Entrepreneurship",
+      "url": "https://fbcfcn.ca/2026/12/17/federation-of-black-canadians-welcomes-new-federal-investment-to-strengthen-black-entrepreneurship/",
+      "summary": "The Federation of Black Canadians welcomed $2,898,126 from FedDev Ontario through the Black Entrepreneurship Program Ecosystem Fund, in a statement published Dec. 18. The money will strengthen pathways for Black founders in Toronto through a scalable platform and the Black Innovation Zone Coalition."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Environment | Country: Jamaica",
+      "source": "Ochilink News",
+      "headline": "Jamaica wins US$20 million from the UN loss and damage fund's first-ever payouts - for water systems serving 300,000 people after Melissa",
+      "url": "https://news.ochilink.com/article/jamaica-wins-us20-million-from-the-un-loss-and-damage-funds-first-ever-payouts-for-water-systems-serving-300000-people-after-melissa",
+      "summary": "The UN Fund for Responding to Loss and Damage approved its first-ever payouts, giving Jamaica US$20 million to rebuild climate-resilient water infrastructure for about 300,000 people after Hurricane Melissa. Jamaica is among five first recipients in an US$83.6 million package, with work planned from March 2027 to January 2031."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Travel | Country: Jamaica",
+      "source": "WCIA / PRNewswire",
+      "headline": "Sandals Resorts Celebrates the Return of Two More Iconic Jamaican Resorts: Sandals Montego Bay and Sandals Caribbean Cay",
+      "url": "https://www.wcia.com/business/press-releases/cision/20261218NY24135/sandals-resorts-celebrates-the-return-of-two-more-iconic-jamaican-resorts-sandals-montego-bay-and-sandals-caribbean-cay/",
+      "summary": "Sandals reopened Montego Bay and Caribbean Cay on Dec. 18, completing a US$200 million transformation across three Jamaican resorts closed after Hurricane Melissa. The reopened properties add new suites, dining concepts and reworked guest spaces."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Money | Country: Guyana",
+      "source": "Department of Public Information, Guyana",
+      "headline": "Over 14,500 joint services members to receive tax-free Christmas bonus",
+      "url": "https://dpi.gov.gy/over-14500-joint-services-members-to-receive-tax-free-christmas-bonus/",
+      "summary": "President Mohamed Irfaan Ali announced a one-month tax-free Christmas bonus totalling $2.6 billion for over 14,500 joint services members. The announcement was made at the Guyana Defence Force annual Christmas luncheon at Base Camp Ayanganna."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Sports | Country: Barbados",
+      "source": "TT Gazette / Barbados Today",
+      "headline": "Barbados seal U-13 bilateral series win over Guyana",
+      "url": "https://ttgazette.com/article/j976e65se9wgtye22v1z0fa48s8mawcr",
+      "summary": "Barbados Under-13 cricketers took a 3-0 lead in their four-match series against Guyana with a 13-run win at Weymouth Playing Field. Kaiden Wilkinson top-scored with 52 as Barbados were dismissed for 157, before holding Guyana short."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Travel | Country: Trinidad and Tobago",
+      "source": "Atlas Ranger",
+      "headline": "Trinidad and Tobago Travel Advisory Lowered to Level 2",
+      "url": "https://atlasranger.com/news/trinidad-and-tobago-travel-advisory-level-2/",
+      "summary": "The US State Department lowered Trinidad and Tobago from Level 3 to Level 2, Exercise Increased Caution, on Dec. 18, citing a drop in violent crime since 2024 due to security efforts. Crime and terrorism remain listed, with specific Port of Spain areas still off-limits to US staff."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-18",
+      "category": "Business | Country: Germany",
+      "source": "National.com.ng / Vanguard News",
+      "headline": "Germany opens job opportunities to young people from 11 African countries",
+      "url": "https://www.national.com.ng/2026/12/18/germany-opens-job-opportunities-to-young-people-from-11-african-countries/",
+      "summary": "Germany's African Skills 4 Germany initiative opens technical jobs, vocational training and apprenticeships to young people from 11 African countries including Nigeria, Ghana, Kenya and South Africa. Fields include electrical engineering, mechatronics, welding, IT and nursing, though participation does not guarantee a job or visa."
     },
     {
       "tab": "america",
@@ -5509,171 +5752,9 @@
       "headline": "Senegal president implements 2026 budget changes by decree amid impasse with parliament",
       "url": "https://www.reuters.com/world/africa/senegal-president-implements-2026-budget-changes-by-decree-amid-impasse-with-2026-11-19/",
       "summary": "Senegal's President Bassirou Diomaye Faye will implement the revised 2026 budget by decree, his office said on Thursday, as an impasse with parliament threatens a new International Monetary Fund support programme. The standoff stems from a dispute between Faye and his former prime minister Ousmane Sonko, now head of the National Assembly, whose Pastef party controls the assembly and opposes both the revised 2026 budget, rejected on November 3, and the 2027 budget bill voted against on Wednesday."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Sports",
-      "source": "ClutchPoints",
-      "headline": "A'ja Wilson donates pairs of A'Two's to this HBCU hoops program",
-      "url": "https://clutchpoints.com/hbcu/aja-wilson-donates-pairs-of-atwos-to-this-hbcu-hoops-program",
-      "summary": "Las Vegas Aces star A'ja Wilson has surprised Tennessee State University's women's basketball team with customized pairs of her signature Nike A'Two sneakers, which the Lady Tigers personalised through Nike By You. The gift, captured in a video shared by Just Women's Hoops, extends Wilson's support for HBCU programs after she gave her A'One shoes to Benedict College, her father's alma mater, in January."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Politics and Policy",
-      "source": "Word In Black",
-      "headline": "Jeffries is One Vote Away From History. Now Comes the Hard Part.",
-      "url": "https://wordinblack.com/2026/11/jeffries-is-one-vote-away-from-history-now-comes-the-hard-part/",
-      "summary": "Hakeem Jeffries won the Democratic nomination for House speaker on Wednesday with 251 votes against 11 opponents in a closed-door caucus ballot, putting the Brooklyn representative one formal House vote away from becoming the first Black American to lead the House when the new Congress convenes on January 3. Word In Black reports that Jeffries, 56, must now hold together a caucus split between progressives demanding wholesale change and centrists focused on affordability and health care, while Congressional Black Caucus and NAACP voices press for results beyond the symbolism."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Business",
-      "source": "Black Enterprise",
-      "headline": "Kickstarter CEO Everette Taylor Named Endowed Chair At Howard University",
-      "url": "https://www.blackenterprise.com/kickstarter-ceo-everette-taylor-named-endowed-chair-at-howard-university/",
-      "summary": "Kickstarter CEO Everette Taylor has been appointed the John H. Johnson Endowed Chair and Professor of Entrepreneurship at Howard University, effective January 4, 2027, in the Cathy Hughes School of Communications. Announced November 17, the role will have Taylor, Kickstarter's CEO since 2022, lead three to six workshops a year, build a lecture series and advise students through Howard's Innovation Hub, honouring Johnson Publishing founder John H. Johnson."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Business",
-      "source": "Black Enterprise",
-      "headline": "Lisa Osborne Ross to Become the Next President and CEO of The Executive Leadership Council",
-      "url": "https://www.blackenterprise.com/lisa-osborne-ross-to-become-the-next-president-and-ceo-of-the-executive-leadership-council/",
-      "summary": "The Executive Leadership Council has named Lisa Osborne Ross, former U.S. CEO of Edelman, as its next president and CEO effective January 15, 2027, succeeding Michael C. Hyter, who has led the organisation since March 2021. Ross, an ELC member with more than 30 years across corporate, government and nonprofit leadership, takes over as the preeminent organisation for advancing Black executives in global business marks its 40th anniversary."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Sports",
-      "source": "Hampton University Athletics",
-      "headline": "Cam Sturdifen Invited to Play in 2027 Allstate HBCU Legacy Bowl",
-      "url": "https://hamptonpirates.com:443/news/2026/11/18/football-cam-sturdifen-invited-to-play-in-2027-allstate-hbcu-legacy-bowl",
-      "summary": "Hampton University safety Cam Sturdifen has been invited to play in the 2027 Allstate HBCU Legacy Bowl, scheduled for February 27, 2027 at Center Parc Stadium in Atlanta and broadcast on NFL Network. The fifth-year standout from Richmond leads the Pirates with 90 tackles, including 56 solo stops, plus three interceptions, two forced fumbles and two recoveries, and will start his 24th consecutive game when Hampton closes the season at Stony Brook on Saturday."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Health",
-      "source": "HBCU News",
-      "headline": "Jeffries endorses lowering Medicare age, adding benefits and universal coverage for kids",
-      "url": "https://hbcunews.com/2026/11/18/jeffries-endorses-lowering-medicare-age-adding-benefits-and-universal-coverage-for-kids/",
-      "summary": "House Minority Leader Hakeem Jeffries, the favourite to become speaker on January 3, said on Tuesday that Democrats should use their new House and Senate majorities to lower the Medicare eligibility age, add dental, vision and hearing benefits, and provide universal health coverage for children. The agenda goes beyond his pre-election plan to undo Medicaid cuts and restore Affordable Care Act tax credits, and Senator Bernie Sanders said it essentially matches the first year of his Medicare for All proposal, including an eligibility age of 55."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Technology",
-      "source": "HBCU News",
-      "headline": "HBCU Grad Expands Opportunities For Young Athletes",
-      "url": "https://hbcunews.com/2026/11/18/hbcu-grad-expands-opportunities-for-young-athletes/",
-      "summary": "Lincoln University graduate and former professional basketball player Antonio DePina founded Scoutz in 2024 to connect high school athletes with college coaches and professional teams, combining AI matching with evaluations from experienced scouts. The platform supports about 15,000 athletes, says 400 have advanced to college or professional competition across 15 countries, and has just raised $600,000 in pre-seed funding led by Delaware Seed, taking its total funding to $1 million as it plans to expand from basketball into volleyball, soccer and football."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Science",
-      "source": "HBCU News",
-      "headline": "Tuskegee University Opens the Center for Genomics and Health Disparity Research",
-      "url": "https://hbcunews.com/2026/11/18/tuskegee-university-opens-the-center-for-genomics-and-health-disparity-research/",
-      "summary": "Tuskegee University has opened its new Center for Genomics and Health Disparity Research, a 9,600-square-foot facility with molecular and genomics laboratories, research and office space, and computational infrastructure for data analysis. Scientists at the Alabama HBCU will use computational biology, bioinformatics and AI tools to study diseases that disproportionately affect underserved populations and to train the next generation of researchers, dean Channa Prakash said."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Technology",
-      "source": "HBCU News",
-      "headline": "Dr. Helen Fischle Brings a Global Perspective and Innovative Technology to Social Work Education",
-      "url": "https://hbcunews.com/2026/11/18/dr-helen-fischle-brings-a-global-perspective-and-innovative-technology-to-social-work-education/",
-      "summary": "Alabama A&M University social work professor Dr Helen Fischle, who grew up in Reading, England, to Jamaican parents and studied at Oakwood University, has been selected to serve on the Council on Social Work Education's inaugural Advisory Board on AI and Technology. Fischle coordinates AAMU's Bachelor of Social Work program and its child welfare simulation lab, which uses AI, virtual reality and mixed reality to train students, and the board will guide how emerging technologies are incorporated into social work education and research."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "SC State counseling student awarded $9,000 HBCU scholarship",
-      "url": "https://hbcunews.com/2026/11/18/sc-state-counseling-student-awarded-9000-hbcu-scholarship/",
-      "summary": "South Carolina State University graduate student Desia Ryant, an Orangeburg native pursuing a Master of Education in counselor education, has received a $9,000 scholarship through the HBCU LEAP Mentoring Program for 2026-27. The Pre-Career Footsteps Mentoring Corps award, housed in the HBCU Center for Excellence in Behavioral Health at Clark Atlanta University, recognises students preparing for careers in behavioral health and counseling, and Ryant, also a seventh-grade teacher, will give behavioral health presentations and work with a mentor during the year."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Education",
-      "source": "InnerCity News",
-      "headline": "From College Dreams to Real Opportunities: Mettle Entertainment & Fixing Fathers, Inc., Takes Students to HBCU College Fair in NYC",
-      "url": "https://theinnercitynews.com/from-college-dreams-to-real-opportunities-mettle-entertainment-fixing-fathers-inc-takes-students-to-hbcu-college-fair-in-nyc/",
-      "summary": "Connecticut students travelled to New York City for the Malcolm Bernard HBCU College Fair on a trip organised by Fixing Fathers, Inc. and Mettle Entertainment Group, and several returned with scholarship offers and on-the-spot college admissions. The students also received information on financial aid, academic programs and campus life, and the organisers gave away more than $200 in cash prizes during the journey."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-18",
-      "category": "Politics and Policy",
-      "source": "National Urban League",
-      "headline": "Historic Census Undercount of Black Americans Robs Communities of Billions in Funding and Fair Political Representation",
-      "url": "https://NUL.org/index.php/news/historic-census-undercount-of-black-americans-robs-communities",
-      "summary": "The National Urban League is calling for congressional hearings after warning that the 2020 Census undercount of Black Americans could cost Black communities billions of dollars in federal funding and the equivalent of almost three House seats. President and CEO Marc H. Morial said an independent analysis found about 2 million Black Americans went uncounted, with the undercount of Black children up to ten times worse than in 2010, affecting the distribution of about $1.5 trillion across 316 federal programs over the decade."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-18",
-      "category": "Politics and Policy | Country: Jamaica",
-      "source": "Jamaica Inquirer",
-      "headline": "MP Brown Burke suspended from Parliament for six sittings, after late-night motion approved",
-      "url": "https://jamaicainquirer.com/mp-brown-burke-suspended-from-parliament-for-six-sittings-after-late-night-motion-approved/",
-      "summary": "Jamaica's Opposition MP Dr Angela Brown Burke has been suspended from the House of Representatives for six sittings after a late-night motion by Leader of Government Business Floyd Green was approved just before midnight. The motion accused the South West St Andrew MP of inappropriate conduct in the chamber, including standing in the aisle and obstructing Speaker Juliet Holness, allegations Brown Burke defended herself against as Opposition MPs challenged the motion's fairness."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-18",
-      "category": "Money | Country: South Africa",
-      "source": "Reuters",
-      "headline": "South Africa inflation accelerates to 5.2% y/y in October, as expected",
-      "url": "https://www.reuters.com/world/africa/south-africa-inflation-accelerates-52-yy-october-expected-2026-11-18/",
-      "summary": "South Africa's headline consumer inflation rose to 5.2 percent year on year in October from 4.5 percent in September, in line with economists' forecasts, after a sharp increase in domestic petrol and diesel prices. Month on month, inflation was 0.7 percent, up from 0.4 percent in September, with the statistics agency's data underlining the country's exposure to global energy prices because it imports most of its fuel."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-18",
-      "category": "Business | Country: Uganda",
-      "source": "Reuters",
-      "headline": "Uganda plans to reach financial close of $2.97 billion rail project in Jan 2027",
-      "url": "https://www.reuters.com/world/africa/uganda-plans-reach-financial-close-297-billion-rail-project-jan-2027-2026-11-18/",
-      "summary": "Uganda expects to reach financial close in January 2027 on its €2.70 billion ($2.97 billion) Standard Gauge Railway, Works and Transport Minister Fred Byamukama told lawmakers on Tuesday. The 272-kilometre line, to be built by Turkey's Yapi Merkezi under a 2024 contract, will connect landlocked Uganda to Kenya's railway to the port of Mombasa, and the government also plans early work on a further 1,425 kilometres of extensions toward South Sudan, DR Congo and Rwanda, with the Islamic Development Bank having approved €650.75 million."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-18",
-      "category": "Politics and Policy | Country: Ethiopia",
-      "source": "Reuters",
-      "headline": "Ethiopia and Eritrea amass forces along border, heightening war fears, sources say",
-      "url": "https://www.reuters.com/world/africa/ethiopia-eritrea-amass-forces-along-border-heightening-war-fears-sources-say-2026-11-18/",
-      "summary": "Ethiopia and Eritrea have massed forces along their shared border, according to conflict monitors ACLED and the International Crisis Group and sources tied to Tigray militias, raising fears of a direct war between the former rivals. ACLED reported artillery exchanges and clashes near Badme since last week as Ethiopia's army moved against Tigrayan rebels near the border, though a pro-government militia source disputed that the two armies had clashed, and Eritrea's information minister dismissed Ethiopian claims as propaganda."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-18",
-      "category": "Sports | Country: South Africa",
-      "source": "Reuters",
-      "headline": "South Africa to probe treatment of Olympic champion Smith after her defection",
-      "url": "https://www.reuters.com/sports/south-africa-probe-treatment-olympic-champion-smith-after-her-defection-2026-11-18/",
-      "summary": "South Africa's sports minister Gayton McKenzie has ordered an inquiry into the treatment of Olympic swimming champion Tatjana Smith, the country's most decorated Olympian with four medals, after she announced she will represent the Netherlands in future. McKenzie apologised to Smith, whose $35,000 in 2023 World Championships prize money was withheld for 12 months, and asked the South African Sports Confederation and Olympic Committee to investigate Swimming South Africa."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-18",
-      "category": "Politics and Policy | Country: Ghana",
-      "source": "BBC News",
-      "headline": "Falcon 6X: Why Ghana is facing backlash over new $60m presidential jet",
-      "url": "https://bbcbreakingnews.pages.dev/news/articles/ck792dez8dp3o",
-      "summary": "Ghana's government has defended taking delivery of a new $60 million French-made Dassault Falcon 6X presidential jet, delivered to the Ghana Air Force on Monday, amid opposition and public criticism over its cost during a cost-of-living squeeze. Parliament approved the purchase last December as part of a military aviation modernisation that also includes four Airbus helicopters; ministers say an improving economy makes it affordable and that it replaces a 16-year-old Falcon 900EX with recurring maintenance problems, while opposition MP Samuel Abu Jinapor questioned the government's priorities and consistency."
     }
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
