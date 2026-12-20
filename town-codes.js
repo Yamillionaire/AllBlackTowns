@@ -500,7 +500,7 @@ window.ABT_TOWN_CODES = {
       "name": "Yarrowsburg, Maryland"
     },
     "halls-bluff": {
-      "code": "HALLXSBLUFF-BEACON-27",
+      "code": "HALLXSBLUFF-HOLLY-11",
       "name": "Hall&#x27;s Bluff, Texas"
     }
   }

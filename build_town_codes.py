@@ -43,8 +43,13 @@ lines.append("## Town codes")
 lines.append("")
 lines.append("| Town | Code | Status |")
 lines.append("| --- | --- | --- |")
+seen_town_rows = set()
 for slug, info in cfg["towns"].items():
-    lines.append(f"| {info['name']} | {info['code']} | Active, gate live in local build, not yet deployed |")
+    town_row = (info["name"], info["code"])
+    if town_row in seen_town_rows:
+        continue
+    seen_town_rows.add(town_row)
+    lines.append(f"| {info['name']} | {info['code']} | Active, gate live on allblacktowns.com (deployed 2026-12-20) |")
 lines.append("")
 lines.append("## Sample towns (open, no code)")
 lines.append("")
