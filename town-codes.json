@@ -468,6 +468,38 @@
     "yarrowsburg-maryland": {
       "code": "YARROWSBURG-TEMPLE-11",
       "name": "Yarrowsburg, Maryland"
+    },
+    "brooklyn": {
+      "code": "BROOKLYN-BROOK-11",
+      "name": "Brooklyn, Illinois"
+    },
+    "gum-springs": {
+      "code": "GUMSPRINGS-HERON-11",
+      "name": "Gum Springs, Virginia"
+    },
+    "mitchelville": {
+      "code": "MITCHELVILLE-OLIVE-11",
+      "name": "Mitchelville, South Carolina"
+    },
+    "seneca-village": {
+      "code": "SENECAVILLAGE-SANDAL-11",
+      "name": "Seneca Village, New York"
+    },
+    "timbuctoo": {
+      "code": "TIMBUCTOO-SLATE-11",
+      "name": "Timbuctoo, New Jersey"
+    },
+    "tullahassee": {
+      "code": "TULLAHASSEE-SOLACE-11",
+      "name": "Tullahassee, Oklahoma"
+    },
+    "yarrowsburg": {
+      "code": "YARROWSBURG-TEMPLE-11",
+      "name": "Yarrowsburg, Maryland"
+    },
+    "halls-bluff": {
+      "code": "HALLXSBLUFF-BEACON-27",
+      "name": "Hall&#x27;s Bluff, Texas"
     }
   }
 }
