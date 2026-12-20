@@ -1,0 +1,26 @@
+/* All Black Towns per-town code gate. Loaded only on gated dossier pages. */
+/* When this town is code-unlocked, chapters show even if the email gate has not been passed. */
+html.abt-town-unlocked .dossier section.chapter:not(#intro):not(#ch7){display:block !important}
+html.abt-town-unlocked .abt-town-gate-panel{display:none}
+html.abt-cc-unlocked .abt-town-gate-panel{display:none}
+.abt-town-gate-panel{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:7px;background:#1a1712;border:1px solid rgba(201,162,39,.22);border-left:5px solid #c9a227;border-radius:8px;padding:26px 22px;margin:18px 0;color:#f5efe0}
+.abt-town-gate-form{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:460px;width:100%;margin:2px 0 0}
+.abt-town-gate-form input{flex:1;min-width:190px;background:#0e0c09;border:1px solid rgba(201,162,39,.45);border-radius:6px;padding:10px 13px;color:#f5efe0;font-family:Inter,sans-serif;font-size:.95rem;text-transform:uppercase}
+.abt-town-gate-form input:focus{outline:none;border-color:#c9a227}
+.abt-town-gate-form button{background:#c9a227;color:#0e0c09;border:0;border-radius:6px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:.95rem;font-family:Inter,sans-serif}
+.abt-town-title{font-family:'Playfair Display',serif;font-size:1.12rem;margin:0;color:#f5efe0}
+.abt-town-line{margin:0;line-height:1.5;font-size:.95rem;max-width:430px;color:#d8cdb4}
+.abt-town-status{margin:0;min-height:1.1em;font-size:.9rem;color:#e3c76a}
+/* Towns catalog pages (towns/*.html): inside the gate wrap, only the facts box and the
+   code panel show until this town is unlocked. When unlocked the rule stops applying
+   and the page's own layout rules govern every block again. */
+html:not(.abt-town-unlocked) .abt-gated-wrap > *:not(.facts):not(.abt-town-gate-panel){display:none !important}
+/* Share-information block: hidden until this town is unlocked with a code. */
+.abt-share-block{display:none;background:#1a1712;border:1px solid rgba(201,162,39,.22);border-left:5px solid #c9a227;border-radius:8px;padding:22px;margin:26px 0;color:#f5efe0;line-height:1.6}
+html.abt-town-unlocked .abt-share-block{display:block}
+.abt-share-block h3{font-family:'Playfair Display',serif;margin:0 0 8px;font-size:1.15rem;color:#f5efe0}
+.abt-share-block p{margin:0 0 12px;color:#d8cdb4}
+.abt-share-block label{display:block;margin:10px 0 4px;font-size:.92rem;color:#f5efe0}
+.abt-share-block input,.abt-share-block textarea{width:100%;box-sizing:border-box;background:#0e0c09;border:1px solid rgba(201,162,39,.45);border-radius:6px;padding:10px 13px;color:#f5efe0;font-family:Inter,sans-serif;font-size:.95rem}
+.abt-share-block button{background:#c9a227;color:#0e0c09;border:0;border-radius:6px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:.95rem;font-family:Inter,sans-serif;margin-top:12px}
+.abt-share-status{margin:10px 0 0;min-height:1.1em;font-size:.9rem;color:#e3c76a}

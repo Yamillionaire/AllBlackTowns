@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Town Code Use Log - Owner View - All Black Towns</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+body{background:#0e0c09;color:#f5efe0;font-family:Inter,system-ui,sans-serif;margin:0;padding:32px 18px;line-height:1.6}
+main{max-width:760px;margin:0 auto}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;margin:0 0 10px}
+p{color:#d8cdb4}
+table{width:100%;border-collapse:collapse;margin-top:16px}
+th,td{border:1px solid rgba(201,162,39,.35);padding:8px 10px;text-align:left;font-size:.95rem}
+th{color:#e3c76a}
+.note{font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Town Code Use Log</h1>
+<p>Owner view. This page reads the unlock events recorded in THIS browser (every successful code entry is stored here, and a note is also emailed to info@allblacktowns.com at the moment of each unlock, with the subject "Town code used: &lt;town&gt;"). Events from other visitors' browsers arrive by that email note; this page shows the events from the browser you are reading it on.</p>
+<div id="out"><p>Reading the log...</p></div>
+<p class="note">Stored under the browser key <code>abtTownUnlockLog</code>. Nothing on this page is sent anywhere.</p>
+</main>
+<script>
+(function () {
+  var out = document.getElementById('out');
+  var log = [];
+  try { log = JSON.parse(localStorage.getItem('abtTownUnlockLog') || '[]'); } catch (e) { log = []; }
+  if (!Array.isArray(log) || !log.length) {
+    out.innerHTML = '<p>No unlocks recorded in this browser yet.</p>';
+    return;
+  }
+  var rows = log.slice().reverse().map(function (e) {
+    function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+    return '<tr><td>' + esc(e.at) + '</td><td>' + esc(e.townName || e.town) + '</td><td>' + esc(e.via) + '</td></tr>';
+  }).join('');
+  out.innerHTML = '<table><thead><tr><th>Time (UTC)</th><th>Town</th><th>Code used</th></tr></thead><tbody>' + rows + '</tbody></table>';
+})();
+</script>
+</body>
+</html>
