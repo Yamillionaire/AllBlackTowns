@@ -4,6 +4,204 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-22",
+      "category": "Politics and Policy",
+      "source": "Urban City Podcast Group",
+      "headline": "10 Black Women Take Record Leadership in New Congress",
+      "url": "https://www.urbancitypodcast.com/10-black-women-take-record-leadership-in-new-congress/",
+      "summary": "A record 31 Black women will serve in the 120th Congress, and ten have been picked for leadership posts, including first-time Black women chairs of the Education and Agriculture committees. Three Black women will serve in the Senate at once for the first time."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Education",
+      "source": "Black Enterprise",
+      "headline": "Nolan Wells' Family Launches $10K Scholarship In His Honor",
+      "url": "https://www.blackenterprise.com/nolan-xavier-wells-family-launches-10k-scholarship-in-his-honor/",
+      "summary": "The family of 18-year-old Nolan Xavier Wells, found dead on a Mississippi island in July, launched a foundation awarding ten $1,000 scholarships to class of 2027 seniors. They continue, with attorney Ben Crump, to call for a federal investigation into his death."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Money",
+      "source": "HBCU News",
+      "headline": "UNCF Atlanta Mayor's Masked Ball Raises Millions",
+      "url": "https://hbcunews.com/2026/12/22/uncf-atlanta-mayors-masked-ball-raises-millions/",
+      "summary": "The 43rd annual UNCF Atlanta Mayor's Masked Ball raised more than $3 million for HBCUs and their students, with Patti LaBelle performing and Shaquille O'Neal and Ben Crump receiving the night's top honor. Proceeds fund scholarships and operating support for UNCF-member colleges."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Technology",
+      "source": "HBCU News",
+      "headline": "Spelman College Wins 2026 Hackathon Tech & Innovation Challenge",
+      "url": "https://hbcunews.com/2026/12/22/spelman-college-wins-2026-hackathon-tech-innovation-challenge/",
+      "summary": "A Spelman College team won first place at the 2026 Black Enterprise BE SMART HBCU Hackathon, hosted by Toyota, beating 150 students from 38 HBCUs. Their winning entry, Hoju, is a one-tap inventory and order-packaging tool."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Health",
+      "source": "HBCU News",
+      "headline": "Delaware State University Launches $19 Million INSPIRE Plus to Strengthen Rural Health Workforce",
+      "url": "https://hbcunews.com/2026/12/22/delaware-state-university-launches-19-million-inspire-plus-to-strengthen-rural-health-workforce/",
+      "summary": "Delaware State University, Delaware's only HBCU, launched INSPIRE Plus, a five-year, $19.9 million initiative to train 250 participants for clinical support careers in rural Kent and Sussex Counties. Pathways cover clinical dental assisting, health IT support and occupational therapy."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Education",
+      "source": "HBCU News",
+      "headline": "Roslyn Clark Artis Is the First Black Women to Chair the Commission on Colleges and Universities",
+      "url": "https://hbcunews.com/2026/12/22/roslyn-clark-artis-is-the-first-black-women-to-chair-the-commission-on-colleges-and-universities/",
+      "summary": "Benedict College President Roslyn Clark Artis became the first Black woman to chair the board of the Commission on Colleges and Universities, the accreditor for more than 780 institutions. Artis has led Benedict, where she is its first woman president, since 2017."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Sports",
+      "source": "HBCU News",
+      "headline": "Albany State, Fort Valley State and Savannah State Launch Women’s Flag Football With Falcons and NFL Backing",
+      "url": "https://hbcunews.com/2026/12/22/albany-state-fort-valley-state-and-savannah-state-launch-womens-flag-football-with-falcons-and-nfl-backing/",
+      "summary": "Georgia's three public HBCUs are launching club women's flag football programs together, with startup funding from the Arthur M. Blank Family Foundation in partnership with the Atlanta Falcons and the NFL. The teams, in the SIAC, are set to take the field in 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Community",
+      "source": "MIA Media Group",
+      "headline": "West Palm Beach Opens Kwanzaa With Its Sixth Annual Community Celebration",
+      "url": "https://miamediagrp.com/west-palm-beach-opens-kwanzaa-with-its-sixth-annual-community-celebration/",
+      "summary": "The African American Research Library and Cultural Center of Palm Beach County will hold its sixth annual Kwanzaa celebration Dec. 26 at Gaines Park, free, with African drumming, dance, live music and recognition of community leaders and students. The host organization grew out of retired Roosevelt High School teachers working to preserve the county's Black history."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Politics and Policy | Country: Nigeria",
+      "source": "BusinessDay NG",
+      "headline": "Tinubu accuses Atiku of selling Nigeria’s public assets below value",
+      "url": "https://businessday.ng/politics/article/tinubu-accuses-atiku-of-selling-nigerias-public-assets-below-value/",
+      "summary": "President Bola Tinubu used an APC rally in Abuja on Monday to accuse former Vice-President Atiku Abubakar of selling public companies below value during privatisation. He also promised nationwide rail links and industrial revival and dismissed opposition polling."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Politics and Policy | Country: Nigeria",
+      "source": "DevDiscourse / Reuters",
+      "headline": "Nigeria shuts some Niger border crossings over refugee influx",
+      "url": "https://www.devdiscourse.com/article/international/4024351-nigeria-shuts-some-niger-border-crossings-over-refugee-influx?amp",
+      "summary": "President Tinubu ordered closure of selected border crossings with Niger after thousands of Mahamid Arabs expelled from Niger entered Yobe and Borno. The interior minister said over 20,000 people had been profiled and documented."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Money | Country: Senegal",
+      "source": "Voice of Nigeria",
+      "headline": "IMF Approves $2bn Senegal Programme, Waives Debt Misreporting",
+      "url": "https://von.gov.ng/imf-approves-2bn-senegal-programme-waives-debt-misreporting/",
+      "summary": "The IMF board approved a three-year $2 billion programme for Senegal on Dec 21, unlocking $365.6 million immediately. It also waived early repayment of about $882 million disbursed on the basis of previously misreported debt and fiscal data."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Sports | Country: Kenya",
+      "source": "SportsBeat",
+      "headline": "President Ruto signs Kenya’s Anti-Doping Bill into law",
+      "url": "https://sportsbeat.co.ke/others/article/2099/president-ruto-signs-kenyas-anti-doping-bill-into-law",
+      "summary": "President William Ruto signed the Anti-Doping (Amendment) Bill at State House, Nairobi, aligning Kenya with the 2027 World Anti-Doping Code. Suppliers of banned substances, including coaches and medical staff, face at least Sh5 million fines and five-year prison terms."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Environment | Country: Ghana",
+      "source": "QNC News",
+      "headline": "Illegal Mining On Pra River Cuts Ghana Water Plant Output To A Quarter",
+      "url": "https://qncnews.com/2026/12/22/illegal-mining-on-pra-river-cuts-ghana-water-plant-output-to-a-quarter/",
+      "summary": "Illegal gold miners operating at the Sekyere Hemang Water Treatment Plant intake on the Pra River have cut output to a quarter of capacity for Cape Coast, Elmina and nearby communities. Turbidity reached 14,000 NTU against a 500 NTU design level, with shutdown warned if pollution continues."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Health | Country: Ghana",
+      "source": "WHO Regional Office for Africa",
+      "headline": "World Health Organization (WHO) and partners assess progress in strengthening diabetes and hypertension care in Ghana",
+      "url": "https://who-africa.africa-newsroom.com/press/world-health-organization-who-and-partners-assess-progress-in-strengthening-diabetes-and-hypertension-care-in-ghana",
+      "summary": "WHO and partners reported on a monitoring mission assessing the D-Card Africa project integrating diabetes and hypertension care into Ghanaian primary health care. The mission visited facilities in two regions and reviewed the NCD e-Tracker and Free Primary Health Care initiative."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Health | Country: Ghana",
+      "source": "Okay News",
+      "headline": "Ghana Vaccinates Over 427,000 People Against Yellow Fever, WHO Says",
+      "url": "https://www.okaynews.com/ghana-yellow-fever-vaccination-427000-coverage-december-2026/",
+      "summary": "Ghana vaccinated 427,444 people against yellow fever across four districts in Upper West and Savannah regions, reaching 86.8 percent of the target, WHO preliminary figures released Dec 21 showed. A community survey will establish final coverage and gaps."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Education | Country: Ghana",
+      "source": "Coleman Publications",
+      "headline": "GES dismisses three teachers in Bono Region over examination malpractice",
+      "url": "https://colemanpublications.com/ges/ges-dismisses-three-teachers-in-bono-region-over-examination-malpractice/",
+      "summary": "The Ghana Education Service terminated three Bono Region teachers over examination malpractice, Regional Director Gabriel Antwi disclosed at a Sunyani West teachers' celebration. He warned malpractice and sexual misconduct would bring dismissal."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Justice | Country: Ghana",
+      "source": "Ghana Guardian",
+      "headline": "Justice For All Program grants bail to 17 inmates at Kumasi Central Prisons",
+      "url": "https://ghanaguardian.com/justice-for-all-program-grants-bail-to-17-inmates-at-kumasi-central-prisons/",
+      "summary": "A special in-prison court sitting on Dec 21 granted bail to 17 Kumasi Central Prison inmates and discharged five others, refused seven applications and convicted two. The sitting also identified about 140 inmates whose warrants had expired."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Technology | Country: Nigeria",
+      "source": "StartupNews Africa",
+      "headline": "OmniRetail buys Pika Insights to track what small shops sell",
+      "url": "https://startupnews.africa/2026/12/22/omniretail-acquires-pika-insights/",
+      "summary": "Lagos-based OmniRetail, which supplies and finances small shops, acquired Pika Insights, whose app records daily sales, stock and customer debts, in a deal announced Dec 21 for an undisclosed price. Omni plans integration in Nigeria first, then Ghana and Côte d'Ivoire."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Technology | Country: Nigeria",
+      "source": "Business Tech Africa",
+      "headline": "TD Africa Awards ₦30 Million to Three Nigerian Startups Developing Health and Energy Solutions",
+      "url": "https://www.businesstechafrica.co.za/article/td-africa-awards-30-million-to-three-nigerian-startups-developing-health-and-energy-solutions",
+      "summary": "TD Africa awarded 10 million naira each to Healthdocx, Connect Power and Smart Circuit after its Design Thinking Challenge at Enugu Tech Fest. The startups work on digital health records, peer-to-peer solar trading and AI-powered electricity monitoring."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Obituaries | Country: South Africa",
+      "source": "Sowetan",
+      "headline": "WATCH LIVE | Special state funeral for renowned poet Mongane Wally Serote",
+      "url": "https://www.sowetan.co.za/news/2026-12-22-watch-live-special-state-funeral-for-renowned-poet-mongane-wally-serote/",
+      "summary": "A special official funeral was held in Pretoria on Dec 22 for National Poet Laureate Mongane Wally Serote, who died last week at 82 after a short illness. Former President Thabo Mbeki led tributes and announced plans to preserve and digitise Serote's archive."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Community | Country: Sudan",
+      "source": "Sowetan",
+      "headline": "More than 30 gold miners killed by collapse in eastern Sudan",
+      "url": "https://www.sowetan.co.za/news/africa/2026-12-22-more-than-30-gold-miners-killed-by-collapse-in-eastern-sudan/",
+      "summary": "At least 30 gold miners were killed when a mine collapsed at Al-Karkara in Kassala state, eastern Sudan, after a ladder broke. Toll figures differed by source, with reports ranging from 30 to 43."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Sports | Country: Jamaica",
+      "source": "Roadblock Radio / Jamaica Observer",
+      "headline": "Danger for our athletes",
+      "url": "https://roadblockradio.com/news/danger-for-our-athletes",
+      "summary": "Diaspora advocate Irwine Claire warned the US Protect College Sports Act's 20 percent cap on international student athletes threatens Jamaican and Caribbean athletes. The warning was reported Dec 22."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-21",
       "category": "Politics and Policy",
       "source": "Urban City Podcast Group",
@@ -109,6 +307,150 @@
       "headline": "Bank of America Reportedly Adopts New Hiring Strategy to Support Black Employees",
       "url": "https://www.blackenterprise.com/bank-of-america-new-hiring-support-black-employees/",
       "summary": "A podcast guest says Bank of America now pairs newly hired Black college graduates with another Black hire in the same branch or office so no one is the only one. Black Enterprise notes the practice is reported, not independently verified, and frames it against the bank's recent rollback of formal diversity hiring goals."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Politics and Policy",
+      "source": "The StatePageWI",
+      "headline": "Governor-elect David Crowley resigns as Milwaukee County executive, effective Dec. 28",
+      "url": "https://wi.thestatepage.com/briefing/2026-12-21/afternoon",
+      "summary": "David Crowley submitted his resignation as Milwaukee County Executive, effective Dec. 28, as he prepares to take office Jan. 4, 2027 as Wisconsin's first Black governor."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Justice",
+      "source": "Black America Web",
+      "headline": "Buffalo Shooter Convicted On Hate Crimes, Death Penalty Possible",
+      "url": "https://blackamericaweb.com/2026/12/21/buffalo-tops-shooter-convicted-on-hate-crimes-death-penalty-possible/",
+      "summary": "A federal jury convicted Payton Gendron on more than 20 hate-crime and firearms counts for the 2022 Tops massacre that killed 10 Black people in Buffalo. Already serving life on state charges, he now faces a penalty phase that could bring the federal death penalty."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Politics and Policy",
+      "source": "Florida Today",
+      "headline": "Black leaders denounce DeSantis' removal of prosecutor a second time",
+      "url": "https://www.floridatoday.com/story/news/politics/2026/12/21/ron-desantis-removes-state-prosecutor-investigating-hope-scandal/93334751007/",
+      "summary": "Gov. Ron DeSantis suspended Orange-Osceola State Attorney Monique Worrell a second time, citing neglect of duty and incompetence, after voters returned her to office in 2024. Black elected leaders condemned the move as retribution for her office's investigation into the $10 million Hope Florida Medicaid settlement scandal."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Politics and Policy",
+      "source": "Black Enterprise",
+      "headline": "NYC Racial Equity Commission Urges City To Make Reparations A Priority In Budget Decisions",
+      "url": "https://www.blackenterprise.com/nyc-racial-equity-commission-reparations-priority-budget-decisions/",
+      "summary": "New York City's Commission on Racial Equity presented a framework at the United Nations urging governments to make reparations and racial equity central to budgeting, services and economic policy. Its slavery-ties study and reparations recommendations are due July 1, 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Community",
+      "source": "Black Enterprise",
+      "headline": "Harlem Book Cafe Faces Closure After Losing Free Church Space",
+      "url": "https://www.blackenterprise.com/harlem-book-cafe-faces-closure-losing-free-church-space/",
+      "summary": "BookQuest, the Harlem book cafe founded by author Tiffany Fulton in 2024, must vacate Canaan Baptist Church's community center by Dec. 22 after losing its free space. It is giving away hundreds of books and seeking donations, volunteers and a new home."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Education",
+      "source": "Black America Web",
+      "headline": "Maryland Opts Out Of Federal Scholarship Tax Credit For 2027",
+      "url": "https://blackamericaweb.com/2026/12/21/maryland-federal-scholarship-tax-credit-2027/",
+      "summary": "Gov. Wes Moore told the Treasury Maryland will not join the new federal scholarship tax credit program in 2027, citing implementation, oversight and equity concerns for vulnerable public-school students. Maryland could reconsider for 2028."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Health",
+      "source": "ESSENCE",
+      "headline": "Bozoma Saint John Shares Terrifying Details Of Three-Story Fall: ‘It’s a Miracle I Survived’",
+      "url": "https://www.essence.com/lifestyle/bozoma-saint-john-shares-terrifying-details-of-three-story-fall-its-a-miracle-i-survived/",
+      "summary": "Bozoma Saint John said a glass staircase railing gave way on the first day of her honeymoon, sending her three stories onto concrete and causing severe injuries throughout her body. Doctors told her survival was a miracle, and she asked her community for prayers as she recovers."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Health",
+      "source": "Black Enterprise",
+      "headline": "Mind, Body, And Business: Anthony St. Jean On The Power Of Wellness",
+      "url": "https://www.blackenterprise.com/mind-body-business-anthony-st-jean-power-wellness/",
+      "summary": "EdTech LLC founder and CEO Anthony St. Jean told Black Enterprise's Health Is Wealth series that fitness, therapy twice a month, nutrition and a 100-plus-man support group sustain him as an entrepreneur and educator. He trains six days a week and calls exercise a form of prayer."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Sports",
+      "source": "MadameNoire",
+      "headline": "Haley Eckerman Makes Room For Black Women In Volleyball",
+      "url": "https://madamenoire.com/1694083/haley-eckerman-first-all-black-womens-usa-volleyball-national-title-exclusive/",
+      "summary": "Haley Eckerman discussed co-founding Team Dream, the first all-Black women's team to win a USA Volleyball Open national title. Their story is preserved in the documentary We Belong Here: The Story of Team Dream."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Sports",
+      "source": "The Q Gentleman",
+      "headline": "Ryan Clark's 'The Pivot' Sports Brings Its Player-First Lens to the NBA in New Multi-Year Deal",
+      "url": "https://www.theqgentleman.com/post/2026-12-ryan-clarks-the-pivot-sports-brings-its-player-first-lens-to-the-nba-in-new-multi-year-deal/",
+      "summary": "Pivot25 Productions announced a multi-year NBA partnership giving The Pivot Sports with Ryan Clark access to NBA footage through the 2028-29 season. Its first NBA-integrated episode premieres Christmas morning on YouTube."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Entertainment",
+      "source": "Baller Alert",
+      "headline": "Alyssa Scott Reveals She Went to Therapy With Nick Cannon",
+      "url": "https://balleralert.com/alyssa-scott-nick-cannon-therapy-netflix/",
+      "summary": "Alyssa Scott told Baller Alert that therapy sessions with Nick Cannon were filmed for Netflix's Raising the Cannons, which premiered Dec. 18. She said viewers will see the co-parents working through real, uncomfortable issues."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Business",
+      "source": "KSUT Public Radio",
+      "headline": "Merger of two banks creates largest Black-owned bank in the U.S.",
+      "url": "https://www.ksut.org/2026-12-21/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
+      "summary": "Durham's Mechanics and Farmers Bank merged with Columbia, South Carolina's Optus Financial to form the largest Black-owned bank in the country, with $1.3 billion in assets, led by James Sills III. The combined bank, called Optus, will focus on small and mid-sized businesses, nonprofits and Black churches."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Sports",
+      "source": "USA TODAY",
+      "headline": "Deion Sanders backs college sports bill over HBCU funding. Critics fire back",
+      "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/21/deion-sanders-protect-college-sports-act-hbcu-funding-colorado-football-president-trump/93340623007/",
+      "summary": "Colorado coach Deion Sanders defended his support for the Protect College Sports Act, pointing to its $1.08 billion HBCU grant authorization, while critics including Roland Martin and the Congressional Black Caucus noted no grant money has actually been appropriated. The bill separately provides about $223.6 million in debt relief for six HBCUs."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "History and Heritage",
+      "source": "UnityFirst",
+      "headline": "California’s Three New State Parks — But What About Colonel Allen Allensworth?",
+      "url": "https://unityfirst.com/2026/three-new-state-parks-but-what-about-colonel-allen-allensworth/",
+      "summary": "The National Coalition of Black Veteran Organizations questioned why California is advancing three new state parks while declining its petition for an honorary posthumous promotion to Brigadier General for Lt. Col. Allen Allensworth, the Buffalo Soldier who founded the town of Allensworth. The group is asking the governor to reconsider or explain in writing before he leaves office Jan. 4."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Entertainment",
+      "source": "Baller Alert",
+      "headline": "Will Packer Shades Essence Fest’s New Orleans Run With Shaq Joke",
+      "url": "https://balleralert.com/will-packer-shades-essence-fest-new-orleans/",
+      "summary": "Producer Will Packer, emceeing the UNCF Atlanta Mayor's Masked Ball on Dec. 19, joked that Essence Fest's time in New Orleans was like Shaquille O'Neal's acting career, something to let go. Essence Fest moves to Atlanta for July 1-4, 2027, while New Orleans launches its own ONYX FEST the same weekend."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-21",
+      "category": "Obituaries",
+      "source": "The Detroit (WXYZ Channel 7)",
+      "headline": "William Micou, believed to be last surviving Black D-Day soldier, dies at 102",
+      "url": "https://thedetroit.org/news/william-micou-believed-to-be-last-surviving-black-d-day-soldier-dies-at-102",
+      "summary": "Cpl. William Micou, believed to be the last surviving Black American soldier who took part in the D-Day invasion of Normandy, has died at age 102."
     },
     {
       "tab": "international",
@@ -226,6 +568,33 @@
       "headline": "Basse hosts a free festival of Fulbe culture on 25 and 26 December",
       "url": "https://africanian.com/culture/basse-fulbe-cultural-festival-gambia-december-2026/",
       "summary": "Fulbe Africa's 12th annual cultural festival will be held free in Basse, Upper River Region, on 25-26 December, with music, dance and food. Organisers, speaking at a 20 December press conference, focused this year on pastoral communities and literacy in Pulaar."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-21",
+      "category": "Culture and Arts | Country: Ghana",
+      "source": "Ghanaian Times",
+      "headline": "Kwaw Ansah honoured for contribution to Black cinema",
+      "url": "https://ghanaiantimes.com.gh/kwaw-ansah-honoured-for-contribution-to-black-cinema/",
+      "summary": "Veteran filmmaker Nana Kwaw Ansah received the Nana Abibifahodie Kamau Kambon Legacy Award for Lifetime Achievement in Black Liberation Cinema at the Abibitumi Abibifahodie Film Festival in Accra. His film Heritage Africa featured in the opening-night programme."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-21",
+      "category": "Entertainment | Country: Ghana",
+      "source": "Ghana Media Hub",
+      "headline": "Black Sherif brings Maslow’s Hierarchy of Needs to life at fifth Zaama Disco concert",
+      "url": "https://ghanamediahub.com/black-sherif-brings-maslows-hierarchy-of-needs-to-life-at-fifth-zaama-disco-concert/",
+      "summary": "Black Sherif opened his fifth Zaama Disco concert at the University of Ghana Sports Stadium with a presentation inspired by Maslow's Hierarchy of Needs. Guests including M.anifest, Wendy Shay and Odumodublvck joined the night."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-21",
+      "category": "Business | Country: Canada",
+      "source": "The Black Observer",
+      "headline": "Ottawa is putting C$23.2 million behind Black founders in Ontario. One program closes applications today.",
+      "url": "https://theblackobserver.com/ottawa-is-putting-c23-2-million-behind-black-founders-in-ontario-one-program-closes-applications-today/",
+      "summary": "Ottawa is putting C$23.2 million behind Black founders in Ontario through federal support for Black entrepreneur programs. One program in the package closes applications today, Dec 21."
     },
     {
       "tab": "america",
@@ -5842,198 +6211,9 @@
       "headline": "Lesotho Sends 63 Young Basotho to the 2026 YouthConnekt Africa Summit in Rwanda",
       "url": "https://lesotho.co.ls/2026/11/lesotho-sends-63-young-basotho-to-the-2026-youthconnekt-africa-summit-in-rwanda/",
       "summary": "Lesotho has flagged off 63 young innovators and entrepreneurs to represent the country at the YouthConnekt Africa Summit in Kigali, Rwanda, from November 25 to 27, the largest delegation from a single country in the summit's history. Prime Minister Ntsokoane Samuel Matekane handed over the national flag at the send-off in Maseru, describing young Basotho as the country's greatest national asset, with the delegation backed by the SEBABATSO youth empowerment initiative."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Sports",
-      "source": "South Carolina State University Athletics",
-      "headline": "SC State Closes Regular Season Unbeaten in MEAC Play With 26-16 Win Over Delaware State",
-      "url": "https://www.scsuathletics.com/news/2026/11/21/football-sc-state-closes-regular-season-unbeaten-in-meac-play-with-26-16-win-over-delaware-state.aspx",
-      "summary": "South Carolina State beat Delaware State 26-16 in Orangeburg to close the regular season 10-2 and a perfect 5-0 in the MEAC, the Bulldogs' third straight conference title and 21st overall. Tied 16-16 in the fourth quarter, SC State pulled away on a Jett Jackson field goal and a Josh Shaw touchdown run; quarterback Keely Watson threw the 100th touchdown pass of his career, and head coach Chennis Berry is now 15-0 in MEAC play ahead of the December 12 Celebration Bowl."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "History and Heritage",
-      "source": "USA TODAY",
-      "headline": "Navy won't rename Doris Miller aircraft carrier after Trump",
-      "url": "https://www.usatoday.com/story/news/nation/2026/11/21/navy-doris-miller-trump/92900814007/",
-      "summary": "The Navy has confirmed it will keep the name USS Doris Miller on the Ford-class carrier CVN-81, ending reports that it considered renaming the ship for President Donald Trump; a Navy statement on November 21 said there is no intention to change the name, and a keel-laying ceremony is set for December 5 at Newport News. Miller, the Pearl Harbor hero who would be the first African American and first enlisted sailor to have a carrier named for him, remains the subject of a family-backed push for a posthumous Medal of Honor."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Justice",
-      "source": "USA TODAY",
-      "headline": "Former Jackson Mayor Chokwe Antar Lumumba sentenced in FBI bribery case",
-      "url": "https://www.usatoday.com/story/news/politics/2026/11/21/chokwe-antar-lumumba-sentenced/92897007007/",
-      "summary": "Former Jackson, Mississippi mayor Chokwe Antar Lumumba has been sentenced to 37 months in federal prison, the last of three officials sentenced in an FBI undercover bribery sting built around a proposed downtown hotel. Judge Daniel P. Jordan III also ordered one year of supervised release and the forfeiture of the $50,000 Lumumba took from undercover agents posing as developers in exchange for moving a bidding deadline; Lumumba, who served as mayor from 2017 to 2025 and pleaded guilty to conspiracy in July, is to report to prison on January 4, 2027."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "Prairie View wins division will host SWAC Championship",
-      "url": "https://hbcugameday.com/2026/11/21/prairie-view-wins-division-will-host-swac-championship/",
-      "summary": "Prairie View A&M beat Alabama State 45-10 in Montgomery on Saturday to win its second straight SWAC West Division title, its fifth win in a row after a shaky October, and home-field advantage for the SWAC Championship Game. The Panthers will host Alabama A&M, which clinched the East with a 51-19 win over Mississippi Valley State, on December 5 at Panther Stadium, with the winner advancing to face MEAC champion South Carolina State in the Celebration Bowl on December 12."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "HBCUs swept out of opening round of NCAA Playoffs",
-      "url": "https://hbcugameday.com/2026/11/21/hbcus-swept-out-of-opening-round-of-ncaa-playoffs/",
-      "summary": "All six HBCU football programs in the NCAA Division II playoff field lost their first-round games on Saturday, ending a historic postseason in which the SIAC placed a record four teams and the CIAA two. Top seed Benedict fell 38-3 at home to Newberry, Kentucky State lost 42-14 to Carson-Newman, Edward Waters lost 56-26 at Valdosta State in its playoff debut, Central State lost 42-23 to UNC Pembroke in its first appearance since 1986, Virginia Union lost 31-14 to California (PA) and Fayetteville State lost 34-13 to Kutztown."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Sports",
-      "source": "Florida A&M Athletics",
-      "headline": "FAMU Takes the Florida Classic from BCU",
-      "url": "https://famuathletics.com/news/2026/11/21/football-famu-takes-the-florida-classic-from-bcu.aspx",
-      "summary": "Florida A&M beat Bethune-Cookman 27-14 in the Florida Classic at Camping World Stadium in Orlando on Saturday, in front of 51,345 fans, to reclaim the rivalry trophy. Freshman quarterback Armond Parker ran for 105 yards and a touchdown, threw for another score and was named the game's Most Valuable Player, while the Rattlers' defense forced five turnovers and held the Wildcats without an offensive touchdown until late in the fourth quarter."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Sports",
-      "source": "BVM Sports",
-      "headline": "Tigers Handle Tougaloo to Close Homestand, 96-60",
-      "url": "https://bvmsports.com/2026/11/21/tigers-handle-tougaloo-to-close-homestand-96-60/",
-      "summary": "Stillman College's men's basketball team never trailed in a 96-60 win over Tougaloo College in Tuscaloosa on Saturday, closing out the East/West HBCU Athletic Conference Pod at Birthright Alumni Hall. LaMarcus Crawford led the Tigers with 22 points on 8-for-10 shooting, A'Dreline Robinson added 17 points, 11 assists and four steals, and Michael Kinnard scored 16 as Stillman opened the game with a 10-2 run and built a 23-4 lead inside six minutes."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Politics and Policy",
-      "source": "Reuters",
-      "headline": "Most new Black Democrats in decades to join US Congress, set to sway policy, party",
-      "url": "https://www.reuters.com/world/us/most-new-black-democrats-decades-join-us-congress-set-sway-policy-party-2026-11-21/",
-      "summary": "The largest class of new Black Democratic lawmakers in more than 30 years will join Congress in January, a Reuters analysis finds, with 13 new Black Democratic members, the biggest cohort since 1993, despite Republican-led redistricting. Black candidates won 58 House seats, Senate Black representation reached a record seven, and the Congressional Black Caucus will enter the session with a record 64 members, setting up a test of whether the numbers translate into power on voting rights, health care and economic inequality."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Politics and Policy",
-      "source": "USA TODAY",
-      "headline": "America elects record 5 Black governors. How did they make history?",
-      "url": "https://www.usatoday.com/story/news/politics/elections/2026/11/21/america-black-governors-wes-moore-keisha-lance-bottoms/92741569007/",
-      "summary": "Five Black governors will serve at once for the first time after the November 3 elections, USA TODAY reports: Nevada's Aaron Ford, Florida's Bryon Donalds, Wisconsin's David Crowley, Georgia's Keisha Lance Bottoms, the nation's first Black woman governor, and Maryland's re-elected Wes Moore. Only three Black Americans had ever been elected governor before this cycle, the winners centred their campaigns on affordability, and the Democratic Governors Association and its allies spent more than $70 million backing the Democratic winners."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Politics and Policy",
-      "source": "ENM News",
-      "headline": "Black organizers turn Southern upsets into power play",
-      "url": "https://enmnews.com/2026/11/21/black-organizers-turn-southern-upsets-power-play",
-      "summary": "Black organisers are moving to turn a wave of Southern midterm surprises into lasting power, building a bench of Black, multiracial and working-class candidates from school boards to statehouses, ENM News reports. In South Carolina, Democrats flipped 10 House seats, seven won by Black candidates, ending the GOP supermajority, and the Working Families Party plans recruitment events in Georgia, Tennessee, South Carolina and Mississippi in early 2027, aiming through its Southern Made effort to prepare 1,000 working-class candidates by 2030."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Community",
-      "source": "The Atlanta Focal",
-      "headline": "Gwinnett's first Black police chief to retire after 30 years; deputy chief Steven Shaw named successor",
-      "url": "https://focalnews.org/atlanta-ga/local/gwinnetts-first-black-police-chief-to-retire-after-30-years-deputy-chief-steven-shaw-named-successor",
-      "summary": "Gwinnett County Police Chief James D. McClure, who became the Georgia county's first Black police chief in 2021, will retire after 30 years with the department, county officials announced on Friday. Deputy Chief Steven K. Shaw, a 29-year veteran who commands the Operations Bureau and previously led the Homicide and Robbery Unit, has been appointed to succeed him and will take over on December 20."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-21",
-      "category": "Sports",
-      "source": "Lindy's Sports",
-      "headline": "Ravens announce Marlon Humphrey decision after Baltimore podcast joke",
-      "url": "https://lindyssports.com/nfl/baltimore-ravens/ravens-announce-marlon-humphrey-decision-after-baltimore-podcast-joke",
-      "summary": "The Baltimore Ravens have sent cornerback Marlon Humphrey home and will keep him inactive for Sunday's game at Carolina, a one-game penalty for now, after a podcast joke that Baltimore is best at making criminals. Coach Jesse Minter said the decision followed internal talks including the team's 10-player leadership council, while Mayor Brandon Scott said a verbal apology is not enough, arguing young Black boys in the city look to Ravens players as role models, and invited Humphrey to meet residents working to steer others away from past mistakes."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Sports | Country: Ghana",
-      "source": "Ghana Football Association",
-      "headline": "Black Challenge stun defending champions Turkey to storm historic World Cup Final",
-      "url": "https://www.ghanafa.org/black-challenge-stun-defending-champions-turkey-to-storm-historic-world-cup-final?amp=1",
-      "summary": "Ghana's Black Challenge amputee football team have reached the Amputee Football World Cup final for the first time, eliminating defending champions Turkey 4-3 on penalties after a 1-1 draw following extra time in Mexico. Mubarik Mohammed scored in extra time to take his tournament tally to seven goals before converting again in the shootout, and Ghana will face Morocco, who came back to beat Brazil 2-1, in an all-African final in San Juan de los Lagos on Sunday."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Politics and Policy | Country: Tanzania",
-      "source": "IPP Media",
-      "headline": "Samia: New constitution ready by 2028/29",
-      "url": "https://ippmedia.co.tz/the-guardian/news/read/samia-new-constitution-ready-by-202829-2026-11-21-081619",
-      "summary": "Tanzania should have a new or revised constitution by 2028 or 2029, President Samia Suluhu Hassan has said, as her government prepares to establish a Reconciliation Commission to gather views ahead of the reform process. Speaking to senior police officers in Moshi on November 20, Samia said nominations were being sought from religious leaders, political parties and civil society groups to serve on the commission, which will identify the areas of the constitution that need to change."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Technology | Country: Kenya",
-      "source": "Fica News",
-      "headline": "Kenya flags off eight ICT students for Huawei training in China",
-      "url": "https://ficanews.com/a/kenya-flags-off-eight-ict-students-for-huawei-training-in-china",
-      "summary": "Kenya has flagged off eight university students for Huawei's Seeds for the Future 2026 programme in Shenzhen and Dongguan, China, up from five students sent in 2025. The fully funded training at Huawei's research and development facilities covers artificial intelligence, 5G and 6G networks, cloud computing and digital power, and Principal Secretary Korir Sing'Oei linked the cohort to the government's Digital Superhighway agenda and its push to connect education to skills and jobs."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Health | Country: Kenya",
-      "source": "APO Group",
-      "headline": "Kenya: PS Oluga Explores Opportunities for AI in Healthcare Delivery",
-      "url": "https://www.africa-newsroom.com/press/kenya-ps-oluga-explores-opportunities-for-ai-in-healthcare-delivery?lang=en",
-      "summary": "Kenya's Principal Secretary for Medical Services, Dr Ouma Oluga, has hosted Anthropic's global health team lead Anne Stake in Nairobi to explore using artificial intelligence to strengthen healthcare delivery. The talks, distributed by APO Group on behalf of the Ministry of Health, covered AI support for clinical decision-making, disease surveillance and diagnostic efficiency under Kenya's national AI in Health Strategy, with an emphasis on data sovereignty, security and responsible use."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Technology | Country: Ghana",
-      "source": "Winneba News",
-      "headline": "GTEC Urges University of Mines and Technology to Lead Technological Fight Against Galamsey",
-      "url": "https://winnebanews.com/2026/11/21/gtec-urges-university-of-mines-and-technology-to-lead-technological-fight-against-galamsey/",
-      "summary": "Ghana's Tertiary Education Commission has challenged the University of Mines and Technology in Tarkwa to lead the development of technological solutions to illegal small-scale mining, known as galamsey. Director-General Professor Abdullah Jinapor told the university's 19th Congregation that enforcement alone cannot win the fight, urging research into mercury-free gold recovery, land reclamation technology and digital monitoring systems, with collaboration across academia, government, mining companies and affected communities."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Obituaries | Country: South Africa",
-      "source": "Reuters",
-      "headline": "South Africa's first female deputy president and UN official dies",
-      "url": "https://www.reuters.com/world/africa/south-africas-first-female-deputy-president-un-official-dies-2026-11-21/",
-      "summary": "Phumzile Mlambo-Ngcuka, South Africa's first female deputy president, who also served as UN under-secretary-general and executive director of UN Women, has died at the age of 71, the presidency said late on Friday. A former teacher first elected to parliament in 1994, she served as deputy president from 2005 to 2008, overseeing poverty-reduction initiatives with a focus on women, after roles as minister of minerals and energy and deputy trade minister, and led UN Women for two terms from 2013."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Sports | Country: Nigeria",
-      "source": "Reuters",
-      "headline": "CAF endorses Infantino for re-election as FIFA president",
-      "url": "https://www.reuters.com/sports/soccer/caf-endorses-infantino-re-election-fifa-president-2026-11-21/",
-      "summary": "Confederation of African Football president Patrice Motsepe has again endorsed Gianni Infantino for re-election as FIFA president, speaking at CAF's Ordinary General Assembly in Abuja, Nigeria, on Saturday on behalf of its 54 member associations. Infantino confirmed grants to member associations will more than triple under FIFA Forward 4.0, from $8 million over four years to $25 million from January 2027, and pledged to keep developing football in Africa at the forefront of his agenda."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Sports | Country: Ghana",
-      "source": "MyNewsGH",
-      "headline": "Kofi Adams debunks claims of neglecting Black Challenge team",
-      "url": "https://www.mynewsgh.com/kofi-adams-debunks-claims-of-neglecting-black-challenge-team/",
-      "summary": "Ghana's Sports Minister Kofi Adams has rejected claims that he abandoned the Black Challenge amputee football team at the World Cup in Mexico, saying he initiated the Gold Fields Ghana sponsorship talks in February and followed the team's progress throughout. Adams said NPC Ghana confirmed each delegation member will receive $8,000 in Gold Fields funding for per diems and bonuses, while Tafo MP Ekow Assafuah Vincent and the team's technical director Ali Jarra questioned why the minister had not visited the semi-finalists in Mexico as he did the Black Stars."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-21",
-      "category": "Environment | Country: Jamaica",
-      "source": "PYV Media",
-      "headline": "JaBBEM’s Damion Coombs Slams PM Holness’s Beach Plan, Calling Two Beaches Per Parish “Ludicrous”",
-      "url": "https://phillyyardyvibes.com/jabbem-damion-coombs-jamaica-beach-access/",
-      "summary": "Damion Coombs of the Jamaica Beach Birthright Environmental Movement has called Prime Minister Andrew Holness's pledge of at least two free public beaches per parish, with 10 beaches upgraded, ludicrous, arguing all of Jamaica's coastline is a birthright, not a limited privilege. JaBBEM, which says less than one percent of the coastline remains freely accessible, is demanding repeal of the colonial-era Beach Control Act of 1956, withdrawal of the proposed Beach Access and Management Policy, and a law declaring the entire coastline a public common."
     }
   ],
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
