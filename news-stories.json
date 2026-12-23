@@ -4,6 +4,186 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-23",
+      "category": "Politics and Policy",
+      "source": "Urban City Podcast Group",
+      "headline": "Civil Rights Agenda Sets Terms for the New Congress",
+      "url": "https://www.urbancitypodcast.com/civil-rights-agenda-sets-terms-for-the-new-congress/",
+      "summary": "Eight legacy civil rights organizations sent a joint agenda to incoming congressional leaders Hakeem Jeffries and Chuck Schumer. It puts voting rights, a fair 2030 Census, Black maternal health, federal jobs lost by Black women, and police accountability at the top of the list for the 120th Congress."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Justice",
+      "source": "The Black Observer",
+      "headline": "The Supreme Court erased a ruling that Alabama drew its map to discriminate against Black voters",
+      "url": "https://theblackobserver.com/the-supreme-court-erased-a-ruling-that-alabama-drew-its-map-to-discriminate-against-black-voters/",
+      "summary": "The Supreme Court vacated a three-judge panel finding that Alabama intentionally discriminated against Black voters in its congressional map, dismissing the appeal as moot after the 2026 election. Justice Ketanji Brown Jackson dissented, and voting rights groups said they will keep litigating in district court."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Technology",
+      "source": "I Messenger",
+      "headline": "Black Founders turn AI Bias into Business Opportunity with 'StyleMyCrown'",
+      "url": "https://www.myimessenger.com/news/black-founders-turn-ai-bias-into-business-opportunity-with-stylemycrown/",
+      "summary": "Christelle Mombo-Zigah and Dr. Isi Idemudia, co-founders of FairScan AI, launched StyleMyCrown, an AI platform giving people with textured hair realistic hairstyle previews across 500 styles and color combinations. The free consumer platform earns revenue from featured Black-owned brands and stylists and says user photos are not sold or kept for model training."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Entertainment",
+      "source": "ReelBuzz USA",
+      "headline": "Erykah Badu and Jermaine Dupri to Receive Black Music Icon Awards at 2027 Recording Academy Honors",
+      "url": "https://reelbuzzusa.com/articles/erykah-badu-jermaine-dupri-black-music-icon-award-recording-academy-honors-grammy-week-february-4-2027",
+      "summary": "The Recording Academy announced Dec. 22 that Erykah Badu and Jermaine Dupri will each receive the Black Music Icon Award at the Feb. 4, 2027 Recording Academy Honors, presented by the Black Music Collective. The honor recognizes Black creators whose artistry, innovation, and service shaped the industry."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Education",
+      "source": "Natural State Tribune",
+      "headline": "UA System declares financial emergency at UAPB amid $2.3M projected loss, 28 layoffs",
+      "url": "https://naturalstatetribune.com/2026/12/23/uapb-financial-emergency-2-3-million-loss-28-layoffs/",
+      "summary": "UA System trustees declared financial exigency at the University of Arkansas at Pine Bluff, an HBCU projecting a $2.3 million fiscal 2027 loss, with 28 layoffs and 13 voluntary retirements planned. The campus reports 16 days of cash on hand after a 37.5 percent enrollment drop since 2016."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Justice",
+      "source": "The Black Observer",
+      "headline": "Florida held two Black men 17 months for murder after the sheriff called it self-defense. A jury acquitted them.",
+      "url": "https://theblackobserver.com/florida-held-two-black-men-17-months-for-murder-after-the-sheriff-called-it-self-defense-a-jury-acquitted-them/",
+      "summary": "Jamarian Byrd and Travis Roberts Jr. spent 17 months in a Baker County jail without bail on murder charges for a shooting the sheriff first called self-defense. A jury acquitted them on every count in November, after a judge had denied Stand Your Ground immunity despite a prima facie self-defense claim."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Politics and Policy",
+      "source": "The Orlando Advocate",
+      "headline": "Essence Johnson mounts challenge for Georgia Democratic Party Chair",
+      "url": "https://orlandoadvocate.com/essence-johnson-mounts-challenge-for-georgia-democratic-party-chair/",
+      "summary": "Cobb County Democratic chair Essence Johnson is challenging state party chair Charlie Bailey, arguing Georgia Democrats need year-round, rural-focused organizing after Keisha Lance Bottoms became the nation's first Black woman governor. State committee members vote Jan. 9."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Justice",
+      "source": "Forward Clayton Magazine",
+      "headline": "Bernice King joins Nolan Wells family call in Atlanta",
+      "url": "https://forwardclayton.com/2026/12/22/nolan-wells-bernice-king-atlanta-congressional-investigation/",
+      "summary": "Dr. Bernice A. King stood with the parents of 18-year-old Nolan Wells at Atlanta's King Center on Dec. 22 as the family, joined by Ben Crump and NAACP counsel Kristen Clarke, asked Congress to investigate his undetermined death in Mississippi. A supporting petition had passed 1.4 million signatures."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Health | Country: Kenya",
+      "source": "Reuters",
+      "headline": "Kenya declares end of Ebola outbreak after 42-day countdown",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/",
+      "summary": "Kenya's health ministry declared its Ebola outbreak over after 42 days without a new confirmed case. The country recorded nine cases and two deaths, linked to an imported case from Congo, where the wider epidemic continues."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Justice | Country: South Africa",
+      "source": "Reuters",
+      "headline": "South African police say nine bodies found in suspected mass shooting",
+      "url": "https://www.reuters.com/world/africa/south-african-police-say-nine-bodies-found-suspected-mass-shooting-2026-12-23/",
+      "summary": "Police found at least nine bodies, believed to be illegal miners, after a suspected mass shooting near Randfontein west of Johannesburg. Police are investigating the deaths as nine murders and have not ruled out turf fights between mining groups."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Entertainment | Country: Nigeria",
+      "source": "EURweb",
+      "headline": "How AfroZons Founder Sheila O Helped Bring Babyface, Latto and More to Lagos",
+      "url": "https://eurweb.com/sheila-o/",
+      "summary": "AfroZons founder Sheila O secured six acts including Babyface, Brandy, Latto and Sexyy Red for Flytime's December concert series in Lagos. Babyface was scheduled for his Nigerian performance debut on Dec. 23 alongside Nigerian singer-songwriter Asa."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Money | Country: Ethiopia",
+      "source": "Nation Africa",
+      "headline": "IMF staff back $804m for Ethiopia, including new climate facility",
+      "url": "https://www.thenationafrica.com/articles/imf-staff-back-804m-for-ethiopia-including-new-climate-facility",
+      "summary": "IMF staff reached preliminary agreements that could release about $804 million for Ethiopia, combining $205 million under its existing loan programme with about $599 million in a new climate facility. The deals still need IMF management and Executive Board approval."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Politics and Policy | Country: Australia",
+      "source": "First Nations News",
+      "headline": "O'Neill appointed to lead new Department of First Nations Victoria",
+      "url": "https://firstnationsnews.com.au/oneill-appointed-to-lead-new-department-of-first-nations-victoria/",
+      "summary": "Indigenous community sector leader Paul O'Neill was appointed Secretary of the new standalone Department of First Nations Victoria. He previously led the Murray Valley Aboriginal Cooperative and brings experience in Indigenous organisations, public health governance and finance."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Technology | Country: South Africa",
+      "source": "AfroTech Horizon",
+      "headline": "Google Graduates 15 South African Startups from Accelerator",
+      "url": "https://www.afrotechhorizon.com/blog/google-graduates-15-south-african-startups-from-its-accelerator-programme",
+      "summary": "Fifteen South African startups graduated from Google's third accelerator cohort in Cape Town, each offered up to R1 million in equity-free funding. They are applying AI and digital tools to education, health, agriculture, transport, retail and financial services, including Ambani Africa's African-language learning app."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Money | Country: Senegal",
+      "source": "The Rooster Post",
+      "headline": "World Bank approves $490m package to stabilise Senegal budget and household aid",
+      "url": "https://theroosterpost.com/news/world-bank-approves-490m-senegal-financing-package/",
+      "summary": "The World Bank approved $490 million for Senegal on Dec. 22, confirmed Dec. 23, with $400 million in immediate budget support and $90 million for shock-responsive household grants. It follows an IMF programme after hidden borrowing pushed Senegal's public debt to 112.4 percent of GDP at end-2025."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Culture and Arts | Country: United Kingdom",
+      "source": "NME",
+      "headline": "London Mayor Sadiq Khan takes powers to overrule councils that block live music venues",
+      "url": "https://www.nme.com/news/music/london-mayor-sadiq-khan-powers-overrule-councils-block-live-music-venues-3979743",
+      "summary": "London's first Strategic Licensing Policy took effect Dec. 22, letting the mayor overrule councils that block live music venues. NME notes it follows an October report on racial bias in the licensing of Black music events in London and calls from Black Lives In Music."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Travel | Country: Barbados",
+      "source": "TTG",
+      "headline": "'There's an inequity': Caribbean tourism leader cautions against cruise becoming the primary way to experience the region",
+      "url": "https://www.ttgmedia.com/travel-industry-news/theres-inequity-caribbean-tourism-leader-cautions-against-cruise-becoming",
+      "summary": "Patricia Affonso-Dass, chief executive of Barbados's Ocean Hotels Group, warned agents that cruise tourism should not become the primary way to experience the Caribbean. She argued land-based visitors stay longer and spend more, supporting more sustainable regional growth."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Community | Country: Nigeria",
+      "source": "GNA TV",
+      "headline": "Borno CAN Describes Christmas as 'Black Christmas' Over Continued Abductions",
+      "url": "https://gnatv.org/article/borno-can-describes-christmas-as-black-christmas-over-continued-abductions",
+      "summary": "The Borno chapter of the Christian Association of Nigeria called Christmas 2026 a black Christmas because schoolchildren, travellers and residents abducted by suspected Boko Haram militants remain in captivity. Its chairman delivered the message in Maiduguri and urged action to secure their release."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Sports | Country: Uganda",
+      "source": "Daily Express Uganda",
+      "headline": "Uganda's AFCON 2027 hosting still on, Ogwang assures",
+      "url": "https://dailyexpress.co.ug/2026/12/23/ugandas-afcon-2027-hosting-still-on-ogwang-assures/",
+      "summary": "Sports Minister Peter Ogwang insisted Uganda will successfully co-host AFCON 2027 with Kenya and Tanzania under the PAMOJA bid, dismissing a social media boycott campaign. The tournament is scheduled for June 19 to July 17, 2027."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Environment | Country: Australia",
+      "source": "Replay News",
+      "headline": "Aboriginal people demand an end to power cuts",
+      "url": "https://www.replaynews.net/index.php?article=1210-4846&lang=en",
+      "summary": "Aboriginal organisation Original Power called for a ban on power disconnections during heatwaves above 40 degrees C in Australia. It said the prepaid electricity system used by more than 15,000 Indigenous households triggers automatic cutoffs when credit runs out, creating health risks for children and elderly people."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-22",
       "category": "Politics and Policy",
       "source": "Urban City Podcast Group",
@@ -73,6 +253,141 @@
       "headline": "West Palm Beach Opens Kwanzaa With Its Sixth Annual Community Celebration",
       "url": "https://miamediagrp.com/west-palm-beach-opens-kwanzaa-with-its-sixth-annual-community-celebration/",
       "summary": "The African American Research Library and Cultural Center of Palm Beach County will hold its sixth annual Kwanzaa celebration Dec. 26 at Gaines Park, free, with African drumming, dance, live music and recognition of community leaders and students. The host organization grew out of retired Roosevelt High School teachers working to preserve the county's Black history."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Justice",
+      "source": "Black Enterprise",
+      "headline": "Memphis Judge Frees Wrongfully Convicted Black Man Who Spent Nearly 20 Years Behind Bars",
+      "url": "https://www.blackenterprise.com/memphis-judge-frees-wrongfully-convicted-black-man/",
+      "summary": "Judge Javier Bailey II overturned Andrew Hayes' murder conviction on Dec. 18 after prosecutors acknowledged new evidence supported his innocence and declined to retry him. Hayes had been convicted in 2010 largely on a confession obtained after about 27 hours of interrogation."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Emma Grede's Good American To Pay Former Employee $9M For Wrongful Termination",
+      "url": "https://www.blackenterprise.com/emma-grede-good-americanwrongful-termination/amp/",
+      "summary": "Good American, co-founded by Emma Grede and Khloe Kardashian, was ordered to pay former brand marketing employee Brooke Sassa $9 million, $5 million compensatory and $4 million punitive, in a wrongful termination case. Sassa alleged cancer discrimination and failure to accommodate remote work during treatment; the company said it will appeal, and Grede herself was dismissed from the suit in November."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Money",
+      "source": "Black Enterprise",
+      "headline": "Black Women Face The Longest Unemployment Streaks: Report",
+      "url": "https://www.blackenterprise.com/black-women-longest-unemployment-streaks/amp/",
+      "summary": "Bureau of Labor Statistics data show 37.6 percent of unemployed Black women have searched for work for at least 27 weeks, higher than Asian women, Latinas, and white women, with an average search of 28.1 weeks. Black women's labor force participation also fell from 62.5 percent in January to 61.9 percent in October."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Money",
+      "source": "Black Enterprise",
+      "headline": "Nearly Half Of U.S. Workers Lack Adequate Emergency Savings",
+      "url": "https://www.blackenterprise.com/nearly-half-of-u-s-workers-lack-adequate-emergency-savings/",
+      "summary": "An Indeed Hiring Lab report found 47 percent of U.S. workers could not cover three months of expenses after a job loss, and 23 percent could not cover one month. The piece notes only 38 percent of Black adults reported enough savings for three months in Federal Reserve data, compared with 61 percent of white adults."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Sports",
+      "source": "AfroTech",
+      "headline": "Kevin Durant's Lifetime Nike Deal Has Been Terminated",
+      "url": "https://afrotech.com/kevin-durant-lifetime-nike-deal-has-been-terminated",
+      "summary": "Nike confirmed to ESPN that it terminated Durant's lifetime partnership, signed in 2023, effective immediately. Durant said the move followed his investment in Futures League, a youth circuit competing with Nike's EYBL, and his lawyer said Nike will have to answer for the termination."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Health",
+      "source": "BFN",
+      "headline": "A trial will follow 404 Black mothers for a year after birth to protect their hearts",
+      "url": "https://itsbfn.com/news/nebraska-trial-postpartum-blood-pressure-black-mothers",
+      "summary": "University of Nebraska Medical Center researchers won a $3.8 million federal grant for a five-year trial following 404 Black mothers for a year after delivery. It will test whether remote blood pressure monitoring with telehealth and community health workers prevents heart complications better than routine care."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Science",
+      "source": "Medical Xpress",
+      "headline": "Chronic stress takes greater physical toll on women of color with familial cancer risk, study finds",
+      "url": "https://medicalxpress.com/news/2026-12-chronic-stress-greater-physical-toll.html",
+      "summary": "A UCLA study in JAMA Network Open found Black, Asian or Pacific Islander, and Hispanic or Latina women with a family history of cancer had significantly higher allostatic load, the cumulative physical toll of chronic stress, than white women. Regular physical activity was linked to lower biological stress scores."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Health",
+      "source": "The Buzz Cincy (NewsOne)",
+      "headline": "OBGYN Fired For Prescribing Drugs Without Informed Consent",
+      "url": "https://thebuzzcincy.com/3213374/daniel-martingano-fired-informed-consent-black-women/",
+      "summary": "St. John's Episcopal Hospital in Queens fired Dr. Daniel Martingano after inspectors found dozens of pregnant patients were prescribed medications without being told the risks, with most patients Black women and the youngest 14, according to AP reporting cited in the piece."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Culture and Arts",
+      "source": "ESSENCE",
+      "headline": "Alvin Ailey Brings The Music Of Luther Vandross To Life With 'Power of Love'",
+      "url": "https://www.essence.com/entertainment/alvin-ailey-power-of-love/",
+      "summary": "Alvin Ailey American Dance Theater premiered Power of Love, a 46-minute ballet by Jamar Roberts set to Luther Vandross, at New York City Center on Dec. 2, marking what would have been the singer's 75th birthday. It runs on select dates through Jan. 3, with musical arrangements involving Marcus Miller and Ron Gillyard."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Obituaries",
+      "source": "XXL",
+      "headline": "Tragedy Khadafi Dead at 55, Havoc and Others Pay Tribute - Report",
+      "url": "https://www.xxlmag.com/tragedy-khadafi-dead-at-55/",
+      "summary": "Queensbridge rapper Tragedy Khadafi, born Percy Lee Chapman and first known as Intelligent Hoodlum, died at 55, with Mobb Deep's Havoc confirming the news on Dec. 22 and no cause made public. A Juice Crew member and mentor figure for Nas and Mobb Deep, he was also covered Dec. 23 by theGrio and Black America Web."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "History and Heritage",
+      "source": "The Plain Record",
+      "headline": "Florida Marks 75th Anniversary of Assassination of NAACP Leaders Harry and Harriette Moore",
+      "url": "https://theplainrecord.com/article/florida-marks-75th-anniversary-of-assassination-of-naacp-leaders-harry-and-harriette-moore",
+      "summary": "Nearly 100 people gathered in Mims and Titusville on Dec. 19 to mark 75 years since the 1951 Christmas Day bombing that killed NAACP leaders Harry and Harriette Moore. The memorial included a graveside service and a ceremony at the Moore Cultural Center."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "History and Heritage",
+      "source": "Earth.com",
+      "headline": "The Carter G. Woodson Home, where the historian who established Negro History Week lived and worked until 1950, reopened after a $14.2 million rehabilitation",
+      "url": "https://www.earth.com/earth-science/carter-g-woodson-home-national-historic-site-reopens/",
+      "summary": "The Carter G. Woodson Home National Historic Site in Washington, DC, reopened Nov. 6 after a $14.2 million rehabilitation, the National Park Service says. The site preserves the home and headquarters where Woodson, founder of Negro History Week, lived and worked from 1922 until 1950."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "History and Heritage",
+      "source": "Long Island Guide",
+      "headline": "$1.5 Million Grant Announced to Preserve Long Island's African American Historic Sites",
+      "url": "https://www.longislandguide.com/2026/12/22/1-5-million-grant-announced-to-preserve-long-islands-african-american-historic-sites/",
+      "summary": "The Robert David Lion Gardiner Foundation awarded $1.5 million, announced Dec. 22, to the National Trust's African American Cultural Heritage Action Fund for Long Island sites. The money supports rehabilitation, preservation planning and interpretation at places such as Joseph Lloyd Manor, home of early Black writer Jupiter Hammon."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Health",
+      "source": "Medical Xpress",
+      "headline": "Could a grocery prescription help lower blood pressure? A pilot program shows early promise",
+      "url": "https://medicalxpress.com/news/2026-12-grocery-prescription-blood-pressure-early.html",
+      "summary": "The THRIVE pilot gave Black and Hispanic adults with high blood pressure $30 weekly produce prescriptions plus dietitian coaching, and systolic blood pressure fell 6.8 mm Hg over 24 weeks versus 0.3 in the comparison group. The 80-person study was too small for the difference to be statistically significant, so a larger trial is needed."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-22",
+      "category": "Obituaries",
+      "source": "The Journal of Blacks in Higher Education",
+      "headline": "In Memoriam: Janis A. Mayes, 1949-2026",
+      "url": "https://jbhe.com/2026/12/in-memoriam-janis-a-mayes-1949-2026/",
+      "summary": "Janis A. Mayes, associate professor emerita of African American studies at Syracuse University, died Oct. 29 at 77; JBHE published its memorial Dec. 22. She taught at Syracuse from 1982 to 2020, specialized in Black Francophone and Anglophone literature, and founded the Paris Noir summer program."
     },
     {
       "tab": "international",
@@ -199,6 +514,51 @@
       "headline": "Danger for our athletes",
       "url": "https://roadblockradio.com/news/danger-for-our-athletes",
       "summary": "Diaspora advocate Irwine Claire warned the US Protect College Sports Act's 20 percent cap on international student athletes threatens Jamaican and Caribbean athletes. The warning was reported Dec 22."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Science | Country: South Africa",
+      "source": "Sowetan",
+      "headline": "R1.3bn boost for South African-led effort to develop next generation of TB vaccine",
+      "url": "https://www.sowetan.co.za/news/2026-12-22-r13bn-boost-for-south-african-led-effort-to-develop-next-generation-of-tb-vaccine/",
+      "summary": "A consortium led by the University of Cape Town and the Africa Health Research Institute secured R1.3 billion from the OpenAI Foundation. It aims to move three TB vaccine candidates, including a home-grown mRNA candidate, into human trials within three years."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Travel | Country: Ghana",
+      "source": "Ghanaian Times",
+      "headline": "New Wa Airport to be completed in 24 months - Mahama",
+      "url": "https://ghanaiantimes.com.gh/new-wa-airport-to-be-completed-in-24-months-mahama/",
+      "summary": "President John Dramani Mahama cut the sod for a new Wa Airport at Guli in the Upper West Region, with a 2,200-metre runway for 100,000 passengers a year. He said the project, financed by Ghana Airports Company Limited, would take 24 months."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Community | Country: Jamaica",
+      "source": "Jamaica Homes News",
+      "headline": "December 2026 Roundup: Jamaica Housing, Reconstruction and Land Titling",
+      "url": "https://news.jamaica-homes.com/2026/12/22/december-roundup-jamaicas-housing-reconstruction-and-land-titling-push-heads-into-2027-with-grants-keys-and-clinics/",
+      "summary": "Jamaica reported more than 85 percent of Hurricane Melissa roof repair grants disbursed, keys handed to 47 displaced families in Westmoreland, and land titling clinics in St Mary. The roundup says recovery is moving from emergency relief toward permanent housing, with gaps still acknowledged."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Travel | Country: Belize",
+      "source": "Travel Noire",
+      "headline": "In Belize, Black Travelers Will Find Connection And Discovery In Garifuna Culture",
+      "url": "https://travelnoire.com/garifuna-culture-belize",
+      "summary": "Travel Noire guides Black travelers to Belize's Garifuna communities in Dangriga, Hopkins and Punta Gorda, where West African lineage blends with Indigenous Caribbean roots in language, drumming and food. The National Garifuna Council can connect visitors with Garifuna-owned businesses and cultural experiences."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-22",
+      "category": "Obituaries | Country: United Kingdom",
+      "source": "BUC News",
+      "headline": "In Memoriam: Dr Keith Davidson (13.11.1949 - 15.12.2026)",
+      "url": "https://news.adventist.uk/all-news/in-memoriam-dr-keith-davidson-13-11-1949-15-12-2026",
+      "summary": "BUC News announced Dec. 22 the death of Dr Keith Davidson, a former British Union Conference education director, writer and educational consultant who died Dec. 15 at 77. Davidson was the second head teacher of Tottenham's John Loughborough School and led the long fight that won it state funding."
     },
     {
       "tab": "america",
@@ -6130,90 +6490,9 @@
       "headline": "Launch Africa Leads $500,000 into AI Commerce Startup Khaime",
       "url": "https://techmoran.com/2026/11/23/launch-africa-leads-500000-investment-in-ai-commerce-startup-khaime/",
       "summary": "Launch Africa Ventures has led a $500,000 pre-seed investment in Khaime, an AI commerce startup founded by Gabriel Olokunwolu that lets merchants build AI-generated online stores, take payments in more than 120 currencies and automate customer conversations across WhatsApp, Instagram and Messenger. Khaime says it has attracted more than 5,000 merchants and that its AI sales assistant recovered 32.3 percent of abandoned carts in October; the startup has also been selected for the Visa Africa FinTech Accelerator."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-22",
-      "category": "Sports",
-      "source": "HBCU Gameday",
-      "headline": "Michael Vick gets first conference win as Norfolk State completes four-game turnaround",
-      "url": "https://hbcugameday.com/2026/11/22/michael-vick-gets-first-conference-win-as-norfolk-state-completes-four-game-turnaround/",
-      "summary": "Michael Vick has his first conference win as Norfolk State head coach, as the Spartans beat Howard 35-7 in Saturday's season finale to close 2026 at 5-7, a four-game improvement on his 1-11 debut season. Norfolk State snapped a 10-game MEAC losing streak behind two fourth-quarter pick-sixes seven seconds apart, a career-high 183 rushing yards from Jalyn Daniels and 460 yards of total offence, for the program's highest win total since 2021."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-22",
-      "category": "Sports",
-      "source": "theScore",
-      "headline": "Prescott accounts for 5 TDs as Cowboys roll to 51-30 victory over Titans",
-      "url": "https://www.thescore.com/nfl/news/3663255/prescott-accounts-for-5-t-ds-as-cowboys-roll-to-51-30-victory-over-titans",
-      "summary": "Dak Prescott threw four touchdown passes and ran for a fifth as Dallas beat Tennessee 51-30 in Arlington on Sunday, scoring touchdowns on its first six drives and on every possession before a closing kneel-down. Prescott finished 28 of 33 for 325 yards with a franchise-record-tying 19 straight completions, while CeeDee Lamb and George Pickens each topped 100 receiving yards and scored; Dallas improved to 5-6 and Tennessee fell to 1-9."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-22",
-      "category": "Culture and Arts",
-      "source": "HBCU Gameday",
-      "headline": "HBCU Bands Honor Scott Colom at Soul Bowl",
-      "url": "https://hbcugameday.com/2026/11/22/soul-bowl-hbcu-bands-scott-colom/",
-      "summary": "Alcorn State's Sounds of Dyn-O-Mite and Jackson State's Sonic Boom of the South set aside their Soul Bowl band rivalry at halftime in Lorman to join forces and spell out the name of Senator-elect Scott Colom, the first Black Mississippian elected to the U.S. Senate by statewide popular vote. The tribute, less than two weeks after the Associated Press called Colom's win over incumbent Cindy Hyde-Smith, played out on the campus first led by Hiram Revels, the first Black U.S. senator."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-22",
-      "category": "Obituaries",
-      "source": "Entertainment Weekly",
-      "headline": "Chadwick Boseman's father Leroy dies at 82",
-      "url": "https://ew.com/chadwick-boseman-father-leroy-dies-at-82-12272704",
-      "summary": "Leroy Boseman, father of the late Black Panther star Chadwick Boseman, has died at 82 after a brief illness, his family confirmed; he passed away on Thursday, November 19, in Belton, South Carolina, where he had worked in a textile factory and run an upholstery shop while raising three sons with his wife Carolyn, a nurse. The death comes six years after Chadwick's death at 43 and days before what would have been his 50th birthday."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-22",
-      "category": "Sports",
-      "source": "Sports Illustrated",
-      "headline": "HBCU Football Coaching Tracker 2026",
-      "url": "https://www.si.com/college/hbcu/football/hbcu-football-coaching-tracker-2026",
-      "summary": "Five HBCU football programs have head coaching vacancies as of November 22, the HBCU Legends tracker reports, each led by an interim coach: Bethune-Cookman, the only Division I opening, where Alvin 'Shine' Wyatt stepped in for the Florida Classic, plus Tuskegee, Lane College and Fort Valley State in the SIAC and Lincoln University of Missouri in the GLVC. Stillman College, by contrast, has hired Teddy Keaton as coach and athletic director to restart a program idle since 2015."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-22",
-      "category": "Community | Country: Nigeria",
-      "source": "Reuters",
-      "headline": "Death toll from Nigeria boat accident rises to 24",
-      "url": "https://www.reuters.com/world/africa/death-toll-nigeria-boat-accident-rises-24-2026-11-22/",
-      "summary": "At least 24 people have died after a crowded boat carrying passengers to a funeral capsized in southern Nigeria on Friday, the National Emergency Management Agency said, with 24 bodies recovered and 24 survivors rescued as search and rescue work continued on Saturday. The boat was travelling from Ayama to the Ukubie community in Bayelsa State for a burial ceremony when it went down; police had earlier put the toll at four and cited a mechanical failure, and Bayelsa governor Douye Diri visited the scene and ordered an investigation."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-22",
-      "category": "Sports | Country: South Africa",
-      "source": "Reuters",
-      "headline": "South Africa make two changes for second test against Bangladesh",
-      "url": "https://www.reuters.com/sports/cricket/south-africa-make-two-changes-second-test-against-bangladesh-2026-11-22/",
-      "summary": "South Africa have made two changes for the second and final test against Bangladesh in Centurion on Monday, bringing in batter Tony de Zorzi and fast bowler Anrich Nortje as they look to close out the series. De Zorzi replaces regular captain Temba Bavuma, who has a calf injury, with Aiden Markram again standing in as skipper, while Nortje comes in for Dane Paterson; South Africa won the first test by nine wickets and sit top of the World Test Championship table as defending champions."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-22",
-      "category": "Education | Country: Ghana",
-      "source": "Chale News",
-      "headline": "UMaT's First Ghanaian Female Valedictorian: Anna Hannah Ansah",
-      "url": "https://chale.news/anna-hannah-ansah-becomes-umats-first-ghanaian-female-valedictorian/",
-      "summary": "Anna Hannah Ansah has become the University of Mines and Technology's first Ghanaian female valedictorian, graduating in Petroleum Engineering with a Cumulative Weighted Average of 91.02 percent and collecting six awards at the university's 19th Congregation in Tarkwa. The Wesley Girls' High School alumna took honours including the Gold Fields Ghana Award for Overall Best Graduating Student, and is completing her national service at the Ghana National Petroleum Corporation in Tema."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-22",
-      "category": "Community | Country: Lesotho",
-      "source": "Lesotho NewsDesk",
-      "headline": "Lesotho Sends 63 Young Basotho to the 2026 YouthConnekt Africa Summit in Rwanda",
-      "url": "https://lesotho.co.ls/2026/11/lesotho-sends-63-young-basotho-to-the-2026-youthconnekt-africa-summit-in-rwanda/",
-      "summary": "Lesotho has flagged off 63 young innovators and entrepreneurs to represent the country at the YouthConnekt Africa Summit in Kigali, Rwanda, from November 25 to 27, the largest delegation from a single country in the summit's history. Prime Minister Ntsokoane Samuel Matekane handed over the national flag at the send-off in Maseru, describing young Basotho as the country's greatest national asset, with the delegation backed by the SEBABATSO youth empowerment initiative."
     }
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
