@@ -4,6 +4,132 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-24",
+      "category": "Politics and Policy",
+      "source": "Urban City Podcast Group",
+      "headline": "Black Farmers Say the Farm Bill Left Them Behind Again",
+      "url": "https://www.urbancitypodcast.com/black-farmers-say-the-farm-bill-left-them-behind-again/",
+      "summary": "The newly signed Farm Bill restored food assistance but left out the 180-day foreclosure moratorium Black farmers had requested. National Black Farmers Association leader John Boyd says the fight now moves to the new Congress in January, pressing Democratic leaders for relief."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-24",
+      "category": "Culture and Arts",
+      "source": "Northern Virginia Magazine",
+      "headline": "DC Exhibit Highlights Black Women and Shakespeare",
+      "url": "https://northernvirginiamag.com/culture/2026/12/24/dc-exhibit-highlights-black-women-and-shakespeare/",
+      "summary": "The Folger Shakespeare Library exhibition To Hear Her Speak: Black Women and Shakespeare runs through May 2, 2027, with nearly 100 objects. Curated by Dr. Patricia Akhimie, it traces Black women's engagement with Shakespeare over four centuries, with material tied to Maya Angelou, Toni Morrison, Phillis Wheatley and Ida B. Wells."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-24",
+      "category": "Entertainment",
+      "source": "ESSENCE",
+      "headline": "Mamas At Work: Lauren Speed-Hamilton On Welcoming Her Son While Grieving The Loss Of Her Father",
+      "url": "https://www.essence.com/lifestyle/mamas-at-work-lauren-speed-hamilton/",
+      "summary": "Love Is Blind alum Lauren Speed-Hamilton discussed her first year raising son Ezra while grieving her father, who died on Christmas in 2024. She also discussed her new podcast The Pull Up and her foundation work."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-24",
+      "category": "Community",
+      "source": "Baller Alert",
+      "headline": "Why Black Folks Have So Many Cousins: Study Finds 77% Count Someone Unrelated as Family",
+      "url": "https://balleralert.com/play-cousins-black-americans-family-study/",
+      "summary": "A Pew Research Center study found 77 percent of Black adults count at least one unrelated person, such as a play cousin, as family. Baller Alert tied the finding to long traditions of fictive kin sharing money, childcare and support."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Business | Country: South Africa",
+      "source": "Business Tech Africa",
+      "headline": "FirstRand Picks a Preferred Buyer for its British Bank",
+      "url": "https://www.businesstechafrica.co.za/article/breaking-news-today-thursday-24-december-2026",
+      "summary": "South African banking group FirstRand said on Dec. 23 it has chosen a preferred bidder for Aldermore, its UK bank, and given that bidder sole negotiating rights. Agreements are expected in the first quarter of 2027."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Entertainment | Country: Nigeria",
+      "source": "QNC News",
+      "headline": "Wizkid And Ayra Starr Take Three Awards Each At AEAUSA In Newark",
+      "url": "https://qncnews.com/2026/12/24/wizkid-and-ayra-starr-take-three-awards-each-at-aeausa-in-newark/",
+      "summary": "Nigerian stars Wizkid and Ayra Starr each won three awards at the African Entertainment Awards USA in Newark. Wizkid took Artist of the Year and Ayra Starr won Best Female Artist, with Asake taking Album of the Year."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Sports | Country: South Africa",
+      "source": "Reuters via 103.7 The KRRO",
+      "headline": "Six killed after lightning strikes soccer game in South Africa",
+      "url": "https://krro.com/2026/12/24/six-killed-after-lightning-strikes-soccer-game-in-south-africa/",
+      "summary": "Six people were killed and 11 injured when lightning struck a soccer game in Limpopo province on Wednesday. Officials said severe thunderstorm warnings for heavy rain, hail and excessive lightning were in force."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Justice | Country: Australia",
+      "source": "First Nations News",
+      "headline": "Two deaths in custody spark investigations",
+      "url": "https://firstnationsnews.com.au/two-deaths-in-custody-spark-investigations/",
+      "summary": "Investigations are underway after two Indigenous people died in custody in Western Australia on Dec. 22, a woman in a Perth prison and a man after arrest in Newman. Advocacy groups condemned the deaths and cited prior warnings about overcrowding at the prison."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Money | Country: Kenya",
+      "source": "Business Times Kenya",
+      "headline": "CBK Adds 44 Credit Providers to Regulated List in Kenya",
+      "url": "https://businesstimes.co.ke/cbk-adds-44-credit-providers-regulated-list/",
+      "summary": "Kenya's central bank licensed seven lenders and registered 37 others on Dec. 23, bringing regulated non-deposit-taking credit providers to 325. Licensed providers had issued loans worth KSh165.5 billion by November 2026."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Politics and Policy | Country: Nigeria",
+      "source": "Polidato",
+      "headline": "Nigerian appeals court upholds annulment of Atiku Abubakar's presidential nomination",
+      "url": "https://polidato.com/briefs/2026-12-23-nigerian-appeals-court-upholds-annulment-of-atiku-abubakars-president",
+      "summary": "A Nigerian appeals court upheld a judgment invalidating the process that nominated Atiku Abubakar for the African Democratic Congress. The party says its candidate will remain on the ballot despite the leadership dispute."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Politics and Policy | Country: Uganda",
+      "source": "CrispNG",
+      "headline": "Africa morning wrap: Uganda party backs Museveni's son",
+      "url": "https://crispng.com/africa-morning-wrap-december-24-2026/",
+      "summary": "Uganda's ruling National Resistance Movement leadership has endorsed army chief Muhoozi Kainerugaba for the 2031 presidential election, Reuters reported. The party national conference must still ratify the choice, and President Yoweri Museveni chaired the meeting."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Community | Country: Jamaica",
+      "source": "Roadblock Radio",
+      "headline": "Santa cops",
+      "url": "https://roadblockradio.com/news/santa-cops",
+      "summary": "Police in St Elizabeth took 120 children on the annual Shop with a Cop Christmas shopping spree in Santa Cruz. Judges, parents and sponsors praised the outreach for building trust with young people."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Obituaries | Country: Tunisia",
+      "source": "Reuters",
+      "headline": "Africa's first world judo champion Lounifi dies aged 48",
+      "url": "https://www.reuters.com/sports/africas-first-world-judo-champion-lounifi-dies-aged-48-2026-12-24/",
+      "summary": "Tunisian judoka Anis Lounifi, the first African to win a world judo title in 2001, has died aged 48 in Belgium. The IJF and Tunisian Olympic Committee paid tribute on Thursday to the former champion and national coach."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-24",
+      "category": "Justice | Country: Jamaica",
+      "source": "Accompong News",
+      "headline": "AN OPEN LETTER TO THE GOVERNMENT OF JAMAICA: Kamisha Menns, A Respectful Request for Assurance and Information",
+      "url": "https://accompong.news/an-open-letter-to-the-government-of-jamaica/",
+      "summary": "An open letter dated Dec. 24 asks Jamaica's foreign ministry for assurance on support for Jamaican born lawyer Kamisha Menns, who faces proceedings in Lithuania. Menns maintains she and her daughter experienced racial profiling and discrimination."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-23",
       "category": "Politics and Policy",
       "source": "Urban City Podcast Group",
@@ -82,6 +208,132 @@
       "headline": "ACLU of Maryland Executive Director Dana Vickers Shelley Dies",
       "url": "https://nwvoicenews.com/aclu-of-maryland-executive-director-dana-vickers-shelley-dies/",
       "summary": "Dana Vickers Shelley, executive director of the ACLU of Maryland since 2018, died unexpectedly, the organization announced Dec. 22. Her tenure included the Maryland Voting Rights Act, Anton's Law on police records, and the Second Look Act, after earlier work at Morgan State, the Annie E. Casey Foundation, and the Southern Poverty Law Center."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Money",
+      "source": "BlkHustle.com",
+      "headline": "Money Moves: SBA Cut 361 Firms From Contracting, a 10-Point Confidence Drop and the Deadlines Closing New Year's Eve",
+      "url": "https://blkhustle.com/money-moves-sba-cut-361-firms-from-contracting-a-10-point-confidence-drop-the-deadlines-closing-new-years-eve/",
+      "summary": "The SBA terminated 111 firms from the 8(a) program and barred 250 more from new sole-source awards, a program that has been a key federal contracting door for Black-owned firms. The piece also notes a 10.2 point drop in consumer confidence in December and grant and tax deadlines closing December 31."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Business",
+      "source": "M-I-A Media Group",
+      "headline": "Holiday Spending Rose 5% Nationwide. Did South Florida's Black-Owned Shops See the Same Boost?",
+      "url": "https://miamediagrp.com/holiday-spending-rose-5-nationwide-did-south-floridas-black-owned-shops-see-the-same-boost/",
+      "summary": "Visa reported national holiday spending up 5 percent, with online spending up 9.8 percent, but gave no breakdown for Black-owned shops in South Florida. Local merchants in Miami-Dade, Broward and Palm Beach used events, online stores and chamber networks to draw customers, and their actual share of the growth remains unmeasured."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Business",
+      "source": "AfroTech",
+      "headline": "Chance the Rapper Predicts Black-Owned Trade Businesses Will Bankroll Chicago's Next Wave Of Record Labels",
+      "url": "https://afrotech.com/chance-the-rapper-latest-bike-giveaway-raising-canes",
+      "summary": "Chance the Rapper donated 200 children's bikes through SocialWorks and Raising Cane's and argued that graduates of Chicago trade schools will own shops within a decade. He predicted those Black-owned businesses could fund startup record labels in Chicago."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Health",
+      "source": "USA TODAY",
+      "headline": "NY governor refers St. John's hospital to AG for criminal probe",
+      "url": "https://www.usatoday.com/story/news/nation/2026/12/23/new-york-governor-refers-st-johns-hospital-criminal-investigation/93363260007/",
+      "summary": "Governor Kathy Hochul referred St. John's Episcopal Hospital in Far Rockaway to Attorney General Letitia James for criminal investigation on Dec. 23. A doctor is accused of giving 46 expectant mothers unauthorized medication without consent, and most of the women were Black, according to Councilmember Selvena Brooks-Powers' office."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Science",
+      "source": "GroupStar Media",
+      "headline": "USC-Led Study: Genetic Risk Explains Prostate Cancer Gap, Screening Should Follow Genes Not Race",
+      "url": "https://groupstarmedia.com/article/d20261223-bfrb3.html?lang=en",
+      "summary": "A USC Keck School study of nearly 10,000 men in the Multiethnic Cohort, published in Nature Communications, found a genetic risk score explained the higher prostate cancer incidence in Black men and most of the mortality gap. The team recommends wider genetic risk testing and screening guidelines based on genetic risk rather than race."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Technology",
+      "source": "AfroTech",
+      "headline": "Grambling University Students Win $10K Grand Prize For AI Tool Designed To Help You Get Through College Successfully",
+      "url": "https://afrotech.com/grambling-university-students-win-10k-grand-prize-for-ai-assistant-aeero",
+      "summary": "Four Grambling State students won the $10,000 Nexus Technology Cup grand prize for Aeero, an AI assistant already used by more than 700 students at 50 schools. The tool connects to class accounts to track assignments, grades and deadlines."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Entertainment",
+      "source": "ESSENCE",
+      "headline": "Meet The Kyles Sisters, The Creative Minds Behind Myth Lab Entertainment",
+      "url": "https://www.essence.com/entertainment/the-kyles-sisters-myth-lab-entertainment/",
+      "summary": "Chicago-born sisters Kyra and Kozi Kyles built Myth Lab Entertainment around owning their intellectual property, including the award-winning horror-comedy audio series Home for the Holidays. Its second season draws on Black family gatherings, with episodes on a summer cookout and workplace privilege."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Community",
+      "source": "Bay Area Metrowire",
+      "headline": "Habilitative Systems Honors Generational Leaders at Race and Health Equity Awards",
+      "url": "https://bayareametrowire.com/news/habilitative-systems-honors-generational-leaders-at-race-and-health-equity-awards",
+      "summary": "Habilitative Systems held its 6th Annual Race and Health Equity Awards at the Obama Presidential Center in Chicago, honoring leaders whose families have served across generations. More than 200 guests attended as the Black-led organization approaches its 50th anniversary."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Sports",
+      "source": "Black Enterprise",
+      "headline": "Ryan Clark's 'Pivot25 Productions' Inks Multiyear NBA Media Deal",
+      "url": "https://www.blackenterprise.com/ryan-clark-pivot25-productions-nba-media-deal/",
+      "summary": "Former NFL safety Ryan Clark's Pivot25 Productions signed a multiyear NBA agreement giving his show access to NBA highlights and footage through the 2028-29 season. Basketball coverage debuts Christmas Day on YouTube, expanding the Black-owned independent company beyond football five months after his ESPN exit."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "History and Heritage",
+      "source": "Garden City Gossip",
+      "headline": "Restored photographs and new artwork tell Augusta's Black history in two galleries",
+      "url": "https://gardencitygossip.com/augusta-black-history-two-gallery-exhibits-2027/",
+      "summary": "Two downtown Augusta galleries will pair the Mayoral Collection of Augusta Black History, restored photographs at City Gallery, with History Explored, new work by ten contemporary artists at Augusta and Co., from January 7 to March 25. Many of the contemporary artists drew directly on the historic photo collection."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Travel",
+      "source": "Saltwater South (McClatchy)",
+      "headline": "Kwanzaa turns 60: where to celebrate across the coastal South",
+      "url": "https://www.saltwatersouth.com/kwanzaa-celebrations-coastal-south-2026/",
+      "summary": "Kwanzaa turns 60 with observances December 26 to January 1 across the coastal South, including Savannah, Charleston, Charlotte, Myrtle Beach, Palm Bay and Tampa. The travel roundup lists candle lightings, storytelling, dance, markets and the International African American Museum celebration in Charleston."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Health",
+      "source": "ESSENCE",
+      "headline": "Monica Asks For Prayers For Ex-Husband Shannon Brown Following Troubling Videos: 'He Is Not Well'",
+      "url": "https://www.essence.com/lifestyle/health-wellness/monica-ex-husband-shannon-brown/",
+      "summary": "Singer Monica asked the public to pray for former NBA player Shannon Brown and said he has struggled for years after a schizophrenia diagnosis. She said his family has provided housing and support and is seeking his whereabouts after concerning social media posts."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Business",
+      "source": "AfroTech",
+      "headline": "Tiger Woods' TMRW Sports Closes Series B Round, Venture Valued At $1.2B",
+      "url": "https://afrotech.com/tiger-woods-tmrw-sports-closes-series-b-round-venture-valued-at-1-2b",
+      "summary": "TMRW Sports, co-founded by Tiger Woods, Rory McIlroy and Mike McCarley, closed a Series B round at a $1.2 billion valuation co-led by Bessemer Venture Partners and Dynasty Equity. The company runs the TGL golf league and is developing other tech driven sports formats."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-23",
+      "category": "Travel",
+      "source": "Black America Web",
+      "headline": "Winter Storms Intensify Nationwide Ahead Of Holiday Travel",
+      "url": "https://blackamericaweb.com/2026/12/23/winter-storms-intensify-nationwide-holiday-travel/",
+      "summary": "Winter storms stretching 1,000 miles left more than 122,000 people without power and closed 200 miles of Iowa interstate during peak Christmas travel. Forecasters warned of blizzard, flood and wind alerts affecting tens of millions on Christmas Eve. The piece was originally published on NewsOne."
     },
     {
       "tab": "international",
@@ -190,6 +442,33 @@
       "headline": "Aboriginal people demand an end to power cuts",
       "url": "https://www.replaynews.net/index.php?article=1210-4846&lang=en",
       "summary": "Aboriginal organisation Original Power called for a ban on power disconnections during heatwaves above 40 degrees C in Australia. It said the prepaid electricity system used by more than 15,000 Indigenous households triggers automatic cutoffs when credit runs out, creating health risks for children and elderly people."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Science | Country: Ethiopia",
+      "source": "Osiri University",
+      "headline": "Prof. Mammo Muchie Receives Inaugural AfricaLics Living Legends Award",
+      "url": "https://osiriuniversity.org/prof-mammo-muchie-receives-inaugural-africalics-living-legends-award/",
+      "summary": "Ethiopian scholar Mammo Muchie, based in Pretoria, received the first AfricaLics Living Legends Award for innovation studies. The Dec. 23 announcement cited his scholarship, mentorship and institution building for African innovation systems."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Justice | Country: Jamaica",
+      "source": "UWITv Global",
+      "headline": "Over 200 Convene to Advance Caribbean Crime and Justice Solutions",
+      "url": "https://uwitv.global/news/uwi-news/over-200-convene-to-advance-caribbean-crime-and-justice-solutions/",
+      "summary": "More than 200 leaders and researchers met in Kingston for the 4th Caribbean Conference on Crime and Criminal Justice, reported Dec. 23. Participants called for evidence based responses to organised crime, youth violence and access to justice."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-23",
+      "category": "Environment | Country: Mozambique",
+      "source": "AFP via Afridevmonitor",
+      "headline": "El Nino-linked drought robbing Mozambican farmers of livelihoods",
+      "url": "https://mail.afridevmonitor.co.za/post/el-nino-linked-drought-robbing-mozambican-farmers-of-livelihoods",
+      "summary": "Farmers in southern Mozambique have gone three months without rain as an exceptional El Nino dries maize and vegetables in intense heat. Officials estimate about 19,000 people in Guija district face extreme hunger risk."
     },
     {
       "tab": "america",
@@ -6319,189 +6598,9 @@
       "headline": "FIFA President Says Nigeria Is Not Ready. ACG Says the Problem Is Not Nigeria. It Is the Model.",
       "url": "https://www.africannewspage.net/2026/11/fifa-president-says-nigeria-is-not-ready-acg-says-the-problem-is-not-nigeria-it-is-the-model/",
       "summary": "FIFA president Gianni Infantino told ARISE News in Abuja on November 23 that Nigeria could not host a World Cup today, citing inadequate stadiums, airports and transport, and African Collaborations Group founder Nicolas Pompigne-Mognard responded that the problem is the model, not Nigeria. ACG argues standalone football-only stadiums sit empty some 340 days a year and urges integrated sport and entertainment districts that generate revenue year-round, a direction backed by a new World Bank, IOC and AFD report on sport in Africa."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Education",
-      "source": "Tuskegee University",
-      "headline": "Tuskegee University Global Campus Begins Accepting Students in January",
-      "url": "https://www.tuskegee.edu/news/Tuskegee-University-Global-Campus-Begins-Accepting-Students-in-January.html",
-      "summary": "Tuskegee University's new Global Campus will begin accepting students in January, expanding the HBCU's online reach with 7.5-week terms across fall, spring and summer designed for working adults, parents, veterans and learners for whom in-person study is cost-prohibitive, the university announced on November 23. Tuskegee already offers online degrees including a BS in Animal, Poultry, and Veterinary Sciences, an MS in Social Work and a Ph.D. in Integrative Public Policy and Development, with five new degree programs planned for Fall 2027."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Technology",
-      "source": "HBCU News",
-      "headline": "Drake State Partners With Blue Origin for New Opportunities in Space Manufacturing",
-      "url": "https://hbcunews.com/2026/11/23/drake-state-partners-with-blue-origin-for-new-opportunities-in-space-manufacturing/",
-      "summary": "Historically Black Drake State Community and Technical College in Huntsville, Alabama, has partnered with Blue Origin to prepare students for space manufacturing careers through ATLAS, a registered apprenticeship combining classroom instruction with hands-on training at Blue Origin facilities. A first cohort of 10 students began in October, earning full-time salaries and benefits from day one and a path to nationally recognised journey worker certifications in skills including CNC programming and quality systems."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Sports",
-      "source": "Black Enterprise",
-      "headline": "NCAA Mandatory Coach Handshake Nixed After Dawn Staley-Geno Auriemma Clash",
-      "url": "https://www.blackenterprise.com/ncaa-coaches-handshakes-dawn-staley-geno-auriemma-clash/amp/",
-      "summary": "The NCAA is removing the mandatory pregame handshake for coaches in the women's basketball tournament, following the heated April Final Four exchange between South Carolina coach Dawn Staley and UConn coach Geno Auriemma, Black Enterprise reports. A Division I women's basketball committee memo distributed on Friday makes the handshake optional while still encouraging an informal greeting, and also ends mandatory media locker room access between the Sweet 16 and Elite Eight."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Obituaries",
-      "source": "Black Enterprise",
-      "headline": "NFL Legend And ESPN Broadcaster Tom Jackson Dies At 75",
-      "url": "https://www.blackenterprise.com/nfl-legend-and-espn-broadcaster-tom-jackson-dies-at-75/",
-      "summary": "Former Denver Broncos linebacker and longtime ESPN analyst Tom Jackson has died at 75, his family confirmed to ESPN; he died on Friday, November 20, and Chris Berman announced the news on Sunday NFL Countdown, with no cause disclosed. Jackson played 14 seasons as a cornerstone of Denver's Orange Crush defence, earned three Pro Bowl selections, and then helped define ESPN's NFL coverage for nearly three decades alongside Berman on NFL Primetime and Sunday NFL Countdown."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Sports",
-      "source": "Sports Illustrated",
-      "headline": "Texas Southern Fires Head Football Coach Cris Dishman",
-      "url": "https://www.si.com/college/hbcu/football/texas-southern-fires-head-football-coach-cris-dishman",
-      "summary": "Texas Southern is parting ways with head football coach Cris Dishman, athletic director Ashley Robinson confirmed, after the Tigers closed 2026 at 3-8 overall and 2-6 in the SWAC with a 42-17 loss to Arkansas-Pine Bluff. Dishman went 14-19 in three seasons, including the program's first winning season since 2000 in 2025, and the university said on November 23 that he will not return for 2027 and that a nationwide search will begin immediately."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Politics and Policy",
-      "source": "Black Enterprise",
-      "headline": "Stacey Abrams Expands Mission Beyond Voting Rights",
-      "url": "https://www.blackenterprise.com/stacey-abrams-restructures-fair-fight/amp/",
-      "summary": "Stacey Abrams is restructuring Fair Fight, the voting rights organisation she founded in 2018, to wind down its voting-focused operations and unveil a new mission in 2027 focused on protecting democratic institutions, Black Enterprise reports, citing the Associated Press. Abrams said the shift reflects concerns over congressional redistricting and state government authority, and that the group will educate Americans on how state legislatures shape health care, education and spending, without abandoning voting rights advocacy."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Business",
-      "source": "Editor and Publisher",
-      "headline": "Oprah Daily to close at year’s end; Winfrey offers departing staff $20,000",
-      "url": "https://www.editorandpublisher.com/stories/oprah-daily-to-close-at-years-end-winfrey-offers-departing-staff-20000,264618",
-      "summary": "Oprah Daily will close on December 31, ending Oprah Winfrey's 26-year publishing partnership with Hearst Magazines that began with O, The Oprah Magazine in 2000, Editor and Publisher reports. Winfrey will personally give $20,000 to more than two dozen affected employees, on top of Hearst severance, according to Axios reporting cited in the story; employees were notified of the closure on November 18."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-23",
-      "category": "Technology",
-      "source": "Black Enterprise",
-      "headline": "Major Banks Warn Customers Could Be Liable For AI Mistakes",
-      "url": "https://www.blackenterprise.com/major-banks-ai-agents-mistakes/",
-      "summary": "Major U.S. banks including JPMorgan Chase, Citi and Ally are warning customers that they could be held financially responsible for mistakes made by AI agents they let access their accounts, Black Enterprise reports. Citi has updated its online user agreement to say customers who authorize third-party AI agents are responsible for activity conducted through those tools, and the banks are also warning against sharing passwords and security codes with AI platforms, though the warnings do not override federal consumer protection laws."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Sports | Country: Ghana",
-      "source": "Ghana Football Association",
-      "headline": "Ghana make history as Black Challenge beat Morocco to win 2026 Amputee Football World Cup in Mexico",
-      "url": "https://www.ghanafa.org/ghana-make-history-as-black-challenge-beat-morocco-to-win-2026-amputee-football-world-cup-in-mexico?amp=1",
-      "summary": "Ghana's Black Challenge have won the 2026 Amputee Football World Cup, beating Morocco 1-0 in Sunday's final in San Juan de los Lagos, Mexico, for the country's first world title in amputee football. Captain Richard Opentil scored the decisive goal in the 32nd minute, forward Mubarik Mohammed took the Golden Boot with seven goals, and Ghana became the second African nation to win the competition after Angola in 2018, having beaten defending champions Turkey on penalties in the semi-final."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Technology | Country: Africa",
-      "source": "TechMoran",
-      "headline": "Qualcomm Awards $75,000 to African Livestock AI Startup Qualikeeper as 2026 Accelerator Concludes",
-      "url": "https://techmoran.com/2026/11/23/qualcomm-awards-75000-to-african-livestock-ai-startup-qualikeeper-as-2026-accelerator-concludes/",
-      "summary": "Qualcomm has awarded a $75,000 equity-free grant to African agritech startup Qualikeeper Investments to expand StocKeeper, its AI-powered internet-of-things platform for monitoring livestock health, TechMoran reports. Qualikeeper won the 2026 Qualcomm for Good Social Impact Fund at the close of the fourth Make in Africa Startup Mentorship Program, beating nine other startups from nine African countries working on AI, edge computing and connected devices, and will also receive tailored technical assistance."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Entertainment | Country: Belize",
-      "source": "Black Enterprise",
-      "headline": "'The Honorable' Shyne Will Always 'Rock The Bells' And Rep Belize",
-      "url": "https://www.blackenterprise.com/shyne-barrow-rock-bells-belize-parliament-2/amp/",
-      "summary": "Grammy-nominated rapper and former Belizean opposition leader Moses 'Shyne' Barrow is preparing to perform at LL Cool J's Rock the Bells Festival on November 29 in Newark while laying the groundwork for a new album, a 2027 memoir and a 2030 return to Belize's Parliament, Black Enterprise reports. Barrow, the only hip-hop artist elected to a national congress-level parliament, told the magazine there is no difference between Shyne the performer and Moses the parliamentarian, and that he brings the same energy to the legislature."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Politics and Policy",
-      "source": "Reuters",
-      "headline": "Zambia opposition leader charged with attempting to overthrow government",
-      "url": "https://www.reuters.com/world/africa/zambia-opposition-leader-charged-with-attempting-overthrow-government-2026-11-23/",
-      "summary": "Zambian opposition leader Brian Mundubile and more than a dozen associates have been charged with trying to overthrow the government and committed to the High Court to stand trial for treason, according to a charge sheet read in court on Monday. Mundubile and his running mate Makebi Zulu, who say the August presidential election was rigged, are accused of plotting between April and August and of funding military training in Russia for five people; Mundubile says he is innocent and the charges are politically motivated, and the trial is expected early next year."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Health",
-      "source": "Reuters",
-      "headline": "Fields of graves: Hidden deaths reveal scale of Ebola disaster",
-      "url": "https://www.reuters.com/investigations/fields-graves-hidden-deaths-reveal-scale-ebola-disaster-2026-11-23/",
-      "summary": "A Reuters investigation using satellite imagery of cemeteries in Bunia, eastern Congo, estimates the Ebola outbreak's true toll is far above official figures: by early November the city's excess deaths topped 1,000, more than 50 percent higher than the official Ebola tally of 707, in an outbreak that has infected more than 11,500 people and killed over 5,500 nationwide. Africa CDC's head of emergency response called the findings broadly plausible, while Congo's health ministry did not respond to requests for comment."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Business",
-      "source": "Reuters",
-      "headline": "Congo halts cobalt exports again to tackle oversupply, support prices, industry regulator says",
-      "url": "https://www.reuters.com/world/africa/congo-halts-cobalt-exports-again-tackle-oversupply-support-prices-industry-2026-11-23/",
-      "summary": "The Democratic Republic of Congo will suspend all cobalt exports from November 30 until further notice, its strategic minerals regulator ARECOMS said on Monday, in a second halt since April 2025 aimed at tackling oversupply, weak prices and rising inventories. The suspension covers industrial and artisanal production alike, and ARECOMS says the pause will be used to adjust its quota system, with a review four months after it takes effect and no automatic resumption."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Business",
-      "source": "Reuters",
-      "headline": "Coca-Cola HBC makes JSE debut as CCBA deal nears completion",
-      "url": "https://www.reuters.com/world/africa/coca-cola-hbc-makes-jse-debut-ccba-deal-nears-completion-2026-11-23/",
-      "summary": "Coca-Cola HBC shares began trading on the Johannesburg Stock Exchange on Monday in one of the largest inward listings in recent years, days before the bottler completes its acquisition of a 75 percent controlling stake in Coca-Cola Beverages Africa, the continent's largest Coca-Cola bottler. The Swiss-based company, already listed in London and Athens with a market value of about 341 billion rand, opened at 996 rand; after the deal closes on November 27 it will account for about two-thirds of Coca-Cola system volumes in Africa."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Sports",
-      "source": "Reuters",
-      "headline": "CAS to release Senegal Africa Cup of Nations title appeal decision on Tuesday",
-      "url": "https://www.reuters.com/sports/soccer/cas-release-senegal-africa-cup-nations-title-appeal-decision-tuesday-2026-11-23/",
-      "summary": "The Court of Arbitration for Sport will announce on Tuesday its decision on Senegal's appeal against being stripped of this year's Africa Cup of Nations title, the court said on Monday. Senegal beat hosts Morocco 1-0 after extra time in January's final but were later ruled to have forfeited the match by walking off the pitch in protest at a late penalty, with CAF awarding Morocco a 3-0 win; Senegal argue the referee's decision to complete the match was final."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Sports",
-      "source": "Reuters",
-      "headline": "Springboks make seven changes for Nations Championship final",
-      "url": "https://www.reuters.com/sports/springboks-make-seven-changes-nations-championship-final-2026-11-23/",
-      "summary": "South Africa have made seven changes and one positional swap for Sunday's Nations Championship final against France at Twickenham, with DR Congo-born loose-forward Emmanuel Tshituka in line for a debut off the bench. Sacha Feinberg-Mngomezulu moves to fullback for the injured Damian Willemse, Manie Libbok starts at flyhalf and captain Siya Kolisi again leads the back row; France beat the Springboks 21-19 in Paris earlier this month."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Sports",
-      "source": "Reuters",
-      "headline": "South Africans Marx, Nche shortlisted for world player of the year award",
-      "url": "https://www.reuters.com/world/africa/south-africans-marx-nche-shortlisted-world-player-year-award-2026-11-23/",
-      "summary": "Springboks hooker Malcolm Marx, last year's winner, and prop Ox Nche have been named on the four-man shortlist for World Rugby's men's player of the year award, World Rugby said on Monday, with Nche bidding to become the first prop to win it. France winger Louis Bielle-Biarrey and New Zealand centre Jordie Barrett complete the list, South Africa's Paul de Villiers is shortlisted for breakthrough player of the year, and the winners will be announced during this weekend's Nations Championship Finals at Twickenham."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Money",
-      "source": "Reuters",
-      "headline": "South African rand gains as commodity prices rise and dollar weakens",
-      "url": "https://www.reuters.com/world/africa/south-african-rand-gains-commodity-prices-rise-dollar-weakens-2026-11-23/",
-      "summary": "The South African rand strengthened about 0.9 percent on Monday to trade at 17.4325 against the dollar, helped by firmer commodity prices, with gold recovering from a 14-month low and platinum up 1.2 percent, and by a softer dollar. South Africa's benchmark 2035 government bond also firmed, its yield falling 7.5 basis points to 8.63 percent, as traders looked ahead to U.S. inflation data on Wednesday."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-23",
-      "category": "Technology",
-      "source": "TechMoran",
-      "headline": "Launch Africa Leads $500,000 into AI Commerce Startup Khaime",
-      "url": "https://techmoran.com/2026/11/23/launch-africa-leads-500000-investment-in-ai-commerce-startup-khaime/",
-      "summary": "Launch Africa Ventures has led a $500,000 pre-seed investment in Khaime, an AI commerce startup founded by Gabriel Olokunwolu that lets merchants build AI-generated online stores, take payments in more than 120 currencies and automate customer conversations across WhatsApp, Instagram and Messenger. Khaime says it has attracted more than 5,000 merchants and that its AI sales assistant recovered 32.3 percent of abandoned carts in October; the startup has also been selected for the Visa Africa FinTech Accelerator."
     }
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
