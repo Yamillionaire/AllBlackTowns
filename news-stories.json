@@ -4,6 +4,150 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-27",
+      "category": "Education",
+      "source": "The Black Observer",
+      "headline": "Kentucky shorted Kentucky State by $172 million. Then it took over the finances, and the HBCU is off probation.",
+      "url": "https://theblackobserver.com/kentucky-shorted-kentucky-state-by-172-million-then-it-took-over-the-finances-and-the-hbcu-is-off-probation/",
+      "summary": "Kentucky State University, the state's only public HBCU, has been cleared of accreditation sanctions after a year on probation. The clearance follows a state law that declared a financial emergency at the school after federal findings that Kentucky underfunded it by more than $172 million over three decades, a law students and alumni are still challenging in court."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-27",
+      "category": "Culture and Arts",
+      "source": "Genius Eye News",
+      "headline": "Philadelphia's African American Museum marks 50 years with rare artworks",
+      "url": "https://geniuseyenews.com/story/philadelphias-african-american-museum-marks-50-years-with-rare-artwork-hyu7",
+      "summary": "The African American Museum in Philadelphia is marking its 50th anniversary with an exhibition of art and artifacts not seen in decades, including Elizabeth Catlett's 1945 painting Pensive Portrait. Opened in 1976, it was the first African American museum funded by an American city."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-27",
+      "category": "Sports",
+      "source": "Heavy",
+      "headline": "NFL Punishes Steelers DL for What He Did vs Ravens",
+      "url": "https://heavy.com/sports/nfl/baltimore-ravens/nfl-fines-steelers-yahya-black-ravens/",
+      "summary": "The NFL fined Pittsburgh Steelers defensive lineman Yahya Black $6,111 for an illegal blindside block during the team's 13-13 tie with the Baltimore Ravens. Black had tipped a pass that led to an interception on the same play, and teammate Cam Heyward publicly questioned the penalty."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-27",
+      "category": "Sports",
+      "source": "Montgomery County Tribune",
+      "headline": "Samaje Perine runs for 137 yards as Bengals beat Colts 41-23",
+      "url": "https://montcotribune.com/article/samaje-perine-runs-for-137-yards-as-bengals-beat-colts-41-23/",
+      "summary": "Veteran running back Samaje Perine rushed for 137 yards and two touchdowns as the Cincinnati Bengals beat the Indianapolis Colts 41-23, giving Cincinnati its first 100 yard rushing performance of the season. Perine opened the scoring burst with a 58 yard run, the longest by a Bengals player since 2019."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Science",
+      "source": "SAnews",
+      "headline": "SA scientist elected to prestigious global measurement body",
+      "url": "https://www.sanews.gov.za/node/86510",
+      "summary": "Dr Jessie Pillay of South Africa's National Metrology Institute has been elected to the International Committee for Weights and Measures, the body that steers the global measurement system. He is the first Black South African elected to the committee and the only member of the newly elected committee from Africa."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Sports",
+      "source": "Ghana News Desk",
+      "headline": "Eighty-four chase Black Stars job as three names go forward",
+      "url": "https://ghana-news-desk.rhema28bwoy.workers.dev/articles/real-test-black-stars-coach-84-applicants-three",
+      "summary": "Eighty-four coaches applied for the vacant Ghana Black Stars head coach job, and a search committee has sent a final shortlist of three to the Ghana Football Association and the Sports Ministry. The post has been open since Carlos Queiroz left on October 1, and the new coach's first task is the remaining AFCON 2027 qualifiers in March."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Politics and Policy",
+      "source": "TT Gazette",
+      "headline": "'PROTECT OUR PEACE' - Jamaica urged to reaffirm Caribbean as safe zone amid US-Cuba tensions",
+      "url": "https://ttgazette.com/article/j97aew57ne1p7wgp7hyp7d3z598mwkvd",
+      "summary": "Jamaica's Opposition Leader Mark Golding has called on Prime Minister Andrew Holness to say whether the government has a plan to protect or evacuate Jamaicans in Cuba if US military action in the Caribbean escalates. Opposition foreign affairs spokesperson Donna Scott Mottley also urged Jamaica to commit to neither facilitating nor joining any military action against Cuba."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Environment",
+      "source": "World by Country",
+      "headline": "ISRA reports 3,407 hectares restored and more than 1,200 fruit trees planted in Senegal",
+      "url": "https://mundoporpais.com/en/noticia.php?id=5183",
+      "summary": "Senegal's Climate-Smart Villages project, coordinated by the national agricultural research institute ISRA, reports restoring 3,407 hectares across eight municipalities in Fatick, Kaolack and Kaffrine over three years. The project also planted more than 1,200 fruit trees for 280 women and introduced seven adapted grain varieties."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Environment",
+      "source": "NatureNews Africa",
+      "headline": "Climate Change Deepens Rights Crisis For Persons With Disabilities",
+      "url": "https://naturenews.africa/climate-change-deepens-rights-crisis-for-persons-with-disabilities/",
+      "summary": "The Ethiopian Human Rights Commission warns in a new explainer that climate change is deepening a rights crisis for persons with disabilities, who face added barriers to food, water, housing and safety during floods, droughts and heatwaves. The commission says climate action must be planned with disability inclusion and human rights at its center."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Money",
+      "source": "African Banking and Finance",
+      "headline": "Private Investors Provide Just 18% of Africa's Climate Finance as Gap Widens",
+      "url": "https://africanbankingandfinance.org/2026/12/27/private-investors-provide-just-18-of-africas-climate-finance-as-gap-widens/",
+      "summary": "Private investors provide just 18 percent of the climate finance Africa receives, against an estimated annual need of $190 billion, according to figures reported from Africa Sustainability Magazine. Adaptation funding is the sharpest gap, at $14.8 billion received in 2023 against at least $70 billion needed each year."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Obituaries",
+      "source": "ImNews Africa",
+      "headline": "South African journalist Russel Molefe dies at 57 after three-decade career",
+      "url": "https://imnews.imnet.online/news/2026/12/27/culture/south-african-journalist-russel-molefe-dies-at-57-after-three-decade-career",
+      "summary": "Veteran South African journalist Russel Molefe has died at 57 at Donald Fraser Hospital in Limpopo on Christmas Day. His three decade career included Sowetan, City Press, The New Age, IOL and News24, and he won the SAB Environmental Journalism Award in 1999 and 2001."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Community",
+      "source": "CNN",
+      "headline": "Several killed in crowd crush ahead of French rapper Tiakola's concert in Cameroon",
+      "url": "https://www.cnn.com/2026/12/27/africa/deadly-crowd-crush-tiakola-cameroon?cid=external-feeds_iluminar_meta",
+      "summary": "Several people were killed in a crowd crush outside the Ngoa-Ekelle Military Stadium in Yaounde as thousands of fans arrived for a concert by French rapper Tiakola. A forensic doctor at Yaounde Central Hospital said the hospital had received 11 bodies, while officials said an official toll was still to come."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Justice",
+      "source": "GROM Press",
+      "headline": "Federal inquiry urges intelligence agencies to share threat advice with Indigenous communities after Perth Invasion Day rally incident",
+      "url": "https://grom.press/en/read/federal-inquiry-urges-intelligence-agencies-to-share-threat-advice-with-indigenous-communities-after-perth-invasion-day-rally-incident-bb5ac5667ead/",
+      "summary": "An Australian parliamentary inquiry into racism, hate and violence against Aboriginal and Torres Strait Islander peoples has issued 34 recommendations, including that intelligence agencies share timely threat advice with First Nations communities before major events. The inquiry followed an incident at Perth's January 2026 Invasion Day rally, where an alleged explosive device landed among the crowd."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Politics and Policy",
+      "source": "Voice of Nigeria",
+      "headline": "Presidency Faults Obi's Leadership Failure Claims",
+      "url": "https://von.gov.ng/presidency-faults-obis-leadership-failure-claims/",
+      "summary": "Nigeria's Presidency has rejected presidential candidate Peter Obi's description of President Bola Tinubu's administration as a failure, pointing to a 57.1 percent dollar return on the stock market and 4.99 percent GDP growth in the third quarter of 2026. Spokesperson Bayo Onanuga made the response after Obi called a recent tragedy in Cross River State a failure of leadership."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Justice",
+      "source": "The Paper",
+      "headline": "Nyanga Police Investigate Triple Murder in Alleged Failed Hit Job",
+      "url": "https://thepaper.co.za/2026/12/27/nyanga-police-investigate-triple-murder-in-alleged-failed-hit-job/",
+      "summary": "Police in Nyanga, Cape Town are investigating the killing of three men in an informal dwelling in Butter Square, Zwelitsha, in the early hours of December 27. Officers say gunmen entered looking for a specific person and opened fire on the occupants when they could not find him; no arrests had been announced."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-27",
+      "category": "Culture and Arts",
+      "source": "Innovation Reader",
+      "headline": "Samba on the roof while they fit out the museum",
+      "url": "https://innovationreader.com/day/2026-12-27/terrace/",
+      "summary": "Rio de Janeiro's new Museum of Image and Sound in Copacabana is running a free rooftop concert series while its exhibitions are installed, with the group Samba du Black playing 1990s pagode on December 27. The terrace programme runs until January 31, ahead of the museum's full opening planned for 2027."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-26",
       "category": "Health",
       "source": "Mongevity",
@@ -73,6 +217,33 @@
       "headline": "(BPRW) FOR MARTIN LUTHER KING JR. DAY WEEKEND, OWN PREMIERES THE AWARD-WINNING DOCUMENTARY 'THE LORRAINE,' THE UNTOLD STORY OF THE BLACK-OWNED MOTEL WHERE DR. KING SPENT HIS FINAL DAYS",
       "url": "https://www.blackprwire.com/press-releases/bprw-for-martin-luther-king-jr-day-weekend-own-premieres-the-award-winning-documentary-the-lorraine-the-untold-story-of-the-black-owned-motel-where-dr-king-spent-his-final-days",
       "summary": "OWN will premiere The Lorraine on January 16, a documentary by Sam Pollard about Walter and Loree Bailey and their Black owned Lorraine Motel in Memphis, a Jim Crow era safe haven for Black travelers and musicians."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-26",
+      "category": "Health",
+      "source": "Madison Current",
+      "headline": "Grant backs research on Black residents' well-being in Madison",
+      "url": "https://madison.badgercurrent.com/article/grant-backs-research-on-black-residents-well-being-in-madison-r810wr",
+      "summary": "The Center for Black Excellence and Culture in Madison, Wisconsin has secured a $247,000 Dana Foundation grant to study the well-being of Black residents, in partnership with the University of Wisconsin-Madison's Center for Healthy Minds. The project will engage about 300 residents on the health effects of racial battle fatigue."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-26",
+      "category": "Community",
+      "source": "TMJ4",
+      "headline": "'This connects us': Milwaukee community celebrates start of Kwanzaa",
+      "url": "https://www.tmj4.com/news/local-news/county-reporting/milwaukee-county/this-connects-us-milwaukee-community-celebrates-kwanzaa-through-music-culture-and-unity",
+      "summary": "More than 100 people gathered at the Wisconsin Black Historical Society for Milwaukee's 39th Kwanzaa opening celebration, with drumming, dancing and teaching on the seven principles. Milwaukee was the second city in the country to hold a Kwanzaa celebration, in 1967."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-26",
+      "category": "Community",
+      "source": "Unheard Voices Magazine",
+      "headline": "Philadelphia Concrete Cowboyz seek support after 8 horses die",
+      "url": "https://unheardvoicesmag.com/2026/12/26/black-owned-riding-club-philadelphia-concrete-cowboyz-seeks-support/",
+      "summary": "Philadelphia's Concrete Cowboyz Saddle Club, a Black owned riding club that teaches youth horsemanship under the motto Guns Down, Saddle Up, is seeking support after eight of its horses died in a suspected feed contamination incident. A fundraiser has raised more than $8,000 toward an $18,000 goal as the state SPCA investigates."
     },
     {
       "tab": "international",
@@ -192,6 +363,24 @@
       "summary": "A 45 year old Aboriginal man died during an arrest at Mile End in Adelaide after being handcuffed and becoming unresponsive, South Australia Police said on December 26. The death is being treated as a death in custody and will be subject to a Police Commissioner inquiry and a Major Crime investigation for the Coroner."
     },
     {
+      "tab": "international",
+      "date": "2026-12-26",
+      "category": "Justice",
+      "source": "75 News",
+      "headline": "Trial Begins for Three French Policemen Accused of Brutal Beating of Black Music Producer",
+      "url": "https://75news.com/trial-begins-for-three-french-policemen-accused-of-brutal-beating-of-black-music-producer/",
+      "summary": "Three French police officers have gone on trial over the 2020 beating of Black music producer Michel Zecler outside his Paris studio, an attack caught on security cameras that contradicted the officers' own report. The officers face charges including group violence and forgery and up to 15 years in prison if convicted."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-26",
+      "category": "Culture and Arts",
+      "source": "Sound Dept Magazine",
+      "headline": "Angélique Kidjo returns to Cotonou for WeLovEya",
+      "url": "https://sounddeptmagazine.com/story/angelique-kidjo-weloveya-cotonou-homecoming",
+      "summary": "Beninese singer Angélique Kidjo returned to Cotonou for the fifth WeLovEya festival at Place de l'Amazone, on a bill with Nigeria's Olamide, Aya Nakamura, Rick Ross and Beninese artists. She arrived days after releasing MORE HOPE!!, a deluxe edition of her album HOPE!! with six added recordings."
+    },
+    {
       "tab": "america",
       "date": "2026-12-25",
       "category": "Politics and Policy",
@@ -271,6 +460,15 @@
       "headline": "Honoring builders, mentors, and trailblazers this Christmas",
       "url": "https://rickeysmileymorningshow.com/3951520/what-we-need-to-know-this-christmas/",
       "summary": "Sybil Wilkes' December 25 segment honored Dallas museum founder Harry Robinson Jr., Atlanta entrepreneur Ian Elmore Moore teaching young Black men business skills, and Kwanzaa beginning December 26. Dallas has named Harry Robinson Jr. Way through Fair Park near the African American Museum of Dallas, which Robinson founded and led for 50 years."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-25",
+      "category": "Money",
+      "source": "BFN",
+      "headline": "Black Philadelphians are buying homes at a high rate. Pay still trails by about $20,000",
+      "url": "https://itsbfn.com/news/urban-league-state-of-black-greater-philadelphia-2026",
+      "summary": "The Urban League of Greater Philadelphia's first State of Black Greater Philadelphia report in nearly 20 years finds Black homeownership reached 46.1 percent in 2024, the second highest rate among the 50 largest US cities. The same report finds the median Black worker in the metro area earns more than $20,000 a year less than the median white worker."
     },
     {
       "tab": "international",
@@ -6769,90 +6967,9 @@
       "headline": "Obado to Appeal 25-Year Jail Term, Lawyers Cite Impact on Sharon Otieno’s Family",
       "url": "https://capitalfm.africa/obado-to-appeal-25-year-jail-term-lawyers-cite-impact-on-sharon-otienos-family/",
       "summary": "Former Migori Governor Okoth Obado's lawyers say they will appeal his 25-year prison sentence for the murder of Rongo University student Sharon Otieno, calling the punishment unfair and disproportionate, Capital FM reports from Nairobi. Obado and his former personal assistant Michael Juma Oyamo each received 25 years on November 27, while former county clerk Caspal Ojwang Obiero received 18 years; the court described Obado as the principal architect of the 2018 killing of Otieno, who was 26 and seven months pregnant."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-26",
-      "category": "Entertainment",
-      "source": "Consequence",
-      "headline": "Wu-Tang Clan Bring Da Ruckus for NFL Thanksgiving Day Halftime Show",
-      "url": "https://consequence.net/2026/11/wu-tang-clan-nfl-thanksgiving-show/",
-      "summary": "Wu-Tang Clan headlined the Detroit Lions' Thanksgiving halftime show against the Chicago Bears, performing classics including 'Triumph,' 'Protect Ya Neck,' 'C.R.E.A.M.' and 'Method Man' with Red Hot Chili Peppers drummer Chad Smith on drums and ODB's son Young Dirty Bastard trading verses, Consequence reports. The booking, curated by Eminem and Paul Rosenberg under their multi-year partnership with the Lions, came less than two weeks after the Staten Island group's induction into the Rock and Roll Hall of Fame."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-26",
-      "category": "Sports",
-      "source": "Reuters",
-      "headline": "NBA roundup: LeBron James' triple-double helps 76ers end Heat's win streak",
-      "url": "https://www.reuters.com/sports/nba-roundup-lebron-james-triple-double-helps-76ers-end-heats-win-streak--flm-2026-11-26/",
-      "summary": "LeBron James recorded his first triple-double as a Philadelphia 76er, with 25 points, 12 assists and 10 rebounds, as the 76ers beat the visiting Miami Heat 111-104 on Wednesday to snap Miami's seven-game winning streak, Reuters reports. Tyrese Maxey added 30 points for Philadelphia while Giannis Antetokounmpo had 32 points and 14 rebounds for Miami; elsewhere in NBA Cup play, the Knicks beat the Cavaliers 121-102 for a sixth straight win, the Grizzlies beat the Clippers 115-97, and the Warriors beat the Kings 129-110 behind De'Anthony Melton's 24 points, all from three-point range."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-26",
-      "category": "Community",
-      "source": "ECOWAS",
-      "headline": "ECOWAS and IOM Receive About 200 Stranded ECOWAS Citizens Returning from Libya",
-      "url": "https://www.ecowas.int/ecowas-and-iom-receive-about-200-stranded-ecowas-citizens-returning-from-libya/",
-      "summary": "ECOWAS and the International Organization for Migration received about 200 stranded ECOWAS citizens returning voluntarily from Libya at Lagos on November 24, in the first return flight under directives from ECOWAS heads of state on citizens stranded in North Africa, ECOWAS reports. The EU-funded return includes reception, counselling and onward transport, and ECOWAS and IOM are advancing a proposed $1 million reintegration initiative for 600 returnees in Nigeria, Ghana and Ivory Coast."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-26",
-      "category": "Technology",
-      "source": "TechCabal",
-      "headline": "Zuku wins back customers, but losses continue under Axian",
-      "url": "https://techcabal.com/2026/11/26/zuku-wins-back-customers-under-axian/",
-      "summary": "Kenyan home internet provider Zuku is winning back subscribers with cheaper packages and faster speeds, but its parent Wananchi Group is still losing money a year after Axian Telecom acquired it, TechCabal reports. Wananchi posted a $2 million third-quarter loss on revenue of $11.5 million and has accumulated $8.1 million in losses since January, even as Zuku's fixed-internet subscriptions grew 10.4 percent in the first half of 2026 after it doubled speeds and cut prices."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-26",
-      "category": "Technology",
-      "source": "TechCabal",
-      "headline": "Kenya drops FlexPay criminal case in $240,000 Naivas dispute",
-      "url": "https://techcabal.com/2026/11/26/naivas-drops-criminal-case-on-flexpay/",
-      "summary": "Kenyan prosecutors have dropped criminal charges against four FlexPay executives over KES 31.2 million ($240,000) claimed by supermarket chain Naivas, finding the dispute civil in nature and advising Naivas to pursue the money in civil court, TechCabal reports. The decision ends months of investigation after the collapse of a five-year partnership through which the fintech processed more than KES 3 billion in customer transactions for Kenya's largest supermarket chain; neither ruling settled the companies' competing financial claims."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-26",
-      "category": "Politics and Policy",
-      "source": "S24 Television",
-      "headline": "Tinubu Vows To Rescue 78 Kidnapped Borno Schoolchildren",
-      "url": "https://s24television.com/tinubu-vows-to-rescue-78-kidnapped-borno-schoolchildren/",
-      "summary": "President Bola Tinubu has pledged at an APC rally in Maiduguri to rescue the 78 schoolchildren abducted by insurgents in Askira-Uba, Borno State, six months ago, S24 Television reports, sourcing Daily Trust. Forty-two children were taken from Mussa on May 15 and 36 from Lassa on June 29; parents, who have protested for months, told reporters they are tired of promises without visible rescue efforts, while Tinubu praised the armed forces and urged insurgents to surrender."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-26",
-      "category": "Sports",
-      "source": "African Football",
-      "headline": "Orlando Pirates begin Champions League group stage against 22-time Tanzanian champions Simba",
-      "url": "https://african.football/orlando-pirates-begin-champions-league-group-stage-against-22-time-tanzanian-champions-simba/",
-      "summary": "Orlando Pirates open their 2026/27 CAF Champions League group-stage campaign against Simba SC in Dar es Salaam on Sunday, in front of a potential 60,000 crowd at Benjamin Mkapa Stadium, African Football reports. Pirates, who lead South Africa's Betway Premiership with 28 points from 10 matches and reached the group stage without conceding in qualifying, are in Group C with Simba, Morocco's RS Berkane and Cameroon's Colombe Sportive; VAR will be used in the group stage."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-26",
-      "category": "Education",
-      "source": "GhanaGuardian",
-      "headline": "NPP says gifted-pupil exemption was added ‘after public outcry’ over BECE ban",
-      "url": "https://ghanaguardian.com/npp-says-gifted-pupil-exemption-was-added-after-public-outcry-over-bece-ban/",
-      "summary": "Ghana's opposition NPP says the exemption for exceptionally gifted pupils in the government's two-year ban on early BECE candidates was added only after public outcry, GhanaGuardian reports. Education Minister Haruna Iddrisu announced on November 23 that JHS 1 and JHS 2 pupils who sit the Basic Education Certificate Examination early would be barred for two years; NPP education committee co-chair Dr Prince Hamid Armah, speaking on Joy FM on November 26, called the gifted-pupil provision an afterthought and urged withdrawal of the ban."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-26",
-      "category": "Justice",
-      "source": "Reuters",
-      "headline": "Kenya breached constitution by allowing US-backed Ebola quarantine site, court says",
-      "url": "https://wtbx.com/2026/11/26/kenya-breached-constitution-in-building-us-backed-ebola-quarantine-site-court-says/",
-      "summary": "A Kenyan High Court ruled on Thursday that the government breached parts of the constitution by allowing construction of a U.S.-backed Ebola quarantine facility at Laikipia Air Base without public participation, Reuters reports. Judge Patricia Nyaundi said residents of Laikipia County had been denied a meaningful opportunity to know about or question the 50-bed facility, and the court ordered further work stopped until the government discloses details of its agreement with the United States; the project had sparked protests in which two young people died, and Kenya has reported no new Ebola case since October 19."
     }
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
