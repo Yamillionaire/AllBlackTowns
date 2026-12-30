@@ -266,3 +266,13 @@ a.town-card{display:block;text-decoration:none;color:inherit;cursor:pointer}
 .abt-build-card .abt-build-status{min-height:1.2em;margin:10px 0 0;font-size:.95rem}
 .abt-build-card .abt-build-note{margin:8px 0 0;font-size:.88rem;opacity:.75}
 @media (max-width:560px){.abt-build-card{padding:16px 18px}.abt-build-form button{width:100%}}
+
+/* Donate page amount slots */
+.donate-amounts { display: flex; flex-wrap: wrap; gap: 12px; }
+.donate-amt {
+  display: inline-block; padding: 12px 26px; border-radius: 999px;
+  border: 1px solid var(--gold); color: var(--gold-soft);
+  font-weight: 600; letter-spacing: 0.04em; background: var(--ink-soft);
+  text-decoration: none;
+}
+a.donate-amt:hover { border-color: var(--gold-soft); }
