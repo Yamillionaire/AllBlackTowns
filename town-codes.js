@@ -119,6 +119,10 @@ window.ABT_TOWN_CODES = {
       "code": "BUXTON-CHAPEL-11",
       "name": "Buxton, Iowa"
     },
+    "cainhoy-south-carolina": {
+      "code": "CAINHOY-WANDO-11",
+      "name": "Cainhoy, South Carolina"
+    },
     "cascades-florida": {
       "code": "CASCADES-CLOVER-11",
       "name": "Cascades, Florida"
