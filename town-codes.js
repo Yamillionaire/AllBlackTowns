@@ -275,6 +275,10 @@ window.ABT_TOWN_CODES = {
       "code": "KOWALIGA-MILL-11",
       "name": "Kowaliga, Alabama"
     },
+    "land-of-the-blacks-new-york": {
+      "code": "LANDBLACKS-WALL-11",
+      "name": "Land of the Blacks, New York"
+    },
     "langston-city-oklahoma": {
       "code": "LANGSTONCITY-MORNING-11",
       "name": "Langston City, Oklahoma"
