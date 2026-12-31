@@ -4,6 +4,96 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2026-12-31",
+      "category": "Politics and Policy",
+      "source": "Clarion Ledger",
+      "headline": "Scott Colom wants GOP candidates to face voters",
+      "url": "https://www.clarionledger.com/story/news/politics/2026/12/31/senator-elect-scott-colom-demands-gop-town-halls/93426913007/",
+      "summary": "Senator-elect Scott Colom, the first Black U.S. Senator elected from Mississippi since Reconstruction, told a December 30 meet-and-greet at Anderson United Methodist Church in Jackson that Republican governor candidates should hold town halls in Jackson. About 1,000 people attended the send-off ahead of his January 3 swearing-in."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Health",
+      "source": "FactsLane",
+      "headline": "AACR report links residential segregation and neighborhood disadvantage to cancer risks and outcomes",
+      "url": "https://factslane.com/newsfeed/108709",
+      "summary": "A 2026 American Association for Cancer Research report links residential segregation and neighborhood disadvantage to cancer risk and survival. It cites lower five-year survival in historically redlined Seattle and Tacoma neighborhoods."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Education",
+      "source": "RocketNews",
+      "headline": "Black New Orleans students 50 times more likely to face public school closures, lawsuit claims",
+      "url": "https://rocketnews.com/2026/12/black-new-orleans-students-50-times-more-likely-to-face-public-school-closures-lawsuit-claims-6/",
+      "summary": "A federal civil rights lawsuit alleges New Orleans disproportionately closed schools serving Black and Hispanic students, with Black students 50 times more likely than white students to experience a closure. The suit was reported December 31, drawing on Guardian reporting."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Culture and Arts",
+      "source": "MadameNoire",
+      "headline": "Trailblazing Art Curator Thelma Golden To Step Down",
+      "url": "https://madamenoire.com/1699137/thelma-golden-studio-museum-harlem-exit-2027/",
+      "summary": "Studio Museum in Harlem Director and Chief Curator Thelma Golden will step down in late 2027 after about two decades leading the institution, and will stay on until a successor is hired. The board has formed a search committee for the transition."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Community",
+      "source": "The Bay State Banner",
+      "headline": "Rooted and rising: Black Boston's defining Moments of 2026",
+      "url": "https://capitalcitywedding.com/baystatebanner/story/8884124/rooted-and-rising-black-bostons-defining-moments-of-2026",
+      "summary": "The Bay State Banner year-end review of Black Boston covers the Black Economic Council of Massachusetts marking 10 years and raising $13 million to support about 700 Black businesses, a doubled life-expectancy gap for Black residents, and Boston Black Male Equity Study."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Money",
+      "source": "EIN Presswire",
+      "headline": "Mentored by a Buffett, Dr. Robin R. Davis Shows Families How to Build Wealth That Outlives Them",
+      "url": "https://www.einpresswire.com/article-print/965762053/mentored-by-a-buffett-dr-robin-r-davis-shows-families-how-to-build-wealth-that-outlives-them",
+      "summary": "Virginia Union University business dean Dr. Robin R. Davis, founder of Destini Enterprises, released Next Gen: Strategies for Building Wealth, using ten true stories to teach credit, saving, investing and passing wealth to the next generation. The book is dedicated to her mentor Doris Buffett."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Obituaries",
+      "source": "Just Jared",
+      "headline": "John Legend Reveals His Father Died, 6 Months After Wife Chrissy Teigen's Dad Passed",
+      "url": "https://www.justjared.com/2026/12/31/john-legend-reveals-his-father-died-6-months-after-wife-chrissy-teigens-dad-passed/",
+      "summary": "John Legend announced on Instagram on December 30 that his father, Ronald Lamar Stephens, died at 77, and wrote a tribute crediting him with teaching character as a homeschooling parent and single father. Legend said cancer took his father vitality in his final weeks. The death was also theGrio lead story on December 31."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-31",
+      "category": "Politics and Policy",
+      "source": "Today News Africa",
+      "headline": "Trump Removes South Africa and Rwanda From AGOA as the Program Runs to 2028 for the Rest",
+      "url": "https://todaynewsafrica.com/story/trump-removes-south-africa-rwanda-agoa-program-runs-2028-rest",
+      "summary": "President Trump signed a proclamation on December 30 removing South Africa and Rwanda as AGOA beneficiaries effective January 1, 2027. Remaining beneficiaries keep duty-free access to the U.S. market through December 31, 2028."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-31",
+      "category": "Technology",
+      "source": "TechCabal",
+      "headline": "PITCH TO POSSIBILITY: INSIDE BITOSHI'S INVESTMENT IN AFRICAN TECH ENTREPRENEURS",
+      "url": "https://techcabal.com/2026/12/31/pitch-to-possibility-inside-bitoshis-investment-in-african-tech-entrepreneurs/",
+      "summary": "After Tech Cirvee Fest 3.0, Bitoshi gave seed funding to four emerging African tech entrepreneurs behind SAAIM, a mobile fasting companion, and ApplyLater, an AI-powered application workspace. The story frames the funding as closing the gap between a promising pitch and the resources needed to build a real product."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-31",
+      "category": "Environment",
+      "source": "Jonobarta",
+      "headline": "Kinshasa flood death toll rises to 123 as 8 remain missing",
+      "url": "https://jonobarta.com/kinshasa-flood-death-toll-rises-to-123-as-8-remain-missing/",
+      "summary": "The Democratic Republic of Congo government raised the Kinshasa flood death toll to 123, with eight people still missing, after two waves of torrential rain before Christmas burst the Ndjili, Funa and Lukunga rivers."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-30",
       "category": "Politics and Policy",
       "source": "National Urban League",
@@ -165,6 +255,159 @@
       "summary": "Harlem born Sammy Burwell, known as DJ Sammy B, cofounder of the Jungle Brothers, has died at 59, with no cause disclosed. He helped form the Native Tongues collective with Mike Gee and Afrika Baby Bam and pioneered fusions of hip hop with jazz, funk and house."
     },
     {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Politics and Policy",
+      "source": "Black America Web",
+      "headline": "What We Need to Know: Cuba, the Black Women Who Powered the Midterms, and a Memphis Legacy",
+      "url": "https://blackamericaweb.com/2026/12/30/cuba-black-women-who-powered-the-midterms-and-a-memphis-legacy/",
+      "summary": "Sybil Wilkes briefing reports House Democrats plan a war powers resolution to bar further U.S. military action against Cuba, and cites NBC exit polling showing 93 percent of Black women voted Democratic in the 2026 midterms. The briefing also covers a Memphis judge freeing a man after nearly 20 years of wrongful imprisonment."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Business",
+      "source": "Black Enterprise",
+      "headline": "Uncle Nearest Fraud Charges Shock Hollywood, Investors, And Black Business Leaders",
+      "url": "https://www.blackenterprise.com/uncle-nearest-fraud-charges-hollywood-investors-black-business/",
+      "summary": "Black Enterprise reports how the $250 million federal fraud case against Uncle Nearest founders Fawn and Keith Weaver is reverberating across Hollywood and the Black business community. Prosecutors allege inflated revenue and fraudulent financial statements, the SEC filed a separate civil complaint, and former CFO Michael Senzaki has pleaded guilty and is cooperating."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Business",
+      "source": "AfroTech",
+      "headline": "Is Magic Johnson Planning To Expand His Team Ownership Portfolio With An NBA Franchise?",
+      "url": "https://afrotech.com/is-magic-johnson-planning-to-expand-team-ownership-portfolio-with-nba-franchise",
+      "summary": "AfroTech examines a Sportico report linking Magic Johnson to a possible Seattle NBA expansion stake, with the franchise estimated at more than $7 billion. Johnson and his company denied involvement in that bid, and he already holds stakes in five teams across other leagues."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Technology",
+      "source": "Black Enterprise",
+      "headline": "The New York Times Reverses Photoshop Ban After Adobe Introduces AI Off Switch For Photographers",
+      "url": "https://www.blackenterprise.com/new-york-times-reverses-photoshop-ban-adobe-ai-off-switch-photographers/",
+      "summary": "The New York Times is letting freelance photographers use the latest Photoshop again after Adobe added controls to disable all generative AI features in Photoshop and Lightroom. The reversal follows a November ban driven by concerns that AI editing tools could undermine photojournalism credibility."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Science",
+      "source": "HBCU News",
+      "headline": "Grambling State and SUSLA Sign Deal Sending Associate Grads Straight Into Chemistry Degrees as Juniors",
+      "url": "https://hbcunews.com/2026/12/30/grambling-state-and-susla-sign-deal-sending-associate-grads-straight-into-chemistry-degrees-as-juniors/",
+      "summary": "Grambling State and Southern University at Shreveport signed an agreement allowing eligible SUSLA associate graduates to transfer 60 credits into Grambling Bachelor of Science in Chemistry program as juniors. The deal creates a direct pipeline into chemistry degrees for students at the Shreveport HBCU."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Health",
+      "source": "Urban Journal News",
+      "headline": "Cutting Medicare 'Star Ratings' could worsen cancer outcomes for African Americans",
+      "url": "https://urbanjournalnews.com/2026/12/30/cutting-medicare-star-ratings-could-worsen-cancer-outcomes-for-african-americans/",
+      "summary": "CMS has proposed cutting Medicare Advantage Star Ratings to 15 measures by 2028, removing breast and colorectal cancer screening measures. The article warns this could widen existing cancer disparities for Black patients, who already face higher cancer death rates."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Education",
+      "source": "Black Engineer",
+      "headline": "HBCU student secures federal job offer before graduating",
+      "url": "https://www.blackengineer.com/api/amp/news-2/hbcu-standout-lands-federal-job-offer-before-graduation/",
+      "summary": "Alabama A and M University graduate Bobby Maxena, who earned a computer science degree with a cybersecurity concentration at Fall 2026 Commencement, received a federal government job offer before graduating. The offer caps a standout run at the Huntsville HBCU."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Culture and Arts",
+      "source": "ESSENCE",
+      "headline": "WILLOW Partners With The Whitney To Celebrate The Art Of Minnie Evans",
+      "url": "https://www.essence.com/culture/willow-whitney-museum-of-art/",
+      "summary": "WILLOW curated a 15-track playlist to accompany the Whitney exhibition The Lost World: The Art of Minnie Evans, drawing on Erykah Badu, Meshell Ndegeocello and others. The show, on view through January 10, 2027, presents Evans works created between 1935 and 1981."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Entertainment",
+      "source": "Baller Alert",
+      "headline": "Kountry Wayne Claims He Outearns Joe Budden's Podcast",
+      "url": "https://balleralert.com/kountry-wayne-joe-budden-podcast-earnings/",
+      "summary": "Comedian Kountry Wayne fired back on December 30 at Joe Budden Podcast commentary about his spending, claiming he makes more each year than Budden entire podcast. Baller Alert notes Forbes had estimated Budden podcast business at $20 million pretax for June 2025 to June 2026."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Sports",
+      "source": "Baller Alert",
+      "headline": "LeBron James and Tiger Woods: Same Birthday, Billionaire Status",
+      "url": "https://balleralert.com/lebron-james-tiger-woods-birthday-billion-dollar-fortune/",
+      "summary": "LeBron James, turning 42, and Tiger Woods, turning 51, share a December 30 birthday and, per Forbes estimates cited in the piece, a combined net worth of $2.9 billion. Both became Forbes-recognized billionaires while still active in June 2022."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Sports",
+      "source": "Baller Alert",
+      "headline": "Richard Sherman Explains Viral Childhood Judge Judy Clip",
+      "url": "https://balleralert.com/richard-sherman-judge-judy-childhood/",
+      "summary": "On his December 30 podcast, Richard Sherman explained his viral childhood Judge Judy appearance stemmed from his mother suing a youth football league that had kicked him and his siblings out. The same week, the Pro Football Hall of Fame named Sherman one of 13 player finalists for its Class of 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "History and Heritage",
+      "source": "Louisville Courier Journal",
+      "headline": "Federal investigators closed Alberta Jones' murder case. Louisville hasn't",
+      "url": "https://www.courier-journal.com/story/news/local/2026/12/30/alberta-jones-murder-what-happened-louisville-ky/92061619007/",
+      "summary": "The Courier Journal reports the federal civil rights investigation into the 1965 murder of Alberta O. Jones, Louisville first Black woman prosecutor and Muhammad Ali first attorney, closed in 2023, while Louisville Metro Police say their cold case remains open. Jones public profile rose in 2026 with a statue outside the Hall of Justice."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Justice",
+      "source": "USA TODAY",
+      "headline": "'Profound injustice': An exonerated man's astonishing true story",
+      "url": "https://www.usatoday.com/story/news/crime/2026/12/30/andrew-hayes-exoneration-danny-harris-memphis-judge-bailey/93355375007/",
+      "summary": "Andrew Hayes was freed December 18 after nearly 20 years in a Tennessee prison for a Memphis murder he did not commit, after a long interrogation produced a false confession. USA TODAY details how the victim own son helped obtain a recorded admission from another suspect, and Hayes spent Christmas with his family."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Justice",
+      "source": "ClassifiedBlack News",
+      "headline": "BREAKING: Two Men Killed, Two Wounded in East Baltimore Shooting Near Patterson Park; Two in Custody, Three Guns Recovered",
+      "url": "https://classifiedblacknews.com/2026/12/30/breaking-two-men-killed-two-wounded-in-east-baltimore-shooting-near-patterson-park-two-in-custody-three-guns-recovered/",
+      "summary": "Two men were killed and two people wounded in a targeted shooting on December 30 in the 2200 block of East North Avenue near Patterson Park in Baltimore, police said. Two suspects were taken into custody after a vehicle stop with three guns recovered, and one more suspect was still sought that night."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Travel",
+      "source": "ESSENCE",
+      "headline": "Meet The Nonprofit Founder Using Global Travel To Develop Young Black And Brown Leaders",
+      "url": "https://www.essence.com/lifestyle/travel/nonprofit-founder-using-global-travel-to-develop-black-and-brown-leaders/",
+      "summary": "Karmia Berry founded I AM C.U.L.T.U.R.E.D. in 2017 to give New York City Black and Brown high school students leadership development through travel and mentorship. Its trips have included Ghana, South Africa and Brazil, with the Ghana Homecoming described as a cornerstone experience."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Obituaries",
+      "source": "Black Enterprise",
+      "headline": "Don Coleman, Former NFL Linebacker Who Built A Multicultural Advertising Empire, Dies At 74",
+      "url": "https://www.blackenterprise.com/don-coleman-former-nfl-linebacker-multicultural-advertising-dies/",
+      "summary": "Former NFL linebacker Don Coleman, founder of GlobalHue and one of the largest Black-owned advertising agencies in the United States, died December 24 in West Tennessee at 74, his family confirmed. No cause was publicly disclosed."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-30",
+      "category": "Obituaries",
+      "source": "ClutchPoints",
+      "headline": "Falcons news: Former DE Jonathan Massaquoi dies at 38",
+      "url": "https://clutchpoints.com/nfl/atlanta-falcons/falcons-news-jonathan-massaquoi-dies-38",
+      "summary": "Former Atlanta Falcons defensive end Jonathan Massaquoi, a Liberian-born Troy standout drafted in 2012 who played 39 games for Atlanta from 2012 to 2014, has died at 38. The Falcons confirmed the news December 29; no cause or funeral arrangements were disclosed."
+    },
+    {
       "tab": "international",
       "date": "2026-12-30",
       "category": "Science",
@@ -208,6 +451,42 @@
       "headline": "Chelsea's first ever black player Paul Canoville is critically ill in hospital",
       "url": "https://m.allfootballapp.com/news/EPL/Chelseas-first-ever-black-player-Paul-Canoville-is-critically-ill-in-hospital/2546720",
       "summary": "Paul Canoville, who in 1982 became the first Black player in Chelsea men first team, is critically ill in hospital after complications from emergency surgery, his foundation said. Chelsea and the PFA offered support to his family."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-30",
+      "category": "Politics and Policy",
+      "source": "Today News Africa",
+      "headline": "Nigeria Extends Voter Card Collection to January 7 as ECOWAS Observers Deploy",
+      "url": "https://todaynewsafrica.com/story/nigeria-extends-voter-card-collection-january-7-ecowas-observers-deploy",
+      "summary": "Nigeria electoral commission INEC extended Permanent Voter Card collection to January 7, 2027 after stakeholder appeals, ahead of the January 16, 2027 elections. A 20 member ECOWAS long-term observation mission is deployed, ahead of a 130 member mission."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-30",
+      "category": "Business",
+      "source": "ESG News",
+      "headline": "Black Entrepreneurship Program Puts $16.1M Into 11 Groups",
+      "url": "https://esgnews.com/black-entrepreneurship-program-ontario-feddev/",
+      "summary": "Canada, through FedDev Ontario, is putting Black Entrepreneurship Program Ecosystem Fund money into 11 organizations supporting Black entrepreneurs in southern Ontario, including the Federation of Black Canadians and Pitch Better Inc. The funding supports Black-led business organizations across the region."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-30",
+      "category": "Health",
+      "source": "Sardaana Health",
+      "headline": "UK study finds Black and Asian women less likely to have a baby after IVF",
+      "url": "https://www.sardaana.org/en/health/2026-12-30-uk-ivf-study-lower-live-birth-rates-black-asian-women/",
+      "summary": "An Imperial College London study of about 360,000 HFEA IVF cycles found Black women had 48 percent lower odds and Asian women 28 percent lower odds of a live birth after embryo transfer than white women. The gap persisted after adjusting for age, BMI, socioeconomic status and number of embryos transferred."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-30",
+      "category": "Obituaries",
+      "source": "The Q Gentleman",
+      "headline": "Santos Goalkeeper Diogenes Vinicius and His 11-Month-Old Son Among Four Killed in Boating Accident in Brazil",
+      "url": "https://www.theqgentleman.com/post/2026-12-santos-goalkeeper-diogenes-vinicius-and-his-11-month-old-son-among-four-killed-in-boating-accident-in-brazil/",
+      "summary": "Santos goalkeeper Diogenes Vinicius, 25, his 11-month-old son Miguel, his mother and the child nanny were killed in a speedboat accident off Buzios, Brazil, confirmed by Santos FC. The club declared three days of official mourning."
     },
     {
       "tab": "america",
@@ -7507,63 +7786,9 @@
       "headline": "PAHO congratulates Guyana for eliminating mother-to-child transmission of HIV and syphilis as a public health problem",
       "url": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis",
       "summary": "Guyana has received World Health Organization validation for eliminating mother-to-child transmission of HIV and syphilis as a public health problem, the Pan American Health Organization announced on World AIDS Day, December 1. PAHO credited years of investment in antenatal testing and treatment, stronger laboratory and surveillance systems, and outreach to women in remote and hinterland communities."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-30",
-      "category": "Health",
-      "source": "HBCU News",
-      "headline": "Savannah James’ Reframe Returns to Howard’s Dermatology Lab for a New Study Across Every Skin Type",
-      "url": "https://hbcunews.com/2026/11/30/savannah-james-reframe-returns-to-howards-dermatology-lab-for-a-new-study-across-every-skin-type/",
-      "summary": "Savannah James's Reframe Beauty has announced a new clinical research study with Howard University's Department of Dermatology, in the university's College of Medicine, testing Reframe products across all six Fitzpatrick skin types, HBCU News reports. The study builds on a first year-long, double-blind, placebo-controlled Howard trial with 45 participants aged 26 to 63, in which 80 percent saw better hydration and 70 percent fewer wrinkles after eight weeks on Circadian Cream; no timeline for the new study's results has been shared."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-30",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "“I’ve been giving $1 million a year away” – Charles Barkley on his secret donations to Black colleges",
-      "url": "https://hbcunews.com/2026/11/30/ive-been-giving-1-million-a-year-away-charles-barkley-on-his-secret-donations-to-black-colleges/",
-      "summary": "Charles Barkley has told Shannon Sharpe on Club Shay Shay that he has quietly given $1 million a year to charity for the past 15 years, with HBCUs a major focus for the last eight, HBCU News reports. Barkley has pledged $1 million each to eight HBCUs since 2016, Alabama A&M and Clark Atlanta first, then Morehouse, Miles, Tuskegee, Spelman, Bethune-Cookman and Jackson State, at least $8 million in all, and said watching HBCU products such as Sharpe and Stephen A. Smith champion their schools makes writing the checks especially meaningful."
-    },
-    {
-      "tab": "america",
-      "date": "2026-11-30",
-      "category": "Sports",
-      "source": "Reuters",
-      "headline": "NBA roundup: Warriors rally, edge Clippers at buzzer",
-      "url": "https://www.reuters.com/sports/nba-roundup-warriors-rally-edge-clippers-buzzer--flm-2026-11-30/",
-      "summary": "Gui Santos beat the buzzer with a layup off a Yaxel Lendeborg assist as Golden State rallied from 16 down to beat the Los Angeles Clippers 105-103 on Sunday night, Reuters reports via Field Level Media. Elsewhere, Giannis Antetokounmpo scored 36 off the bench as Miami beat Cleveland 124-119, Ja Morant returned with 24 points and 10 assists in Portland's 112-109 win over New Orleans, Jalen Johnson had 26 points and 12 rebounds in Atlanta's 132-108 win at New York, and Scottie Barnes tied his career high with 41 points as Toronto beat Denver 118-105."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-30",
-      "category": "Environment",
-      "source": "SAnews",
-      "headline": "Eskom surpasses 560 days without load shedding",
-      "url": "https://www.sanews.gov.za/south-africa/eskom-surpasses-560-days-without-load-shedding",
-      "summary": "South Africa's power utility Eskom has passed 560 days without load shedding, with a financial year-to-date Energy Availability Factor of 68.04 percent, its highest in six years, SAnews reports. Average unplanned outages have fallen by 7,048MW, leaving about 6,624MW of surplus capacity, diesel spending is down 78 percent on a year ago at R1.33 billion, and load reduction now affects about 102,551 customers, down 94 percent, with seven of nine provinces free of the measure."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-30",
-      "category": "Justice",
-      "source": "SAnews",
-      "headline": "Unmasking a killer: How EC detective solved a femicide cover-up",
-      "url": "https://www.sanews.gov.za/south-africa/unmasking-killer-how-ec-detective-solved-femicide-cover",
-      "summary": "The South African Police Service has recognised Eastern Cape detective Sergeant Nomakholwa Gilisile-Mtshotshisa, whose investigation turned a missing-person case into a murder conviction, SAnews reports. The victim's partner had kept her social media and phone active to fake her survival; Gilisile-Mtshotshisa's persistent work led to arrests, a confession and the discovery of a shallow grave, and Buhle Zenzile was sentenced in April to 30 years for murder and defeating the ends of justice, earning her a Detective of the Year award at the Buffalo City District Excellence Awards."
-    },
-    {
-      "tab": "international",
-      "date": "2026-11-30",
-      "category": "Money",
-      "source": "Home and Away Media",
-      "headline": "Naira Strengthens to N1,376/$ as Black Market Dollar Hits N1,460",
-      "url": "https://homeandawaymedia.com/2026/11/30/naira-gains-n21-at-official-market-but-dollar-climbs-to-n1460-on-black-market/",
-      "summary": "Nigeria's naira gained N21 at the official Nigerian Foreign Exchange Market over two sessions, strengthening from N1,397 per dollar on Wednesday to N1,376 on Friday, November 27, Home and Away Media reports. The parallel market did not follow, with dealers selling dollars at about N1,460 over the weekend, an N84 premium of roughly 6 percent; Central Bank Governor Olayemi Cardoso has backed a market-driven rate and predicted exchange-rate volatility could moderate in 2027."
     }
   ],
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
