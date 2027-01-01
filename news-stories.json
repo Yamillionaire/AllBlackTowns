@@ -4,6 +4,114 @@
   "stories": [
     {
       "tab": "america",
+      "date": "2027-01-01",
+      "category": "Justice",
+      "source": "National Urban League",
+      "headline": "Councilmember De'Sean Quinn Highlights Historic Gains for Black Communities in $20B King County Budget",
+      "url": "https://nul.org/news/councilmember-desean-quinn-highlights-historic-gains-black-communities-20b-king-county-budget",
+      "summary": "King County's $20 billion biennial budget includes $250,000 for Tabor 100 to support Black-owned businesses, $123,888 for Urban League of Metropolitan Seattle eviction prevention, and $300,000 for a study on reparative action for descendants of enslaved people. Councilmember De'Sean Quinn described the budget as a roadmap for repair."
+    },
+    {
+      "tab": "america",
+      "date": "2027-01-01",
+      "category": "Environment",
+      "source": "The Trade Wind",
+      "headline": "Benson picks Detroit attorney Jeremy Orr to lead EGLE",
+      "url": "https://thetradewind.org/benson-picks-jeremy-orr-egle-director/",
+      "summary": "Michigan Gov.-elect Jocelyn Benson chose Detroit environmental and civil rights attorney Jeremy Orr, announced Dec. 30, to lead the Michigan Department of Environment, Great Lakes, and Energy. Orr's record includes drinking-water protection, environmental justice work, and leading the Michigan Environmental Justice Coalition."
+    },
+    {
+      "tab": "america",
+      "date": "2027-01-01",
+      "category": "Culture and Arts",
+      "source": "Happy City News",
+      "headline": "Seven Artists, 22 Shotgun Houses: 'Art, Place, and Power' Celebrates Project Row Houses at the MFAH Through October 17, 2027",
+      "url": "https://happycitynews.com/houston/blog/2026/12/31/seven-artists-22-shotgun-houses-art-place-and-power-celebrates-project-row-houses-at-the-mfah-through-october-17-2027/",
+      "summary": "The Museum of Fine Arts, Houston exhibition tells how seven Black artists in 1993 transformed 22 abandoned shotgun houses in Houston's Third Ward into Project Row Houses, a long-running community art space. The show presents founders' works on paper in two rotations through Oct. 17, 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2027-01-01",
+      "category": "Entertainment",
+      "source": "Black PR Wire",
+      "headline": "(BPRW) Black PR Wire's January Power Profiler: Janelle James",
+      "url": "https://www.blackprwire.com/press-releases/bprw-black-pr-wire-s-january-power-profiler-janelle-james",
+      "summary": "Black PR Wire profiles actress and comedian Janelle James, known as Principal Ava Coleman on Abbott Elementary, for its January Power Profiler. It notes her new Netflix special How Romantic and her upcoming role hosting the 2027 Critics Choice Awards."
+    },
+    {
+      "tab": "america",
+      "date": "2027-01-01",
+      "category": "Entertainment",
+      "source": "Urban City Podcast Group",
+      "headline": "Alicia Keys Returns to Host the 2027 Grammy Awards",
+      "url": "https://www.urbancitypodcast.com/alicia-keys-returns-to-host-the-2027-grammy-awards/",
+      "summary": "Alicia Keys announced just after midnight on New Year's Rockin' Eve that she will host the 69th Grammy Awards on Feb. 7, 2027 in Los Angeles, her third time hosting. The announcement sits in a busy stretch including a joint album with Swizz Beatz on Feb. 5 and a Super Bowl LXI opening performance."
+    },
+    {
+      "tab": "international",
+      "date": "2027-01-01",
+      "category": "Business",
+      "source": "Billionaires Africa",
+      "headline": "Billionaire Abdul Samad Rabiu's refinery to start in 2027",
+      "url": "https://www.billionaires.africa/2027/01/01/nigerian-billionaire-abdul-samad-rabius-refinery-to-start-in-2027-central-bank-says/",
+      "summary": "Nigeria's central bank expects Nigerian billionaire Abdul Samad Rabiu's 200,000-barrel-per-day BUA refinery in Akwa Ibom to begin operating in 2027, becoming the country's second large private refinery after Dangote's."
+    },
+    {
+      "tab": "international",
+      "date": "2027-01-01",
+      "category": "Obituaries",
+      "source": "ENMNEWS",
+      "headline": "Pioneer football trailblazer Steve Stacey dies at 82",
+      "url": "https://enmnews.com/2027/01/01/pioneer-football-trailblazer-steve-stacey-dies-82",
+      "summary": "Steve Stacey, the Bristol-born defender regarded as the first footballer of African-American heritage to play professionally in England, has died at 82. His former clubs Wrexham, Bristol City, Charlton and Ipswich paid tribute, with Ipswich planning a tribute at its next home match."
+    },
+    {
+      "tab": "international",
+      "date": "2027-01-01",
+      "category": "Sports",
+      "source": "Sport News Africa",
+      "headline": "5 African players to watch in Ligue 1 in 2027",
+      "url": "https://sportnewsafrica.com/en/news/ligue-1-five-african-players-to-watch-in-2027/",
+      "summary": "The site names five young African players to watch in Ligue 1 in 2027, led by Morocco winger Gessime Yassine of Strasbourg. The list also includes players from Senegal, Cameroon, Mali and Burkina Faso, all aged 23 or under."
+    },
+    {
+      "tab": "international",
+      "date": "2027-01-01",
+      "category": "Sports",
+      "source": "GHANAsoccernet",
+      "headline": "Eight African youngsters poised to make their mark in 2027",
+      "url": "https://ghanasoccernet.com/eight-african-youngsters-poised-to-make-their-mark-in-2027",
+      "summary": "Eight young African prospects from Morocco, Cameroon, Algeria, DR Congo, Ivory Coast and Senegal are tipped to break through in 2027 ahead of the Africa Cup of Nations. Several are already playing in top European leagues."
+    },
+    {
+      "tab": "international",
+      "date": "2027-01-01",
+      "category": "Environment",
+      "source": "Black Ottawa Scene",
+      "headline": "Kusi-Appiah: Environmental Imperative of Belonging, Responsibility and Reciprocity",
+      "url": "https://blackottawascene.com/kusi-appiah-environmental-imperative-of-belonging-responsibility-and-reciprocity/",
+      "summary": "In a January 1, 2027 column for Black Ottawa Scene, Dr. Andy Kusi-Appiah argues environmental stewardship is an ethical duty of belonging, not just management, drawing on African, Caribbean, and Indigenous traditions. He ties the argument to Ottawa, noting that for Black communities there, environmental belonging is expressed through food growing, community gardens, and intergenerational learning."
+    },
+    {
+      "tab": "international",
+      "date": "2027-01-01",
+      "category": "Culture and Arts",
+      "source": "Global South World",
+      "headline": "Brazil welcomes 2027 with gifts for the goddess of the sea",
+      "url": "https://www.globalsouthworld.com/article/flowers-faith-and-hope-brazilians-honour-sea-goddess-iemanja-ahead-of-2027",
+      "summary": "Devotees of Iemanja in Afro-Brazilian religions gathered at Copacabana beach in Rio de Janeiro with flowers and small boats as offerings, seeking blessings for 2027. The tradition, popularised in the 1950s by Umbanda priest Tata Tancredo, is now part of Rio New Year celebrations."
+    },
+    {
+      "tab": "international",
+      "date": "2027-01-01",
+      "category": "Culture and Arts",
+      "source": "The Black Observer",
+      "headline": "Enslaved Bahamians got three days off a year. At 2 a.m. today, Bay Street is theirs.",
+      "url": "https://theblackobserver.com/enslaved-bahamians-got-three-days-off-a-year-at-2-a-m-today-bay-street-is-theirs/",
+      "summary": "Nassau's New Year's Day Junkanoo parade, rooted in the three days off a year given to enslaved Africans under British rule, was scheduled to start at 2 a.m. on Bay Street with goatskin drums, cowbells and groups in handmade costumes. UNESCO added Junkanoo to its intangible cultural heritage list in 2023."
+    },
+    {
+      "tab": "america",
       "date": "2026-12-31",
       "category": "Politics and Policy",
       "source": "Clarion Ledger",
@@ -66,6 +174,186 @@
       "summary": "John Legend announced on Instagram on December 30 that his father, Ronald Lamar Stephens, died at 77, and wrote a tribute crediting him with teaching character as a homeschooling parent and single father. Legend said cancer took his father vitality in his final weeks. The death was also theGrio lead story on December 31."
     },
     {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Sports",
+      "source": "HBCU News",
+      "headline": "HBCU legend named first head coach at Virginia high school",
+      "url": "https://hbcunews.com/2026/12/31/hbcu-legend-named-first-head-coach-at-virginia-high-school/",
+      "summary": "Former North Carolina Central quarterback Malcolm Bell, a three-time MEAC champion, has been named the inaugural head football coach at West Ridge High School in Moseley, Virginia. He will build the new program from scratch after serving as offensive coordinator at Trinity Episcopal in Richmond."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Sports",
+      "source": "The Triangle Tribune",
+      "headline": "HBCU funding included in federal college sports measure",
+      "url": "https://www.triangletribune.com/news/2026/12/31/sports/hbcu-funding-included-in-federal-college-sports-measure/",
+      "summary": "The Protect College Sports Act includes IGNITE HBCU provisions for campus infrastructure and creates the HBCU Sports Media and Connectivity Program authorizing $180 million annually from 2027 to 2032. Rep. Alma Adams said the investment is needed to protect Black students, athletes and institutions, though Congress must still appropriate the funds."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "History and Heritage",
+      "source": "Rescue Our Democracy",
+      "headline": "761st Tank Battalion: Congress Awards a Gold Medal",
+      "url": "https://rescueourdemocracy.com/editorials/civic-education/american-history/761st-tank-battalion/",
+      "summary": "President Trump signed H.R. 1628 on December 30, authorizing a collective Congressional Gold Medal for the 761st Tank Battalion, the historic Black armored unit known as the Black Panthers. The medal is to be placed with the National Museum of African American History and Culture after presentation arrangements. This is the signing step following the December congressional approval already in the archive."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Community",
+      "source": "Daily South Bend",
+      "headline": "Indiana Black Expo honored seven people and organizations at South Bend's Kwanzaa celebration",
+      "url": "https://dailysouthbend.com/news/2026-12-31/kwanzaa-south-bend",
+      "summary": "The South Bend Chapter of Indiana Black Expo honored seven people and organizations, one for each Kwanzaa principle, at its celebration at St. Joseph County Public Library. The event featured speakers, Drumanada, a community feast and canned food donations."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Community",
+      "source": "ATL Black Voices Magazine",
+      "headline": "Wake Up With Dee Closes 2026 With a Call for Black Unity and Civic Action",
+      "url": "https://www.atlblackvoicesmagazine.com/wake-up-with-dee-closes-2026-with-a-call-for-black-unity-and-civic-action/",
+      "summary": "On WAOK on December 31, guest host Robert Patillo spoke with ATL NAACP President David J. Means about the January 1 Emancipation Proclamation Jubilee Day Service and the theme Sankofa: Remembering Our Roots, Reclaiming Our Power. The conversation linked remembrance to unity and a shared civic agenda for 2027."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Obituaries",
+      "source": "90.5 WESA",
+      "headline": "Veteran Pittsburgh broadcaster Chris Moore dies",
+      "url": "https://www.wesanews.org/identity-community/2026-12-31/veteran-broadcaster-chris-moore-dies",
+      "summary": "Pittsburgh broadcaster Chris Moore, best known for hosting WQED's Black Horizons and described as the city's preeminent Black broadcast journalist of the past half-century, died at 78. His death was announced by longtime employers WQED Multimedia and KDKA Newsradio, and a memorial service had not yet been announced."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Health",
+      "source": "mediqnews",
+      "headline": "Partner concurrency linked to unmet healthcare needs in Black women at elevated HIV risk",
+      "url": "http://mediqnews.com/news/14b8828a-0594-4a90-b131-dbbe05df37e7",
+      "summary": "A cross-sectional analysis of 1,850 Black women in the HPTN 064 study found partner concurrency, illicit drug use and alcohol dependence were linked to higher odds of unmet healthcare need. Neighborhood structural disadvantage was not significantly associated, and the analysis cannot establish causality."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Education",
+      "source": "ChitaChatter",
+      "headline": "HBCU Research Capacity Act Targets Federal Grant Access",
+      "url": "https://www.chitachatter.com/news/hbcu-research-capacity-act-grant-clearinghouse-december-31-2026",
+      "summary": "A Senate-passed bipartisan bill led by Raphael Warnock and Katie Britt would direct the Secretary of Education to create a central resource to help HBCUs find federal research grants and build research capacity. The proposal addresses access to information, not specific grant awards, and still needs further action to become law."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Education",
+      "source": "NJ Urban News",
+      "headline": "Bowie State Students Earn Creator Lab Spots, Band Wins $5,000 at HBCU Honors",
+      "url": "https://njurbannews.com/2026/12/31/bowie-state-students-earn-creator-lab-spots-band-wins-5000-at-hbcu-honors/",
+      "summary": "Nine Bowie State students were selected for the inaugural HBCU Honors Creators Lab with Amazon Live, focused on content creation and online commerce. The university's Symphony of Soul Marching Band also won the $5,000 David Banner challenge at the Dec. 20 BET special."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Education",
+      "source": "Minnesota Spokesman-Recorder",
+      "headline": "Artificial Intelligence and the Future of HBCU Education",
+      "url": "https://theminneapolis.org/news/artificial-intelligence-and-the-future-of-hbcu-education",
+      "summary": "Ethical AI strategist Dwayne C. Dixon argues HBCUs should help shape the AI economy, making AI competency a priority across all disciplines, not just technical fields. He calls for institutional readiness, governance and partnerships, drawing on the inaugural HBCU AI Forum convened by Howard Law."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Culture and Arts",
+      "source": "The Black Observer",
+      "headline": "South LA is California's first Black cultural district. Now a box on your tax return can fund it.",
+      "url": "https://theblackobserver.com/south-la-is-californias-first-black-cultural-district-now-a-box-on-your-tax-return-can-fund-it/",
+      "summary": "California taxpayers can now contribute $1 or more on their state tax return to South Los Angeles's Black Cultural District, the state's first district built around a Black community, covering Crenshaw, Historic West Adams and Central Avenue. The voluntary fund, created by SB 1073, takes effect Jan. 1 for tax years 2026 through 2032."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Culture and Arts",
+      "source": "We Are Atlanta",
+      "headline": "Essence Festival Atlanta: Essence Village Guide and Hotel Map",
+      "url": "https://weatlanta.org/news/2026/12/31/essence-festival-essence-village-atlanta-guide",
+      "summary": "Essence Festival organizers opened an online guide to Essence Village, the downtown Atlanta district anchoring the July 1-4, 2027 festival, listing 37 hotels with 19 downtown partners offering festival rates and a filter for Black-owned restaurants. The festival moved to Atlanta after more than 30 years in New Orleans."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Entertainment",
+      "source": "In Da Streets Radio",
+      "headline": "Tomorrow: Creole En Moi Arrives January 1 to Open 2027",
+      "url": "https://indastreetsradio.com/news/tomorrow-creole-en-moi-arrives-january-1-to-open-2027-226",
+      "summary": "Nina Capone's album Creole En Moi, with eight tracks written by Jamilah N. Lawry, arrives Jan. 1, 2027 for Mob Mistress Entertainment. Pre-saves and pre-orders for streaming, vinyl, CD and Amazon were live on Dec. 31."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Health",
+      "source": "AfroTech",
+      "headline": "Solange Knowles To Donate Royalties From Her Album To Organizations Addressing Autoimmune Diseases",
+      "url": "https://afrotech.com/solange-knowles-donates-royalties-to-organizations-for-autoimmune-diseases",
+      "summary": "Solange Knowles will donate royalties from the anniversary release of A Seat at the Table to organizations advancing research and support for people, specifically women of color, living with autoimmune diseases, including the Sjogren's Foundation and the Oklahoma Medical Research Foundation."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Entertainment",
+      "source": "AfroTech",
+      "headline": "The Late Michael Jackson Reportedly Tried To Buy Marvel",
+      "url": "https://afrotech.com/the-late-michael-jackson-reportedly-tried-to-buy-marvel",
+      "summary": "According to the late Stan Lee and Jackson's nephew Taj Jackson, Michael Jackson wanted the Spider-Man rights, then offered to buy Marvel itself in the 1990s, and also sought to play Professor X."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Culture and Arts",
+      "source": "AfroTech",
+      "headline": "Law Roach Reveals He Hasn't Sent Zendaya An Invoice For Nearly A Decade",
+      "url": "https://afrotech.com/law-roach-hasnt-sent-zendaya-an-invoice-in-years",
+      "summary": "Stylist Law Roach said he charged Zendaya $350 per look from 2011, never raised it, and has not invoiced her in about a decade because she brought him into her fashion partnerships."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Entertainment",
+      "source": "ESSENCE",
+      "headline": "The Best Albums Of 2026",
+      "url": "https://www.essence.com/entertainment/the-best-albums-of-2026/",
+      "summary": "ESSENCE lists its favorite albums of 2026 in no particular order, including work by Jill Scott, Erykah Badu and The Alchemist, Victoria Monet, Durand Bernarr, Jhene Aiko and A$AP Rocky."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Culture and Arts",
+      "source": "ESSENCE",
+      "headline": "The 10 Stories That Defined Our Year On ESSENCE Girls United",
+      "url": "https://girlsunited.essence.com/feedback/the-10-stories-that-defined-our-year-on-essence-girls-united/",
+      "summary": "Girls United recaps its ten most-read stories of 2026, spanning beauty moments, courtside style and Black stars of Disney Channel's golden age."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Justice",
+      "source": "Kemetic Minds",
+      "headline": "Civil Rights Dispatch: 3 Developments Affecting Black Communities, December 31, 2026",
+      "url": "https://kemeticmind.com/civil-rights-dispatch-2026-12-31/",
+      "summary": "The dispatch covers a federal lawsuit by Black former Gucci employee David McCray alleging he was called a racial slur and fired after 22 years, with a second amended complaint filed in New Jersey. It also covers Hawk Newsome's planned Harlem cookout after police were called on The Wire cast during a reunion photo shoot."
+    },
+    {
+      "tab": "america",
+      "date": "2026-12-31",
+      "category": "Justice",
+      "source": "The Commercial Appeal",
+      "headline": "GloRilla indicted on felony drug possession charge in Georgia",
+      "url": "https://www.commercialappeal.com/story/entertainment/music/2026/12/31/glorilla-indicted-drug-charges-georgia/93439251007/",
+      "summary": "Memphis rapper GloRilla, born Gloria Hallelujah Woods, was indicted Dec. 14 by a Forsyth County, Georgia grand jury on one count of possession of more than one ounce of marijuana, court records show. A separate schedule one controlled substance charge was dismissed, and arraignment is set for Feb. 3, 2027. The indictment was a theGrio lead story on January 1, 2027; this archive entry uses the Commercial Appeal report of the same indictment, verified at source."
+    },
+    {
       "tab": "international",
       "date": "2026-12-31",
       "category": "Politics and Policy",
@@ -91,6 +379,42 @@
       "headline": "Kinshasa flood death toll rises to 123 as 8 remain missing",
       "url": "https://jonobarta.com/kinshasa-flood-death-toll-rises-to-123-as-8-remain-missing/",
       "summary": "The Democratic Republic of Congo government raised the Kinshasa flood death toll to 123, with eight people still missing, after two waves of torrential rain before Christmas burst the Ndjili, Funa and Lukunga rivers."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-31",
+      "category": "History and Heritage",
+      "source": "Black Current News",
+      "headline": "Black Britain and the King's New Year Honours 2027",
+      "url": "https://www.blackcurrentnews.co.uk/p/black-britons-new-year-honours-2027",
+      "summary": "Publishing trailblazer Margaret Busby, musician Goldie and actor Sharon D Clarke are among Black and mixed heritage Britons in the 2027 New Year Honours, published December 30. Damehoods also went to artist Nnena Kalu and campaigner Thelma Stober, with knighthoods for Roderick Williams and Dapo Akande."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-31",
+      "category": "Community",
+      "source": "TT Gazette",
+      "headline": "Kwanzaa brings Barbadians closer to their ancestral roots",
+      "url": "https://ttgazette.com/article/j9751zm4fa2y0bd08s21rmnb298n5dh0",
+      "summary": "Barbadians marked Kwanzaa at the Spiritual Community's sixth annual celebration at Ngozi's Farm and Cultural Sanctuary in Turners Hall, St Andrew, under the theme Rhythms of Heritage, Sowing Seeds of Hope. Activities included a blessing ceremony and an African marketplace to share traditions with younger generations."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-31",
+      "category": "Politics and Policy",
+      "source": "Africanadien",
+      "headline": "Ordre du Canada : trois femmes engagées pour les communautés noires distinguées",
+      "url": "https://www.africanadien.com/en/2026/12/31/ordre-du-canada-etowa-jennings-williams-31-decembre-2026/",
+      "summary": "Three women recognised for work for Black communities were among 79 new Order of Canada appointments announced December 31: Ottawa nursing professor Josephine Etowa, former Montreal MP Marlene Jennings, and historian Dorothy W. Williams."
+    },
+    {
+      "tab": "international",
+      "date": "2026-12-31",
+      "category": "Politics and Policy",
+      "source": "The Black Observer",
+      "headline": "Ottawa promised Black workers their own employment equity group in 2023. New rules start Friday without one.",
+      "url": "https://theblackobserver.com/ottawa-promised-black-workers-their-own-employment-equity-group-in-2023-new-rules-start-friday-without-one/",
+      "summary": "New federal employment equity regulations taking effect Friday keep Black workers inside the broader visible minorities category, despite a 2023 promise to create a separate designated group for Black people. The regulations only allow optional subgroup questions on self-identification forms, with no requirement to publish results by group."
     },
     {
       "tab": "america",
@@ -7669,126 +7993,9 @@
       "headline": "Jamaica tourism earnings hit US$3 billion in 11 months — 22,620 hotel rooms reopen after Hurricane Melissa",
       "url": "https://vozia.africa/story/jamaica-tourism-earnings-3-billion-11-months-22620-rooms-reopen-melissa-recovery/",
       "summary": "Jamaica generated US$3 billion in tourism earnings in the first 11 months of 2026, Tourism Minister Edmund Bartlett said at the reopening of the 647-room Bahia Principe resort in Runaway Bay, Vozia Africa reports, citing the Gleaner and Jamaica Observer. With 22,620 hotel rooms back open — 84.2 percent of the stock Jamaica had before Hurricane Melissa — earnings have recovered to 88 percent of 2025 levels ahead of the winter season."
-    },
-    {
-      "tab": "america",
-      "date": "2026-12-01",
-      "category": "Education",
-      "source": "Black Enterprise",
-      "headline": "Maryland HBCU Demands $6B For Alleged Discriminatory Underfunding",
-      "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/amp/",
-      "summary": "A coalition called ForUMES has filed a federal lawsuit seeking $6 billion in damages, alleging Maryland systematically shortchanged the University of Maryland Eastern Shore, the state's only historically Black land-grant university, compared with the University of Maryland, College Park, since 1890, Black Enterprise reports. The suit, filed October 26 against Governor Wes Moore and state higher-education officials, alleges UMES received about 7 percent of Maryland's land-grant funding while Black residents averaged 21 percent of the state's population, and cites a 2023 federal review that found about $321 million in disparities between 1987 and 2020; Maryland settled a separate HBCU funding case for $577 million in 2021."
-    },
-    {
-      "tab": "america",
-      "date": "2026-12-01",
-      "category": "Sports",
-      "source": "Reuters",
-      "headline": "NBA roundup: Shai Gilgeous-Alexander, Thunder rally from 20 down vs. Nets",
-      "url": "https://www.reuters.com/sports/nba-roundup-shai-gilgeous-alexander-thunder-rally-20-down-vs-nets--flm-2026-12-01/",
-      "summary": "Shai Gilgeous-Alexander scored 23 of his 31 points in the second half as Oklahoma City stormed back from 20 down to beat Brooklyn 109-101 on Monday night, ending a four-game skid, Reuters reports via Field Level Media. Elsewhere, Zion Williamson scored a season-best 34 as New Orleans beat Sacramento 113-105, Houston beat the Lakers 110-105 behind Alperen Sengun's 27 points, Jayson Tatum had 22 points, seven rebounds and 10 assists in Boston's 125-101 win at Dallas, and Milwaukee beat San Antonio 132-125 with the Spurs missing Victor Wembanyama."
-    },
-    {
-      "tab": "america",
-      "date": "2026-12-01",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Prairie View A&M $2.9 Million Grant Targets Rural Texas",
-      "url": "https://hbcunews.com/2026/12/01/prairie-view-am-2-9-million-grant-targets-rural-texas/",
-      "summary": "Prairie View A&M University's College of Business has won a $2.9 million federal grant from the Minority Business Development Agency, its largest ever, to launch the Rural Business Growth and Innovation Center, HBCU News reports. With university and partner contributions the investment reaches about $3.5 million over three years; the centre will offer free coaching, capital-readiness help and AI and technology assessments, aiming to serve more than 2,000 rural Texas businesses, support 300 new or expanded firms and help create 1,500 jobs, starting in Waller, Grimes and Washington counties."
-    },
-    {
-      "tab": "america",
-      "date": "2026-12-01",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Delaware State University moves all classes online after Thanksgiving storm damaged dorm",
-      "url": "https://hbcunews.com/2026/12/01/delaware-state-university-moves-all-classes-online-after-thanksgiving-storm-damaged-dorm/",
-      "summary": "Delaware State University is moving all classes online for the remainder of the semester after its Meta V. Jenkins Hall residence hall was damaged in the Thanksgiving Day storm, HBCU News reports. The co-ed freshman dorm, home to about 244 students, is closed until further notice; other students may return to campus, the university remains open and scheduled events will go ahead, but instruction will be asynchronous and strictly online, in a change announced on Sunday as students returned from the holiday break."
-    },
-    {
-      "tab": "america",
-      "date": "2026-12-01",
-      "category": "Education",
-      "source": "HBCU News",
-      "headline": "Fort Valley State $5.8 Million Gift Names a College",
-      "url": "https://hbcunews.com/2026/12/01/fort-valley-state-5-8-million-gift-names-a-college/",
-      "summary": "Fort Valley State University has named its College of Education and Professional Studies for Eddie D. and Martha K. Smith, whose $5.8 million estate gift, announced in October, is the largest philanthropic gift in the Georgia HBCU's history, HBCU News reports. President Paul A. Jones announced the naming on November 19, the first time in the university's 131 years that an academic college has been named for a benefactor; the gift also creates the Eddie D. and Martha K. Smith Endowed Chair of Literacy, focused on rural and underserved communities."
-    },
-    {
-      "tab": "america",
-      "date": "2026-12-01",
-      "category": "Entertainment",
-      "source": "EURweb",
-      "headline": "Roy Wood Jr. Returns to His HBCU Roots as Host of HBCU Honors",
-      "url": "https://eurweb.com/roy-wood-jr-returns-to-his-hbcu-roots-as-host-of-hbcu-honors/",
-      "summary": "Emmy-nominated comedian Roy Wood Jr., a Florida A&M journalism graduate, will host the fourth annual HBCU Honors, the BET-presented celebration of historically Black colleges and universities, EURweb reports. Honorees include costume designer Ruth E. Carter, who receives the Cultural Impact Award, UNCF president Michael L. Lomax, who receives the Lifetime of Achievement Award, and The Breakfast Club, recognised for global media influence; the 90-minute special tapes on December 9 at MGM National Harbor and premieres December 20 on BET and BET Her."
-    },
-    {
-      "tab": "america",
-      "date": "2026-12-01",
-      "category": "Health",
-      "source": "AllHipHop",
-      "headline": "Kelly Rowland & Tina Knowles Help Launch $1 Million Maternal Health Campaign",
-      "url": "https://allhiphop.com/news/kelly-rowland-tina-knowles-third-ward-mile-birthfund/",
-      "summary": "Kelly Rowland and Tina Knowles led Houston's inaugural Third Ward Mile community walk on November 28 to launch birthFUND's $1 million year-end campaign for midwifery-led care, AllHipHop reports. The campaign, led by birthFUND founder Elaine Welteroth, will fund family grants for midwife care and scholarships for midwives, against federal data showing Black women died from maternal causes at more than three times the rate of white women in 2024."
-    },
-    {
-      "tab": "international",
-      "date": "2026-12-01",
-      "category": "Business",
-      "source": "SAnews",
-      "headline": "Economy grows by 0.4% in third quarter",
-      "url": "https://www.sanews.gov.za/south-africa/economy-grows-04-third-quarter",
-      "summary": "South Africa's gross domestic product grew by 0.4 percent in the third quarter of 2026, following a 0.1 percent decrease in the second quarter, Statistics South Africa figures released on Tuesday show, SAnews reports. Finance, real estate and business services rose 1.1 percent, trade, catering and accommodation rose 2.0 percent and agriculture rose 2.9 percent, while mining and quarrying fell 5.9 percent, led by platinum group metals, iron ore and coal; household consumption expenditure rose 0.8 percent."
-    },
-    {
-      "tab": "international",
-      "date": "2026-12-01",
-      "category": "Health",
-      "source": "SAnews",
-      "headline": "SA targets self-funded HIV and TB response by 2030",
-      "url": "https://www.sanews.gov.za/south-africa/sa-targets-self-funded-hiv-and-tb-response-2030",
-      "summary": "South Africa is charting a path to a fully self-funded HIV and tuberculosis response by 2030, Deputy President Paul Mashatile said in a virtual World AIDS Day address in Upington, SAnews reports. The National Sustainability and Transition Plan, led by the South African National AIDS Council, aims for a domestically financed response protecting the world's largest public antiretroviral programme and the estimated 7.86 million South Africans living with HIV, alongside rollout of the breakthrough prevention medicine lenacapavir and free youth-designed condoms."
-    },
-    {
-      "tab": "international",
-      "date": "2026-12-01",
-      "category": "Money",
-      "source": "Naira Energies",
-      "headline": "Ghana cuts its petrol and cooking gas price floors for early December, but raises the floor for diesel",
-      "url": "https://nairaenergies.com/news/ghana-npa-december-1-15-petrol-lpg-floors-fall-diesel-rises/",
-      "summary": "Ghana's National Petroleum Authority has cut its price floors for petrol and cooking gas for December 1 to 15 while raising the diesel floor, Naira Energies reports, citing Citi Newsroom and 3News. The petrol floor falls about 10 percent to GH¢12.36 a litre from GH¢13.69, the LPG floor falls to GH¢12.89 a kilo from GH¢15.93, and the diesel floor rises 39 pesewas to GH¢17.12 a litre; the floors are minimums, with each company setting its own pump price above them."
-    },
-    {
-      "tab": "international",
-      "date": "2026-12-01",
-      "category": "Health",
-      "source": "The Profiler",
-      "headline": "Ebola deaths pass 6,000 in DR Congo as attacks on responders hamper the fight against Bundibugyo virus",
-      "url": "https://theprofiler.co.za/the-brief-01-december-2026-1200-sast",
-      "summary": "Deaths in the Democratic Republic of Congo's Ebola outbreak have passed 6,000, with at least 6,025 deaths and 12,254 confirmed cases since the outbreak was declared in mid-May, The Profiler's December 1 brief reports, citing the Congolese Health Ministry via Al Jazeera and the Associated Press and a World Health Organization confirmation on Monday. The outbreak, driven by the Bundibugyo strain, which has no approved vaccine or specific treatment, is the country's deadliest on record; it has spread across eight provinces, most deaths occur outside treatment centres, and health workers face attacks and misinformation."
-    },
-    {
-      "tab": "international",
-      "date": "2026-12-01",
-      "category": "Money",
-      "source": "The Profiler",
-      "headline": "S&P restores investment-grade status to South Africa's rand debt",
-      "url": "https://theprofiler.co.za/the-brief-01-december-2026-1200-sast",
-      "summary": "S&P Global Ratings has raised South Africa's local-currency rating to BBB-, returning rand-denominated debt to investment-grade territory with a stable outlook, and lifted its foreign-currency rating to BB+ from BB, The Profiler's December 1 brief reports, citing BusinessTech. The rand traded near R17.31 to the dollar on Tuesday; month-end data were mixed, with private-sector credit growth slowing to 5.58 percent, an October budget deficit of R49.99 billion and a trade surplus of R11.62 billion."
-    },
-    {
-      "tab": "international",
-      "date": "2026-12-01",
-      "category": "Health",
-      "source": "PAHO",
-      "headline": "PAHO congratulates Guyana for eliminating mother-to-child transmission of HIV and syphilis as a public health problem",
-      "url": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis",
-      "summary": "Guyana has received World Health Organization validation for eliminating mother-to-child transmission of HIV and syphilis as a public health problem, the Pan American Health Organization announced on World AIDS Day, December 1. PAHO credited years of investment in antenatal testing and treatment, stronger laboratory and surveillance systems, and outreach to women in remote and hinterland communities."
     }
   ],
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "window_days": 30,
   "categories": [
     "Politics and Policy",
